@@ -2503,6 +2503,624 @@
         "horschamp": "Le cas d’école : Coca-Cola revient aux prises de vues réelles pour sa campagne des fêtes américaine."
       },
       "notice": "Édition resserrée de 4 signaux : la semaine du 16 au 22 novembre a produit peu de faits nouveaux au-dessus du seuil, et la veille n’en ajoute pas pour atteindre un quota. Elle repose sur la seule collecte de Claude ; des contributions d’autres IA pourront être consolidées ensuite. Le cas d’école nuance celui de la S47 : la tribune de System1 décrivait le retour des camions générés par IA, alors que la nouvelle campagne américaine n’utilise pas l’IA générative. Trois axes sur huit sont couverts. Les sujets d’offre, d’admission et d’acquisition relèvent des pôles Marketing de l’offre et Growth, Digital & Data, ou de la Veille Concurrents & ESR."
+    },
+    {
+      "id": "2026-11-30-s49",
+      "title": "La preuve par les personnes",
+      "date": "2026-11-30",
+      "dateLabel": "30 novembre 2026",
+      "period": "23 – 29 novembre 2026",
+      "periodStart": "2026-11-23",
+      "periodEnd": "2026-11-29",
+      "status": "S49 · Édition consolidée",
+      "intro": "Une même idée traverse la semaine : la preuve passe par des personnes identifiables. Penn State se dit la seule université des « Brands That Matter » de Fast Company, distinguée pour une campagne où les bénéficiaires racontent la recherche. BoursoBank et Air France mettent de vraies personnes à l’image. Le Monde rappelle que sa charte exclut l’IA de l’écriture, et 91 % des Français interrogés par 3icom veulent un étiquetage des contenus générés. TikTok ouvre un vérificateur de contenus IA, à quelques jours de l’échéance européenne du 2 décembre sur le marquage.",
+      "stake": "Trois lectures pour le pôle : faire raconter la recherche et l’expérience de TBS Education par ceux qui en bénéficient ; écrire, et peut-être rendre publique, la règle d’usage de l’IA, avec une mention lisible et des auteurs identifiés ; vérifier ce que deviennent les marquages des outils d’IA à l’export. Sur la taxe d’apprentissage, la position du Sénat sur l’article 42 n’est toujours pas établie : la campagne garde ses deux scénarios jusqu’au vote du 9 décembre.",
+      "featuredSignal": "penn-state-brands-that-matter",
+      "featuredFact": "Les bénéficiaires racontent la recherche",
+      "featuredTitle": "Penn State, seule université des « Brands That Matter » 2026, grâce à un plaidoyer pour la recherche.",
+      "featuredNote": "Fast Company et Penn State, 24 novembre : une campagne où agriculteurs, soignants et patients disent ce que la recherche leur apporte, avec une pétition de plus de 6 800 signataires.",
+      "featuredLabel": "Marque & corporate · distinction du 24 novembre 2026",
+      "word": {
+        "term": "Content Credentials",
+        "definition": "Métadonnées au standard ouvert C2PA attachées à une image ou une vidéo, qui indiquent son origine et les outils utilisés pour la produire ou la modifier, dont l’IA.",
+        "context": "Le vérificateur public de TikTok les lit pour signaler les contenus produits avec ses outils d’IA. L’AI Act impose à partir du 2 décembre aux outils déjà sur le marché de marquer les contenus générés.",
+        "caution": "Les métadonnées peuvent disparaître à l’export ou lors d’une capture d’écran ; leur absence ne prouve pas qu’un contenu est d’origine humaine. Correspondance avec les exigences de l’AI Act à valider avec le juridique.",
+        "signal": "tiktok-verificateur-contenus-ia"
+      },
+      "kpiLinks": {
+        "consideration": [
+          "penn-state-brands-that-matter",
+          "boursobank-plateforme-moins-plus",
+          "air-france-marque-employeur-mecaniciens"
+        ],
+        "sov": [
+          "penn-state-brands-that-matter",
+          "leicester-vice-chancelier-sri-lanka",
+          "semaine-communication-ia-confiance"
+        ],
+        "anticipation": [
+          "tiktok-verificateur-contenus-ia",
+          "3icom-francais-origine-contenus-ia"
+        ]
+      },
+      "signals": [
+        {
+          "id": "penn-state-brands-that-matter",
+          "axis": "marque",
+          "actor": "Penn State · Fast Company",
+          "caseStudy": true,
+          "label": "Comparer",
+          "priority": "Important",
+          "roadmap": "Considération · Share of voice",
+          "status": "Campagne de plaidoyer distinguée par un tiers",
+          "timing": "week",
+          "publicationDate": "2026-11-24",
+          "dateLabel": "Annonce : 24 novembre 2026",
+          "title": "Penn State, seule université des « Brands That Matter » 2026, grâce à un plaidoyer pour la recherche",
+          "fact": "Le 24 novembre, Fast Company publie ses « Brands That Matter » 2026 et range Penn State parmi douze marques qui ont défendu une cause avec efficacité ; l’université se dit le seul établissement d’enseignement supérieur de la liste. Le magazine retient « Research or Regress », lancée en 2025 face aux menaces sur le financement fédéral de la recherche : agriculteurs, soignants, patients et responsables locaux y racontent ce que la recherche leur apporte et ce qu’ils perdraient. Une pétition a réuni plus de 6 800 signataires.",
+          "verdict": "La recherche est racontée par ceux qui en bénéficient plutôt que par ceux qui la produisent, et la distinction vient d’un média de marques, pas d’un classement académique.",
+          "implication": "Pour le thought leadership et la Content Factory : construire quelques récits d’impact de la recherche de TBS Education portés par des entreprises, des territoires ou des diplômés qui en bénéficient, déclinés en témoignages, fiches courtes et tribunes de dirigeants.",
+          "limits": "Distinction éditoriale d’un magazine ; l’exclusivité « seule université » est affirmée par Penn State et la presse locale, pas par Fast Company. Contexte américain de mobilisation contre des coupes budgétaires fédérales. Effet de la campagne sur la perception de Penn State non publié.",
+          "analysis": [
+            {
+              "title": "Ce qui est annoncé",
+              "text": "Une distinction de Fast Company dans la catégorie des marques qui défendent une cause, pour une campagne lancée en 2025 : témoignages de bénéficiaires, mise en scène de ce qui serait perdu, pétition de plus de 6 800 signataires."
+            },
+            {
+              "title": "Ce qui est transposable",
+              "text": "Faire parler les bénéficiaires de la recherche ; relier la mission de l’établissement à un enjeu de société ; décliner un même récit en témoignages, formats courts et prises de parole de la direction."
+            },
+            {
+              "title": "Ce qui reste à prouver",
+              "text": "L’effet de la campagne sur la perception de Penn State et sur le débat budgétaire, et sa transposition hors d’un contexte de mobilisation politique."
+            },
+            {
+              "title": "La question pour TBS Education",
+              "text": "Quels bénéficiaires des travaux des chercheurs de TBS Education pourraient raconter, mieux que l’École, ce que cette recherche change ?"
+            }
+          ],
+          "sources": [
+            {
+              "name": "Penn State named to Fast Company’s ‘Brands That Matter’ list",
+              "publisher": "Penn State",
+              "date": "24 novembre 2026",
+              "url": "https://www.psu.edu/news/impact/story/penn-state-named-fast-companys-brands-matter-list",
+              "type": "Source primaire — annonce, pétition, chiffres de recherche"
+            },
+            {
+              "name": "These 12 brands fought effectively for a cause in 2026",
+              "publisher": "Fast Company",
+              "date": "24 novembre 2026",
+              "url": "https://www.fastcompany.com/91635552/advocates-brands-that-matter-2026-alloy-health-ancestry-birdbe-cure-blindness-project-dairy-farmers-wisconsin-i-am-als-penn-state-university-sandy-hook-promise-trevor-project",
+              "type": "Source primaire — motivation du magazine"
+            },
+            {
+              "name": "Penn State Named Only College on Fast Company’s 2026 ‘Brands That Matter’ List",
+              "publisher": "StateCollege.com",
+              "date": "25 novembre 2026",
+              "url": "https://www.statecollege.com/articles/psu-news/penn-state-named-only-college-on-fast-companys-2026-brands-that-matter-list/",
+              "type": "Presse locale — recoupement"
+            }
+          ]
+        },
+        {
+          "id": "semaine-communication-ia-confiance",
+          "axis": "contenus",
+          "actor": "Groupe Le Monde · Semaine de la communication",
+          "label": "Vérifier",
+          "priority": "À surveiller",
+          "roadmap": "Enjeu · Structurer",
+          "status": "Débat professionnel",
+          "timing": "week",
+          "publicationDate": "2026-11-25",
+          "dateLabel": "Débat et compte rendu : 25 novembre 2026",
+          "title": "Le Monde fait de sa règle d’usage de l’IA une part de sa promesse",
+          "fact": "Le 25 novembre, lors d’un débat organisé à France Télévisions pendant la Semaine de la communication, Louis Dreyfus, président du directoire du groupe Le Monde, rappelle que la charte du journal interdit depuis 2023 d’écrire des articles et de créer des images avec l’IA. L’outil sert d’assistant, par exemple pour une première traduction, relue ensuite. Selon lui, un lecteur qui croirait lire un contenu fait par une machine cesserait de s’abonner. Publicis Groupe France et deux essayistes participaient au débat.",
+          "verdict": "Pour un éditeur qui vend de la confiance, la règle d’usage de l’IA se dit publiquement et devient un argument, au même titre que la signature des journalistes.",
+          "implication": "Pour la règle d’usage de l’IA du pôle : lister ce qui ne sera jamais produit par l’IA (témoignages, portraits, prises de parole des dirigeants), ce qu’elle peut assister (traduction, déclinaisons) avec relecture, et décider si cette règle est rendue publique.",
+          "limits": "Comptes rendus de presse professionnelle d’un débat ; positions individuelles. Les chiffres cités sur l’audience venue des moteurs et des assistants relèvent du pôle Growth, Digital & Data et ne sont pas repris.",
+          "sources": [
+            {
+              "name": "IA et communication : entre révolution des métiers et souveraineté, les professionnels cherchent leur place",
+              "publisher": "The Media Leader France",
+              "date": "26 novembre 2026",
+              "url": "https://fr.themedialeader.com/ia-et-communication-entre-revolution-des-metiers-et-souverainete-les-professionnels-cherchent-leur-place/",
+              "type": "Presse professionnelle — intervenants et citations"
+            },
+            {
+              "name": "IA : les médias et la communication en quête d’un nouveau modèle économique et intellectuel",
+              "publisher": "CB News",
+              "date": "25 novembre 2026",
+              "url": "https://www.cbnews.fr/medias/ia-les-medias-communication-quete-nouveau-modele-economique-intellectuel",
+              "type": "Presse professionnelle — recoupement"
+            }
+          ]
+        },
+        {
+          "id": "leicester-vice-chancelier-sri-lanka",
+          "axis": "influence",
+          "actor": "University of Leicester",
+          "label": "Comparer",
+          "priority": "À surveiller",
+          "roadmap": "Share of voice",
+          "status": "Déplacement de direction relayé par la presse locale",
+          "timing": "week",
+          "publicationDate": "2026-11-24",
+          "dateLabel": "Visite : 23 au 27 novembre 2026 · articles du 24, 25 et 27 novembre",
+          "title": "Le vice-chancelier de Leicester rentre au Sri Lanka, et la presse locale suit chaque étape",
+          "fact": "Le 23 novembre, Sir Nishan Canagarajah, vice-chancelier de l’University of Leicester, revient au St John’s College de Jaffna, où il a étudié, y dévoile une plaque commémorative et finance personnellement un fonds pour les élèves, en mémoire des membres de l’école morts pendant le conflit. Il rencontre ensuite la direction de l’Université de Jaffna, puis, le 25 novembre, la Première ministre Harini Amarasuriya. La presse sri-lankaise publie au moins quatre articles en cinq jours, dont un entretien le 27 novembre.",
+          "verdict": "La trajectoire personnelle du dirigeant sert de fil au récit, et la presse du pays visité le prolonge étape par étape.",
+          "implication": "Pour les déplacements internationaux de la direction de TBS Education : préparer avec les partenaires et les diplômés locaux un récit en plusieurs étapes et une liste de médias du pays visité, plutôt qu’un compte rendu unique au retour.",
+          "limits": "Récit établi d’après la presse sri-lankaise ; l’article de l’université n’a pas pu être rouvert. Le montant du don (6 millions de roupies) n’est donné que par Jaffna Monitor. La trajectoire du dirigeant est propre à ce cas. Les volets partenariats de formation et recrutement relèvent d’autres pôles.",
+          "sources": [
+            {
+              "name": "A Knight Returns to Jaffna to Honour the Dead and Open Doors for the Living",
+              "publisher": "Jaffna Monitor",
+              "date": "24 novembre 2026",
+              "url": "https://www.jaffnamonitor.com/a-knight-returns-to-jaffna-to-honour-the-dead-and-open-doors-for-the-living/",
+              "type": "Presse locale — programme de la visite"
+            },
+            {
+              "name": "University of Leicester Vice-Chancellor establishes education fund at his alma mater in Jaffna",
+              "publisher": "Gold FM News (Hiru News)",
+              "date": "24 novembre 2026",
+              "url": "https://hirunews.lk/goldfmnews/502726/university-of-leicester-vice-chancellor-establishes-education-fund-at-his-alma-mater-in-jaffna",
+              "type": "Presse nationale — recoupement"
+            },
+            {
+              "name": "PM meets Sir Nishan Canagarajah discusses new opportunities for Sri Lankan students",
+              "publisher": "Newswire",
+              "date": "25 novembre 2026",
+              "url": "https://www.newswire.lk/2026/11/25/pm-meets-sir-nishan-canagarajah-discusses-new-opportunities-for-sri-lankan-students/",
+              "type": "Presse nationale — rencontre avec la Première ministre"
+            },
+            {
+              "name": "Leicester’s Sri Lankan-born Vice-Chancellor on degrees at home, space engineering and a September start",
+              "publisher": "Newswire",
+              "date": "27 novembre 2026",
+              "url": "https://www.newswire.lk/2026/11/27/leicesters-sri-lankan-born-vice-chancellor-on-degrees-at-home-space-engineering-and-a-september-start/",
+              "type": "Presse nationale — entretien"
+            }
+          ]
+        },
+        {
+          "id": "tiktok-verificateur-contenus-ia",
+          "axis": "influence",
+          "actor": "TikTok",
+          "label": "Tester",
+          "priority": "Important",
+          "roadmap": "Anticipation · Enjeu · Structurer",
+          "status": "Outils publiés, déploiement mondial de la détection de ressemblance",
+          "timing": "context",
+          "publicationDate": "2026-11-20",
+          "dateLabel": "Annonce : 20 novembre 2026",
+          "title": "TikTok ouvre à tous un vérificateur de contenus générés par IA",
+          "fact": "Le 20 novembre, TikTok met en ligne un vérificateur public : sans compte, chacun peut déposer une image ou une vidéo pour savoir si elle a été produite avec les outils d’IA de la plateforme, grâce aux métadonnées C2PA (Content Credentials) et à un filigrane invisible maison. La plateforme commence aussi le déploiement mondial de la détection de ressemblance, qui permet aux créateurs et personnalités éligibles, après vérification d’identité, de repérer des vidéos générées à partir de leur visage. Elle dit avoir étiqueté plus de cinq milliards de vidéos IA.",
+          "verdict": "La provenance d’un contenu devient vérifiable par le public lui-même, au moment où l’AI Act impose le marquage des contenus générés.",
+          "implication": "Pour la Content Factory et la mission Pilotage : tester les fichiers produits avec les outils d’IA de l’équipe (métadonnées conservées ou non à l’export) et prévoir la conduite à tenir si un visage de TBS Education (dirigeant, enseignant, étudiant) est imité.",
+          "limits": "Annonce de la plateforme, chiffres déclaratifs. Le vérificateur ne reconnaît que les outils de TikTok, pas les autres générateurs (Net Influencer). Pays et critères d’éligibilité de la détection de ressemblance non précisés. Publié avant la fenêtre et non traité en S48.",
+          "sources": [
+            {
+              "name": "More tools to provide clarity and control around AI-generated content",
+              "publisher": "TikTok Newsroom",
+              "date": "20 novembre 2026",
+              "url": "https://newsroom.tiktok.com/more-tools-to-provide-clarity-and-control-around-ai-generated-content?lang=en-GB",
+              "type": "Annonce primaire"
+            },
+            {
+              "name": "TikTok Launches Public AI Content Checker, Begins Global Rollout Of Likeness Detection",
+              "publisher": "Net Influencer",
+              "date": "23 novembre 2026",
+              "url": "https://www.netinfluencer.com/tiktok-launches-public-ai-content-checker-begins-global-rollout-of-likeness-detection/",
+              "type": "Presse spécialisée — limites du vérificateur"
+            }
+          ]
+        },
+        {
+          "id": "lafayette-capsule-bicentenaire",
+          "axis": "communautes",
+          "actor": "Lafayette College",
+          "label": "S’inspirer",
+          "priority": "À surveiller",
+          "roadmap": "Considération",
+          "status": "Activation d’anniversaire",
+          "timing": "week",
+          "publicationDate": "2026-11-23",
+          "dateLabel": "Publication : 23 novembre 2026 · cérémonie : 19 novembre 2026",
+          "title": "Lafayette College referme ses capsules temporelles avec les idées de ses étudiants",
+          "fact": "Le 23 novembre, Lafayette College raconte la cérémonie du 19 novembre au cours de laquelle la présidente et les archivistes ont replacé dans la pierre angulaire de South College le contenu des capsules temporelles de 1833, 1932 et 1962, avec une nouvelle capsule du bicentenaire. Les étudiants ont proposé sur les réseaux sociaux les objets à y glisser : lettres de leurs représentants étudiants, proclamations d’élus, tee-shirt du bicentenaire, graines. Les archives ont publié une exposition en ligne qui photographie et décrit chaque objet.",
+          "verdict": "L’anniversaire devient une collecte participative : les étudiants choisissent les traces, les archives en font un contenu durable.",
+          "implication": "Pour un temps fort institutionnel de TBS Education : associer étudiants, alumni et personnels au choix des traces à conserver, et prévoir dès le départ la forme durable (exposition en ligne, série courte) qui prolongera l’événement.",
+          "limits": "Format lié à un bicentenaire et à des archives anciennes. Nombre de propositions, audience et budget non publiés.",
+          "sources": [
+            {
+              "name": "Time capsules resealed for future generations in ceremony at South College",
+              "publisher": "Lafayette College",
+              "date": "23 novembre 2026",
+              "url": "https://news.lafayette.edu/2026/11/23/time-capsules-resealed-for-future-generations-in-ceremony-at-south-college/",
+              "type": "Source primaire, proposée par ChatGPT"
+            }
+          ]
+        },
+        {
+          "id": "air-france-marque-employeur-mecaniciens",
+          "axis": "communautes",
+          "actor": "Air France · Insign",
+          "label": "Comparer",
+          "priority": "À surveiller",
+          "roadmap": "Considération · Enjeu · Monter en puissance",
+          "status": "Première campagne de marque employeur",
+          "timing": "context",
+          "publicationDate": "2026-11-17",
+          "dateLabel": "Publication : 17 novembre 2026",
+          "title": "Air France recrute ses mécaniciens avec ses propres mécaniciens à l’affiche",
+          "fact": "Le 17 novembre, CB News présente la première campagne de marque employeur d’Air France, signée « La mécanique en grand » et conçue avec l’agence Insign. Elle vise 1 200 mécaniciens et techniciens de maintenance sur trois ans. Les visuels, cadrés en contre-plongée, montrent de vrais professionnels de l’entreprise, sans mannequins ni reconstitutions, dont un parcours du conseil bancaire à la mécanique moteur après une reconversion de neuf mois proposée par l’entreprise. Affichage près des aéroports franciliens et des zones industrielles, réseaux sociaux et partenariat avec des créateurs en décembre.",
+          "verdict": "La preuve de la promesse employeur passe par les salariés eux-mêmes et par un parcours de reconversion raconté, pas par un slogan sur les valeurs.",
+          "implication": "Pour la marque employeur de TBS Education et les contenus alumni : privilégier des personnes réelles et des parcours précis, avec leur accord écrit, et prévoir la mention de collaboration si des créateurs relaient la campagne.",
+          "limits": "Source unique de presse professionnelle, d’après l’annonceur. Objectif de recrutement déclaré ; résultats non publiés. Publié avant la fenêtre et non traité en S48.",
+          "sources": [
+            {
+              "name": "Air France embauche en contre-plongée",
+              "publisher": "CB News",
+              "date": "17 novembre 2026",
+              "url": "https://www.cbnews.fr/marques/air-france-embauche-contre-plongee",
+              "type": "Presse professionnelle"
+            }
+          ]
+        },
+        {
+          "id": "3icom-francais-origine-contenus-ia",
+          "axis": "pilotage",
+          "actor": "3icom",
+          "label": "Surveiller",
+          "priority": "À surveiller",
+          "roadmap": "Anticipation · Enjeu · Structurer",
+          "status": "Étude d’opinion publiée",
+          "timing": "week",
+          "publicationDate": "2026-11-23",
+          "dateLabel": "Publication : 23 novembre 2026 · terrain : août 2026",
+          "title": "Trois Français sur quatre disent ne plus distinguer un contenu humain d’un contenu généré par IA",
+          "fact": "Le 23 novembre, CB News publie une étude de l’agence de communication 3icom menée en août 2026 auprès de 1 050 personnes représentatives des Français de 18 ans et plus. 76 % disent ne plus pouvoir distinguer avec certitude un contenu produit par un humain d’un contenu généré par l’IA (82 % des 65 ans et plus, 67 % des 25-34 ans). 91 % souhaitent un étiquetage clair des contenus médiatiques générés par l’IA, et 88 % font davantage confiance à une information dont l’auteur est clairement identifié.",
+          "verdict": "L’attente d’étiquetage et d’auteur identifié est presque unanime dans les réponses déclarées, à la veille de l’obligation européenne de marquage.",
+          "implication": "Pour la règle d’usage de l’IA du pôle : prévoir une mention lisible sur les contenus produits ou modifiés avec l’IA, et signer les contenus éditoriaux (nom, fonction) pour que l’auteur soit identifiable.",
+          "limits": "Étude d’une agence de communication, réponses déclaratives ; institut de terrain et questionnaire non précisés dans l’article. Source unique.",
+          "sources": [
+            {
+              "name": "IA et information : les Français n’ont plus de certitude sur l’origine d’un contenu",
+              "publisher": "CB News",
+              "date": "23 novembre 2026",
+              "url": "https://www.cbnews.fr/etudes/ia-information-les-francais-n-ont-plus-certitude-origine-contenu",
+              "type": "Presse professionnelle — étude 3icom"
+            }
+          ]
+        },
+        {
+          "id": "boursobank-plateforme-moins-plus",
+          "axis": "horschamp",
+          "actor": "BoursoBank · Buzzman · New Normal · iProspect",
+          "label": "Comparer",
+          "priority": "Important",
+          "roadmap": "Considération",
+          "status": "Plateforme de marque lancée",
+          "timing": "week",
+          "publicationDate": "2026-11-23",
+          "dateLabel": "Affichage : à partir du 23 novembre 2026 · numérique : à partir du 26 novembre 2026",
+          "title": "BoursoBank traduit sa promesse en scènes de vie concrètes, film après film",
+          "fact": "Le 23 novembre, BoursoBank lance sa plateforme « Moins de banque, plus d’argent. » : 17 visuels et 8 films signés Buzzman montrent un concert, un voyage, des travaux, un mariage ou un dîner de famille rendus possibles par l’argent économisé. L’identité, revue par New Normal, garde le rose et simplifie la flèche, avec davantage de vraies personnes à l’image. La banque annonce près de 16 000 faces d’affichage, une bâche de 1 700 m² sur le Centre Pompidou, et une seconde vague du 30 novembre au 6 décembre.",
+          "verdict": "La promesse reste la même d’un support à l’autre ; chaque déclinaison change de scène de vie pour la rendre concrète.",
+          "implication": "Pour la campagne de marque 360 : vérifier que chaque déclinaison (film, affiche de salon, format social) porte sa propre preuve vérifiable de la promesse de TBS Education, et que les repères graphiques suffisent à identifier l’École sans logo dominant.",
+          "limits": "Communiqués de l’annonceur et presse professionnelle. Le total de 16 000 faces vient du communiqué ; The Media Leader et CB News détaillent plus de 6 200 affiches et près de 700 écrans dans les métros de Paris, Lille et Marseille, puis environ 9 600 faces en seconde vague. Budget, réception et effet non publiés.",
+          "sources": [
+            {
+              "name": "BoursoBank dévoile sa nouvelle plateforme de marque « Moins de banque, plus d’argent. »",
+              "publisher": "BoursoBank",
+              "date": "23 novembre 2026",
+              "url": "https://www.boursobank-group.com/fr/espace-presse/communiques-de-presse/boursobank-devoile-sa-nouvelle-plateforme-de-marque-moins-de-banque-plus-d-argent-",
+              "type": "Source primaire, proposée par ChatGPT"
+            },
+            {
+              "name": "BoursoBank privatise le métro avec iProspect",
+              "publisher": "The Media Leader France",
+              "date": "23 novembre 2026",
+              "url": "https://fr.themedialeader.com/boursobank-lance-moins-de-banque-plus-dargent-avec-iprospect/",
+              "type": "Presse professionnelle — plan média"
+            },
+            {
+              "name": "BoursoBank dévoile sa nouvelle plateforme de marque",
+              "publisher": "CB News",
+              "date": "23 novembre 2026",
+              "url": "https://www.cbnews.fr/marques/boursobank-devoile-sa-nouvelle-plateforme-marque",
+              "type": "Presse professionnelle — recoupement"
+            }
+          ]
+        }
+      ],
+      "perspectives": [
+        {
+          "id": "panorama",
+          "name": "Le panorama",
+          "question": "Que retenir de la semaine ?",
+          "text": "",
+          "signals": [
+            "penn-state-brands-that-matter",
+            "semaine-communication-ia-confiance",
+            "leicester-vice-chancelier-sri-lanka",
+            "tiktok-verificateur-contenus-ia",
+            "lafayette-capsule-bicentenaire",
+            "air-france-marque-employeur-mecaniciens",
+            "3icom-francais-origine-contenus-ia",
+            "boursobank-plateforme-moins-plus"
+          ]
+        },
+        {
+          "id": "fil-rouge",
+          "name": "Le fil rouge",
+          "question": "Qu’est-ce qui relie les sujets ?",
+          "text": "La preuve passe par des personnes identifiables. Penn State fait parler les bénéficiaires de sa recherche ; BoursoBank et Air France mettent de vraies personnes à l’image ; Lafayette laisse ses étudiants choisir les traces de son bicentenaire ; Le Monde exclut l’IA de l’écriture et 88 % des Français interrogés par 3icom font davantage confiance à un auteur identifié. TikTok, de son côté, rend vérifiable l’origine des contenus générés.",
+          "signals": [
+            "penn-state-brands-that-matter",
+            "boursobank-plateforme-moins-plus",
+            "air-france-marque-employeur-mecaniciens",
+            "lafayette-capsule-bicentenaire",
+            "semaine-communication-ia-confiance",
+            "3icom-francais-origine-contenus-ia",
+            "tiktok-verificateur-contenus-ia"
+          ]
+        },
+        {
+          "id": "tensions",
+          "name": "Les tensions",
+          "question": "Quelles dynamiques lire ensemble ?",
+          "text": "Production contre confiance : l’IA accélère les déclinaisons, mais le public dit vouloir savoir ce qu’elle a produit et qui signe. Vérifiable contre fragile : les marquages permettent de prouver l’origine d’un contenu, mais disparaissent facilement à l’export. Témoignage contre institution : les récits portés par des bénéficiaires ou des salariés convainquent, mais exigent accord, suivi et exactitude.",
+          "signals": [
+            "3icom-francais-origine-contenus-ia",
+            "tiktok-verificateur-contenus-ia",
+            "semaine-communication-ia-confiance",
+            "penn-state-brands-that-matter",
+            "air-france-marque-employeur-mecaniciens"
+          ]
+        },
+        {
+          "id": "concurrence",
+          "name": "La lecture concurrentielle",
+          "question": "Où se jouera la différenciation ?",
+          "text": "Une distinction obtenue hors des classements académiques, auprès d’un média de marques, montre qu’un établissement peut se distinguer par un récit d’utilité publique plutôt que par ses indicateurs. Cette lecture ne mesure pas la position des écoles concurrentes.",
+          "signals": [
+            "penn-state-brands-that-matter",
+            "leicester-vice-chancelier-sri-lanka"
+          ]
+        }
+      ],
+      "agenda": [
+        {
+          "date": "2026-12-01",
+          "dateLabel": "1er – 3 décembre",
+          "title": "38e Forum Cap’Com, Biarritz",
+          "why": "Rendez-vous de la communication publique ; palmarès du Grand Prix le 2 décembre, où Le Mans Université est le seul établissement d’enseignement supérieur nommé.",
+          "axis": "marque",
+          "status": "Confirmé",
+          "source": {
+            "publisher": "Cap’Com",
+            "url": "https://www.cap-com.org/le-38e-forum-de-la-communication-publique-et-territoriale"
+          }
+        },
+        {
+          "date": "2026-12-01",
+          "dateLabel": "1er décembre",
+          "title": "Giving Tuesday France",
+          "why": "Journée du don relayée en France par Giving Tuesday France, avec des kits de communication prêts à l’emploi : repère pour tester un appel commun aux différentes formes d’engagement des alumni.",
+          "axis": "communautes",
+          "status": "Confirmé",
+          "source": {
+            "publisher": "Giving Tuesday France (Carenews)",
+            "url": "https://www.carenews.com/giving-tuesday-france/evenements/giving-tuesday-2026-la-derniere-ligne-droite-avant-le-jour-j"
+          }
+        },
+        {
+          "date": "2026-12-02",
+          "dateLabel": "2 décembre",
+          "title": "AI Act : fin du délai de grâce pour le marquage des contenus par les outils déjà sur le marché",
+          "why": "Les outils de génération utilisés par l’équipe devront marquer leurs contenus : vérifier leurs paramètres et la règle interne d’étiquetage.",
+          "axis": "pilotage",
+          "status": "Confirmé",
+          "source": {
+            "publisher": "Faegre Drinker",
+            "url": "https://www.faegredrinker.com/en/insights/publications/2026/7/eu-ai-act-commission-confirms-transparency-code-of-practice-as-adequate-and-publishes-final-version-of-its-guidelines-on-transparency-obligations"
+          }
+        },
+        {
+          "date": "2026-12-07",
+          "dateLabel": "Début décembre",
+          "title": "Classement Financial Times des business schools européennes",
+          "why": "Publié début décembre les années précédentes : préparer éléments de langage et visuels selon plusieurs scénarios de résultat.",
+          "axis": "marque",
+          "status": "Indicatif",
+          "note": "Date déduite des éditions précédentes.",
+          "source": {
+            "publisher": "Frankfurt School (édition 2025)",
+            "url": "https://www.frankfurt-school.de/en/home/news/2025/12/financial-times-european-business-school-ranking"
+          }
+        },
+        {
+          "date": "2026-12-07",
+          "dateLabel": "7 – 8 décembre",
+          "title": "Assemblée nationale : examen en commission du projet de loi de régulation du supérieur privé",
+          "why": "Première lecture des députés, en commission des affaires culturelles et de l’éducation, avec Anne Genetet pour rapporteure (désignée le 18 novembre) : repérer les changements sur les mentions obligatoires des supports.",
+          "axis": "programmes",
+          "status": "Confirmé",
+          "source": {
+            "publisher": "Thotis",
+            "url": "https://thotismedia.com/regulation-superieur-prive-anne-genetet-nommee-rapporteure-pjl"
+          }
+        },
+        {
+          "date": "2026-12-09",
+          "dateLabel": "9 décembre",
+          "title": "Sénat : vote sur l’ensemble du projet de loi de finances 2027",
+          "why": "Premier signal sur le sort de l’article 42, deux jours avant la clôture des habilitations SOLTéA.",
+          "axis": "programmes",
+          "status": "Confirmé",
+          "source": {
+            "publisher": "NosParlementaires",
+            "url": "https://nosparlementaires.fr/actualites/budget-2027-calendrier-assemblee-cinq-semaines"
+          }
+        },
+        {
+          "date": "2026-12-11",
+          "dateLabel": "11 décembre",
+          "title": "SOLTéA : clôture des demandes d’habilitation pour le solde 2027 de la taxe d’apprentissage",
+          "why": "Préalable à toute campagne entreprises, deux jours après le vote du Sénat : vérifier avec les équipes concernées que l’habilitation est engagée.",
+          "axis": "programmes",
+          "status": "Confirmé",
+          "source": {
+            "publisher": "Via Compétences",
+            "url": "https://www.via-competences.fr/actualites/solde-de-la-taxe-dapprentissage-campagne-2027"
+          }
+        },
+        {
+          "date": "2026-12-12",
+          "dateLabel": "12 décembre",
+          "title": "Salon de l’Étudiant Grandes écoles, Toulouse",
+          "why": "Temps fort de visibilité face aux écoles concurrentes, quelques jours avant la mise en ligne de l’offre Parcoursup.",
+          "axis": "evenements",
+          "status": "Confirmé",
+          "source": {
+            "publisher": "L’Etudiant",
+            "url": "https://www.letudiant.fr/etudes/salons/ville-toulouse.html"
+          }
+        },
+        {
+          "date": "2026-12-14",
+          "dateLabel": "Semaine du 14 décembre",
+          "title": "Assemblée nationale : examen du projet de loi de régulation de l’enseignement supérieur privé",
+          "why": "Mentions obligatoires sur les supports de présentation des formations et agréments : suivre les modifications des députés.",
+          "axis": "programmes",
+          "status": "Confirmé",
+          "source": {
+            "publisher": "Thotis",
+            "url": "https://thotismedia.com/universites-licence-examen-texte-superieur-prive-decembre/"
+          }
+        },
+        {
+          "date": "2026-12-17",
+          "dateLabel": "17 décembre",
+          "title": "Budget 2027 : fin du délai constitutionnel de 70 jours",
+          "why": "Au-delà, le gouvernement peut recourir aux ordonnances : date limite raisonnable pour arrêter le scénario de la campagne taxe d’apprentissage.",
+          "axis": "programmes",
+          "status": "Confirmé",
+          "source": {
+            "publisher": "LCP",
+            "url": "https://lcp.fr/actualites/budget-2027-rejete-quelles-sont-les-prochaines-etapes-au-parlement-444753"
+          }
+        },
+        {
+          "date": "2026-12-17",
+          "dateLabel": "17 décembre",
+          "title": "Parcoursup 2027 : mise en ligne de la carte des formations",
+          "why": "Début de la recherche active des lycéens : messages de marque et supports Bachelor à jour.",
+          "axis": "programmes",
+          "status": "Confirmé",
+          "source": {
+            "publisher": "L’Etudiant",
+            "url": "https://www.letudiant.fr/etudes/parcoursup/on-connait-le-calendrier-de-parcoursup-2027.html"
+          }
+        },
+        {
+          "date": "2027-01-01",
+          "dateLabel": "1er janvier",
+          "title": "Réseaux sociaux : interdiction aux moins de 15 ans étendue aux comptes existants",
+          "why": "Vérification d’âge annoncée pour tous les utilisateurs. Les lycéens ciblés ne sont pas concernés par l’interdiction, mais les parcours d’inscription des plateformes peuvent évoluer.",
+          "axis": "influence",
+          "status": "Confirmé",
+          "source": {
+            "publisher": "CIDJ",
+            "url": "https://www.cidj.com/bien-vivre/sa-vie-numerique/les-reseaux-sociaux-interdits-aux-jeunes-de-moins-de-15-ans-des-la-rentree"
+          }
+        },
+        {
+          "date": "2027-01-07",
+          "dateLabel": "7 – 9 janvier",
+          "title": "Salon Infosup, Toulouse (MEETT)",
+          "why": "Grand rendez-vous régional de l’orientation : stand, prises de parole et contenus sociaux à planifier dès décembre.",
+          "axis": "evenements",
+          "status": "Indicatif",
+          "note": "Dates du 7 au 9 janvier 2027 confirmées par un exposant et par la contribution ChatGPT ; page de l’organisateur non consultée.",
+          "source": {
+            "publisher": "Toulouse School of Economics",
+            "url": "https://www.tse-fr.eu/fr/actualites/rdv-salon-infosup-du-7-9-janvier-2027"
+          }
+        },
+        {
+          "date": "2027-01-15",
+          "dateLabel": "15 janvier",
+          "title": "CASE : clôture de l’enquête internationale sur l’engagement des alumni (exercice 2026)",
+          "why": "Mesure l’engagement selon quatre modes (don, bénévolat, expérience, communication) : référence possible pour définir l’engagement des alumni de TBS Education.",
+          "axis": "communautes",
+          "status": "Confirmé",
+          "source": {
+            "publisher": "CASE",
+            "url": "https://www.case.org/case-global-alumni-engagement-metrics-survey"
+          }
+        },
+        {
+          "date": "2027-01-18",
+          "dateLabel": "18 janvier",
+          "title": "Parcoursup 2027 : ouverture des inscriptions et des vœux",
+          "why": "Pic d’attention des lycéens et des parents : temps forts de marque et contenus à caler en amont.",
+          "axis": "programmes",
+          "status": "Confirmé",
+          "source": {
+            "publisher": "L’Etudiant",
+            "url": "https://www.letudiant.fr/etudes/parcoursup/on-connait-le-calendrier-de-parcoursup-2027.html"
+          }
+        },
+        {
+          "date": "2027-01-30",
+          "dateLabel": "30 janvier",
+          "title": "Salon de l’Étudiant formations et recrutement en alternance, Toulouse",
+          "why": "Public différent des salons post-bac : messages alternance et preuves entreprises à mobiliser.",
+          "axis": "evenements",
+          "status": "Confirmé",
+          "source": {
+            "publisher": "L’Etudiant",
+            "url": "https://www.letudiant.fr/etudes/salons/ville-toulouse.html"
+          }
+        }
+      ],
+      "actions": [
+        {
+          "title": "Préparer trois récits d’impact de la recherche portés par leurs bénéficiaires",
+          "owner": "Mission 02 Éditorial & contenus, avec le thought leadership — proposé",
+          "horizon": "Premier trimestre 2027",
+          "result": "Trois sujets validés avec les chercheurs concernés : un bénéficiaire (entreprise, territoire, diplômé), ce que la recherche a changé pour lui, le format (témoignage vidéo, fiche courte, tribune) et l’accord écrit de la personne.",
+          "signal": "penn-state-brands-that-matter"
+        },
+        {
+          "title": "Vérifier le marquage des contenus produits avec les outils d’IA de l’équipe",
+          "owner": "Mission 07 Pilotage, IA & transformation, avec la Content Factory — proposé",
+          "horizon": "Décembre 2026",
+          "result": "Pour chaque outil : marquage annoncé par l’éditeur, test d’un fichier exporté (métadonnées conservées ou non), mention prévue sur le contenu publié, et conduite à tenir en cas d’imitation d’un visage de TBS Education.",
+          "signal": "tiktok-verificateur-contenus-ia"
+        },
+        {
+          "title": "Tester la grille « une déclinaison, une preuve » sur la campagne de marque 360",
+          "owner": "Mission 01 Marque & corporate — proposé",
+          "horizon": "Avant la validation des déclinaisons de la campagne 360",
+          "result": "Un tableau : chaque déclinaison (film, affiche de salon, format social), la preuve vérifiable qu’elle porte, la personne réelle montrée et le repère graphique qui identifie l’École.",
+          "signal": "boursobank-plateforme-moins-plus"
+        }
+      ],
+      "coverage": {
+        "marque": "Un signal, le cas d’école : Penn State distinguée par Fast Company. Aucune nouvelle identité d’établissement datée de la fenêtre ; la contestation de l’identité sportive de Warwick (12 novembre) est antérieure.",
+        "contenus": "Un signal : la règle d’usage de l’IA du Monde, rappelée pendant la Semaine de la communication. Le podcast étudiant d’UCL, proposé par ChatGPT, est écarté : sa page n’a pas pu être rouverte pour cette édition.",
+        "influence": "Deux signaux : la tournée du vice-chancelier de Leicester au Sri Lanka, et le vérificateur de contenus IA de TikTok (20 novembre, non traité en S48).",
+        "programmes": "Aucun signal. Article 42 du projet de loi de finances : aucune position de la commission des finances ni aucun vote du Sénat n’a été trouvé dans les sources lues. La suppression de la réduction d’impôt pour frais de scolarité relève de l’offre.",
+        "evenements": "Aucun signal dans la fenêtre. Forum Cap’Com, Salon de l’Étudiant et Infosup restent à l’agenda.",
+        "communautes": "Deux signaux : les capsules du bicentenaire de Lafayette College, et la première campagne de marque employeur d’Air France (17 novembre, non traitée en S48). Aucun dispositif Giving Tuesday d’établissement daté de la fenêtre n’a passé le seuil.",
+        "pilotage": "Un signal : l’étude 3icom sur l’origine des contenus. L’échéance de l’AI Act sur le marquage (2 décembre) reste à l’agenda ; aucune annonce d’éditeur d’outils n’a été trouvée dans la fenêtre.",
+        "horschamp": "Un signal : la plateforme de marque de BoursoBank. Air France, Le Monde, 3icom et TikTok sont aussi des regards hors enseignement supérieur."
+      },
+      "notice": "Édition de 8 signaux, dont 2 contextes antérieurs non traités en S48. Elle consolide la contribution de ChatGPT du 24 novembre (module A, campagnes et cas d’école) et la collecte de Claude du 23 au 29 novembre ; toutes les sources ont été rouvertes le 30 novembre. Le podcast d’UCL est écarté faute de relecture possible de sa page ; le signal de Leicester s’appuie sur la presse sri-lankaise. Des contributions d’autres IA (Gemini, Perplexity, Mistral) pourront être consolidées ensuite. Les sujets d’offre, d’admission et d’acquisition relèvent des pôles Marketing de l’offre et Growth, Digital & Data, ou de la Veille Concurrents & ESR."
     }
   ]
 }
