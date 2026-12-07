@@ -3281,6 +3281,581 @@
         "horschamp": "Un signal : la plateforme de marque de BoursoBank. Air France, Le Monde, 3icom et TikTok sont aussi des regards hors enseignement supérieur. La campagne « Toyota, l’hybride de confiance », proposée par ChatGPT, est écartée : lancée en octobre, sa série documentaire n’est décrite qu’en une phrase dans le communiqué du 27 novembre."
       },
       "notice": "Édition de 12 signaux, dont 2 contextes antérieurs non traités en S48. Publiée le 30 novembre au matin avec 8 signaux, elle a été consolidée le même jour avec la contribution S49 de ChatGPT (module A, campagnes et cas d’école), en deux passes : l’Icam devient le cas d’école ; Waseda et UCL, l’exposition Six Degrees et le Giving Day de l’American University of Sharjah sont ajoutés ; Toyota France est finalement écarté. Elle intègre aussi la contribution ChatGPT du 24 novembre et la collecte de Claude ; toutes les sources citées ont été rouvertes, y compris les pages d’UCL et de l’University of Leicester. Les sujets d’offre, d’admission et d’acquisition relèvent d’autres pôles ou de la Veille Concurrents & ESR."
+    },
+    {
+      "id": "2026-12-07-s50",
+      "title": "L’étiquette avant la portée",
+      "date": "2026-12-07",
+      "dateLabel": "7 décembre 2026",
+      "period": "30 novembre – 6 décembre 2026",
+      "periodStart": "2026-11-30",
+      "periodEnd": "2026-12-06",
+      "status": "S50 · Collecte de Claude",
+      "intro": "Le 2 décembre, l’obligation européenne de marquage des contenus générés par IA est entrée en application pour les outils déjà sur le marché, et Instagram a annoncé le même jour qu’un contenu réaliste généré par IA sans étiquette ne serait plus recommandé. Canva constate que la gouvernance de marque peine à suivre les volumes, Jacadi assume un conte de Noël réalisé avec l’IA. Spotify, YouTube et des marques relancent les récapitulatifs de fin d’année, Tufts fait du nombre de donateurs l’objectif de son Giving Tuesday, et le Sénat maintient la suppression des fonds libres de la taxe d’apprentissage.",
+      "stake": "Trois lectures pour le pôle : intégrer l’étiquette IA au circuit de validation des publications, puisque son oubli coûte désormais de la portée ; documenter la relecture humaine, qui distingue un contenu assisté d’un contenu à signaler ; préparer une campagne taxe d’apprentissage qui invite chaque entreprise à désigner explicitement TBS Education, le Sénat n’ayant pas rétabli les fonds non affectés. Le récapitulatif de fin d’année est une piste à tester, pas une urgence.",
+      "featuredSignal": "instagram-ia-non-etiquetee-recommandations",
+      "featuredFact": "Pas d’étiquette, pas de portée",
+      "featuredTitle": "Instagram ne recommande plus les contenus réalistes générés par IA qui ne sont pas étiquetés.",
+      "featuredNote": "Annonce du 2 décembre, le jour où l’AI Act impose le marquage aux outils déjà sur le marché : les contenus restent visibles des abonnés, mais des omissions répétées privent tout le compte de recommandations.",
+      "featuredLabel": "Influence, RP & social media · annonce du 2 décembre 2026",
+      "word": {
+        "term": "Hypertrucage",
+        "definition": "Terme officiel français pour « deepfake » : image, son ou vidéo générés ou modifiés par IA qui imitent de façon réaliste des personnes, des lieux ou des événements existants.",
+        "context": "Depuis le 2 décembre, l’AI Act impose aux organisations qui diffusent un hypertrucage de le signaler ; Instagram retire des recommandations les contenus réalistes générés par IA non étiquetés.",
+        "caution": "La mention peut être allégée pour une œuvre manifestement artistique, satirique ou fictive. Périmètre exact et forme de la mention à valider avec le juridique.",
+        "signal": "ai-act-marquage-2-decembre"
+      },
+      "kpiLinks": {
+        "consideration": [
+          "wrapped-recapitulatifs-fin-annee",
+          "tufts-giving-tuesday-paliers",
+          "jacadi-conte-ia-50-ans",
+          "ebiquity-system1-creation-efficacite"
+        ],
+        "sov": [
+          "wrapped-recapitulatifs-fin-annee",
+          "instagram-ia-non-etiquetee-recommandations"
+        ],
+        "anticipation": [
+          "ai-act-marquage-2-decembre",
+          "instagram-ia-non-etiquetee-recommandations",
+          "article-42-senat-fonds-libres",
+          "canva-etude-marques-trop-ia"
+        ]
+      },
+      "signals": [
+        {
+          "id": "instagram-ia-non-etiquetee-recommandations",
+          "axis": "influence",
+          "actor": "Instagram · Facebook (Meta)",
+          "caseStudy": true,
+          "label": "Vérifier",
+          "priority": "Critique",
+          "roadmap": "Anticipation · Share of voice",
+          "status": "Règle annoncée, déploiement en cours",
+          "timing": "week",
+          "publicationDate": "2026-12-02",
+          "dateLabel": "Annonce : 2 décembre 2026",
+          "title": "Instagram ne recommande plus les contenus réalistes générés par IA qui ne sont pas étiquetés",
+          "fact": "Le 2 décembre, Instagram annonce que les photos et vidéos photoréalistes et les audios d’apparence réaliste générés par IA sans étiquette ne seront plus proposés dans Explore, les suggestions de Reels ou les recommandations du fil : ils restent visibles des abonnés existants. En cas d’omissions répétées, tout le compte peut perdre l’accès aux recommandations, y compris pour des publications qui n’exigeaient pas d’étiquette. La détection repose sur les déclarations des créateurs et les métadonnées C2PA et IPTC. Dessins, animations et retouches mineures sont exemptés. Facebook applique la même règle.",
+          "verdict": "L’étiquette IA cesse d’être une simple obligation de transparence : son oubli se paie désormais en portée, et à l’échelle du compte entier.",
+          "implication": "Pour les comptes sociaux de TBS Education : ajouter au circuit de validation une case « contenu généré ou modifié par IA » qui déclenche l’étiquette avant publication, et vérifier que les visuels produits avec des outils d’IA ne perdent pas leurs métadonnées à l’export, pour éviter qu’une omission pénalise tout le compte.",
+          "limits": "Faits rapportés par la presse spécialisée ; la page de transparence de Meta et la publication d’Instagram n’ont pas pu être lues. Date d’entrée en vigueur non précisée, déploiement en cours. Meta reconnaît ne pas pouvoir repérer tous les contenus. Effet réel sur la portée non mesuré.",
+          "sources": [
+            {
+              "name": "Instagram Bars Unlabeled Realistic AI Content From Recommendations",
+              "publisher": "Net Influencer",
+              "date": "2 décembre 2026",
+              "url": "https://www.netinfluencer.com/instagram-bars-unlabeled-realistic-ai-content-from-recommendations/",
+              "type": "Presse spécialisée — règle, exemptions, recours"
+            },
+            {
+              "name": "Instagram is cracking down on creators who don’t disclose AI content",
+              "publisher": "Flash Économie",
+              "date": "3 décembre 2026",
+              "url": "https://flasheconomie.com/instagram-is-cracking-down-on-creators-who-dont-disclose-ai-content/",
+              "type": "Presse — recoupement"
+            }
+          ],
+          "analysis": [
+            {
+              "title": "Ce qui est annoncé",
+              "text": "Une règle de diffusion plutôt qu’une sanction : les contenus réalistes générés par IA sans étiquette restent visibles des abonnés mais ne sont plus proposés à de nouveaux publics ; des omissions répétées privent tout le compte de recommandations ; la détection combine déclarations et métadonnées C2PA et IPTC ; Facebook applique la même règle."
+            },
+            {
+              "title": "Ce qui est transposable",
+              "text": "Traiter l’étiquette comme une étape du circuit de validation et non comme une option de publication : une case à cocher, la liste des cas exemptés (illustration, animation, retouche mineure) et une vérification des métadonnées des fichiers exportés depuis les outils d’IA."
+            },
+            {
+              "title": "Ce qui reste à prouver",
+              "text": "La fiabilité de la détection, que Meta reconnaît incomplète, le risque d’erreur sur des visuels seulement retouchés, l’effet réel sur la portée et la date d’application précise en Europe."
+            },
+            {
+              "title": "La question pour TBS Education",
+              "text": "Parmi les visuels et vidéos publiés par TBS Education cette année, lesquels auraient exigé une étiquette, et qui en décide avant publication ?"
+            }
+          ]
+        },
+        {
+          "id": "ai-act-marquage-2-decembre",
+          "axis": "pilotage",
+          "actor": "Commission européenne · éditeurs d’IA générative",
+          "caseStudy": false,
+          "label": "Vérifier",
+          "priority": "Critique",
+          "roadmap": "Anticipation · Enjeu · Structurer",
+          "status": "Obligation applicable",
+          "timing": "week",
+          "publicationDate": "2026-12-01",
+          "dateLabel": "Échéance : 2 décembre 2026 · articles du 1er et du 2 décembre 2026",
+          "title": "AI Act : depuis le 2 décembre, les outils d’IA générative doivent marquer ce qu’ils produisent",
+          "fact": "Le 2 décembre expire le délai accordé aux outils d’IA générative lancés avant le 2 août 2026 : leurs fournisseurs doivent apposer un marquage lisible par machine, filigrane ou métadonnées. Parmi les signataires du code de bonnes pratiques, OpenAI applique un filigrane de texte pour ses utilisateurs européens, Anthropic des métadonnées C2PA. Côté utilisateurs, les hypertrucages diffusés par une organisation doivent être signalés, de même que les textes d’intérêt public sans relecture humaine sous responsabilité éditoriale. Amende maximale : 15 millions d’euros ou 3 % du chiffre d’affaires mondial.",
+          "verdict": "Le marquage technique incombe aux éditeurs ; la mention visible, elle, reste à la charge de qui publie, et la relecture humaine devient le critère qui fait la différence.",
+          "implication": "Pour la règle d’usage de l’IA du pôle : documenter la relecture humaine des textes produits avec l’IA (qui relit, qui signe), définir la mention à apposer sur tout visuel ou vidéo réaliste généré, et tester les icônes facultatives « AI » proposées par la Commission.",
+          "limits": "Presse spécialisée, pas le texte officiel ; obligations résumées pour la communication, à valider avec le juridique. Les mesures d’OpenAI et d’Anthropic ne sont citées que par Clubic. Échéance suivante, selon le Blog du Modérateur : interopérabilité des outils de détection au 2 février 2027. Le sujet prolonge le signal de la S45 avec l’entrée en application.",
+          "sources": [
+            {
+              "name": "AI Act : ce qui change le 2 décembre 2026 pour le marquage des contenus générés par IA",
+              "publisher": "Blog du Modérateur",
+              "date": "1er décembre 2026",
+              "url": "https://www.blogdumoderateur.com/ai-act-change-2-decembre-2026-marquage-contenus-generes-ia/",
+              "type": "Presse spécialisée — calendrier, obligations des déployeurs"
+            },
+            {
+              "name": "L’UE impose un marquage pour les contenus générés par IA",
+              "publisher": "Clubic",
+              "date": "2 décembre 2026",
+              "url": "https://www.clubic.com/actualite-642238-l-ue-impose-un-marquage-pour-les-contenus-generes-par-ia.html",
+              "type": "Presse spécialisée — mesures des éditeurs, icônes, sanctions"
+            }
+          ]
+        },
+        {
+          "id": "wrapped-recapitulatifs-fin-annee",
+          "axis": "contenus",
+          "actor": "Spotify · YouTube · Strava · marques",
+          "caseStudy": false,
+          "label": "Tester",
+          "priority": "Important",
+          "roadmap": "Considération · Share of voice",
+          "status": "Format de fin d’année lancé et repris par les marques",
+          "timing": "week",
+          "publicationDate": "2026-12-02",
+          "dateLabel": "YouTube Recap : 1er décembre 2026 · Spotify Wrapped : 2 décembre 2026 · reprises des marques : 3 décembre 2026",
+          "title": "Spotify Wrapped 2026 relance la saison des récapitulatifs, et les marques en publient leur version",
+          "fact": "Le 2 décembre, Spotify lance Wrapped 2026, fondé sur les écoutes du 1er janvier au 15 novembre : score « Listening Power » de 1 à 1 000, « Audio Twin » qui l’associe à un auditeur d’un autre pays, « Listening Place » parmi 25 lieux réels. La veille, YouTube déploie son Recap, jusqu’à treize cartes et un statut pour les 5 000 premiers fans d’un créateur. Le 3 décembre, Marketing-Interactive recense neuf marques ayant publié leur propre récapitulatif, dont Adobe, KitKat, MINI et Toblerone.",
+          "verdict": "Le récapitulatif fonctionne parce qu’il parle de chacun avant de parler de la marque : il se partage comme un portrait de soi, et la marque n’en est que le cadre.",
+          "implication": "Pour les contenus de fin d’année et de rentrée de janvier : tester un récapitulatif de l’année de TBS Education pensé pour être partagé par ses publics (promotion, campus, association), à partir de faits publics et vérifiables, plutôt qu’une rétrospective institutionnelle.",
+          "limits": "Annonces des plateformes et presse marketing. Aucun chiffre d’audience de l’édition 2026 publié par Spotify. Les reprises de marques sont décrites sommairement ; aucun établissement d’enseignement supérieur n’y figure. Un récapitulatif personnalisé suppose des données individuelles : cadre RGPD à valider avec le juridique.",
+          "sources": [
+            {
+              "name": "Wrapped explained: listening receipts",
+              "publisher": "Spotify Newsroom",
+              "date": "2 décembre 2026",
+              "url": "https://newsroom.spotify.com/2026-12-02/wrapped-explained-listening-receipts/",
+              "type": "Source primaire — période couverte, nouveautés"
+            },
+            {
+              "name": "YouTube Recap 2026",
+              "publisher": "YouTube",
+              "date": "1er décembre 2026",
+              "url": "https://blog.youtube/news-and-events/youtube-recap-2026/",
+              "type": "Source primaire — cartes, statut de fan"
+            },
+            {
+              "name": "Spotify Wrapped 2026 has brands singing their own tune",
+              "publisher": "Marketing-Interactive",
+              "date": "3 décembre 2026",
+              "url": "https://www.marketing-interactive.com/spotify-wrapped-2026-has-brands-singing-their-own-tune",
+              "type": "Presse marketing — reprises des marques"
+            },
+            {
+              "name": "Wrapped-style recaps: Spotify, Strava, Embark",
+              "publisher": "Marketing Brew",
+              "date": "3 décembre 2026",
+              "url": "https://www.marketingbrew.com/stories/wrapped-style-recaps-spotify-strava-embark-granola",
+              "type": "Presse marketing — histoire du format"
+            }
+          ]
+        },
+        {
+          "id": "canva-etude-marques-trop-ia",
+          "axis": "pilotage",
+          "actor": "Canva · The Harris Poll",
+          "caseStudy": false,
+          "label": "Surveiller",
+          "priority": "À surveiller",
+          "roadmap": "Enjeu · Structurer",
+          "status": "Étude commanditée par un éditeur",
+          "timing": "week",
+          "publicationDate": "2026-12-02",
+          "dateLabel": "Rapport : 1er décembre 2026 · communiqué : 2 décembre 2026",
+          "title": "Selon une étude de Canva, l’IA multiplie les contenus plus vite que la gouvernance de marque ne suit",
+          "fact": "Le 2 décembre, Canva publie « Cut Through », réalisée avec The Harris Poll auprès de 2 827 répondants dans sept pays, dont la France. 74 % disent perdre de l’intérêt pour les marques dont les contenus semblent trop générés par l’IA. 96 % des dirigeants interrogés se disent confiants dans la conformité des contenus IA à leur marque, mais 57 % des responsables créatifs jugent qu’ils exigent d’importantes retouches et 79 % que la gouvernance de marque n’a pas suivi les volumes.",
+          "verdict": "L’écart entre la confiance des dirigeants et le constat des équipes créatives est le vrai signal, davantage que le rejet déclaré des contenus « trop IA ».",
+          "implication": "Pour la charte et les outils partagés du pôle : faire porter la relecture de marque des contenus produits avec l’IA par les équipes créatives, avec quelques critères simples (ton, visuels, mentions), et suivre le temps passé à corriger ces contenus.",
+          "limits": "Étude commanditée par un éditeur d’outils ; dates de terrain, marge d’erreur et répartition par pays non publiées. Les répondants sont décrits comme des professionnels, alors que les 74 % et 79 % sont présentés comme des réponses de consommateurs. Rapport complet non lu.",
+          "sources": [
+            {
+              "name": "Canva research: brands face a growing content gap as AI scales",
+              "publisher": "MarTech Cube (communiqué Canva)",
+              "date": "2 décembre 2026",
+              "url": "https://www.martechcube.com/?p=328618",
+              "type": "Communiqué repris — échantillon, chiffres dirigeants et créatifs"
+            },
+            {
+              "name": "Contenus de marque trop IA : ce que révèle l’étude Canva",
+              "publisher": "Conseils Rédaction Web",
+              "date": "2 décembre 2026",
+              "url": "https://www.conseils-redaction-web.fr/contenus-marque-trop-ia-etude-canva",
+              "type": "Presse spécialisée — recoupement"
+            }
+          ]
+        },
+        {
+          "id": "ebiquity-system1-creation-efficacite",
+          "axis": "pilotage",
+          "actor": "Ebiquity · System1",
+          "caseStudy": false,
+          "label": "Comparer",
+          "priority": "À surveiller",
+          "roadmap": "Considération · Enjeu · Industrialiser & mesurer",
+          "status": "Étude publiée",
+          "timing": "week",
+          "publicationDate": "2026-12-03",
+          "dateLabel": "Publication : 3 décembre 2026",
+          "title": "Efficacité publicitaire : l’émotion pèse plus que le média, selon Ebiquity et System1",
+          "fact": "Le 3 décembre, CB News présente une étude d’Ebiquity et System1 portant sur 320 campagnes britanniques de 20 marques de sept secteurs, soit 653 millions de livres d’investissement média. La création explique 70 % des écarts d’efficacité que l’étude parvient à expliquer : 49 % tiennent à l’émotion suscitée, 21 % à la rapidité avec laquelle la marque est reconnue. Les campagnes les plus efficaces le sont 12,7 fois plus que les plus faibles.",
+          "verdict": "Deux leviers ressortent, et ils sont du ressort direct d’une équipe de communication : faire ressentir quelque chose, et faire reconnaître la marque tout de suite.",
+          "implication": "Pour les briefs de campagne de marque : demander à chaque proposition créative comment elle fait reconnaître TBS Education dans les premières secondes et quelle émotion elle vise, et prévoir un prétest sur ces deux critères avant production.",
+          "limits": "Panel britannique, campagnes de grandes marques grand public ; transposition à l’enseignement supérieur non démontrée. Article de presse professionnelle, rapport complet non lu. Les pourcentages portent sur la part d’écarts expliquée, non sur l’efficacité totale.",
+          "sources": [
+            {
+              "name": "Efficacité publicitaire : la création fait la différence",
+              "publisher": "CB News",
+              "date": "3 décembre 2026",
+              "url": "https://www.cbnews.fr/etudes/efficacite-publicitaire-creation-fait-difference",
+              "type": "Presse professionnelle — étude Ebiquity et System1"
+            }
+          ]
+        },
+        {
+          "id": "tufts-giving-tuesday-paliers",
+          "axis": "communautes",
+          "actor": "Tufts University",
+          "caseStudy": false,
+          "label": "Comparer",
+          "priority": "À surveiller",
+          "roadmap": "Considération",
+          "status": "Bilan de campagne de dons publié",
+          "timing": "week",
+          "publicationDate": "2026-12-02",
+          "dateLabel": "Giving Tuesday : 1er décembre 2026 · bilan : 2 décembre 2026",
+          "title": "Tufts fait du nombre de donateurs, et non du montant, l’objectif de son Giving Tuesday",
+          "fact": "Le 2 décembre, Tufts University publie le bilan de son Giving Tuesday : 10 640 donateurs, contre 9 797 l’an dernier, et plus de 6 millions de dollars, au-delà du précédent record de 5,5 millions. Des défis débloquaient 20 000 dollars à chaque palier de 2 000 donateurs, puis 25 000 dollars au cap des 10 000, soit 105 000 dollars supplémentaires. Les alumni représentent 37 % des donateurs, les étudiants et les parents 17 % chacun ; des étudiants tenaient des stands sur le campus.",
+          "verdict": "Les paliers fondés sur le nombre de donateurs rendent chaque petit don utile au collectif, et donnent un compteur à suivre en direct tout au long de la journée.",
+          "implication": "Pour une prochaine journée de mobilisation de la fondation et des alumni de TBS Education : fixer un objectif de participants plutôt que de montant, prévoir un compteur visible et des messages à chaque palier, et associer les étudiants à l’animation sur les campus.",
+          "limits": "Bilan de l’établissement. Contexte philanthropique américain ; abondements fournis par des donateurs dont la part n’est pas détaillée. Coût de la campagne non publié.",
+          "sources": [
+            {
+              "name": "10,000 strong: university reaches historic Giving Tuesday milestone",
+              "publisher": "Tufts Now",
+              "date": "2 décembre 2026",
+              "url": "https://now.tufts.edu/2026/12/02/10000-strong-university-reaches-historic-giving-tuesday-milestone",
+              "type": "Source primaire — bilan et mécanique des défis"
+            }
+          ]
+        },
+        {
+          "id": "article-42-senat-fonds-libres",
+          "axis": "programmes",
+          "actor": "Sénat",
+          "caseStudy": false,
+          "label": "Préparer",
+          "priority": "Critique",
+          "roadmap": "Anticipation · Enjeu · Structurer",
+          "status": "Article adopté en première lecture au Sénat",
+          "timing": "context",
+          "publicationDate": "2026-11-28",
+          "dateLabel": "Séance : 28 novembre 2026 · vote sur l’ensemble du projet de loi de finances : 9 décembre 2026",
+          "title": "Taxe d’apprentissage : le Sénat adopte l’article 42 sans rétablir les « fonds libres »",
+          "fact": "Le 28 novembre, le Sénat adopte l’article 42 du projet de loi de finances 2027, modifié sur d’autres taxes affectées. L’amendement de Michel Masset visant à rétablir les « fonds libres », la part du solde de la taxe d’apprentissage que les entreprises n’attribuent à aucun établissement, soit « presque 130 millions d’euros en 2025 », est rejeté, contre l’avis de la commission des finances et du Gouvernement. Les autres amendements portant sur la taxe d’apprentissage sont aussi rejetés. Vote sur l’ensemble du budget prévu le 9 décembre.",
+          "verdict": "Au Sénat, la suppression des fonds non affectés est maintenue : seul le solde que les entreprises attribuent elles-mêmes à un établissement resterait acquis aux écoles.",
+          "implication": "Pour la campagne taxe d’apprentissage : privilégier le scénario dans lequel seul le solde affecté par les entreprises compte, et préparer des messages qui invitent explicitement les entreprises à désigner TBS Education sur SOLTéA, en attendant la commission mixte paritaire et le texte final.",
+          "limits": "Compte rendu intégral de séance, très long, lu en partie avec des résumés : rattachement de chaque amendement à l’article à confirmer sur le texte adopté. Séance antérieure à la fenêtre, retenue parce que la S49 n’avait pas pu établir la position du Sénat. Texte final dépendant de la commission mixte paritaire. À valider avec les équipes concernées.",
+          "sources": [
+            {
+              "name": "Compte rendu intégral de la séance du 28 novembre 2026",
+              "publisher": "Sénat",
+              "date": "28 novembre 2026",
+              "url": "https://www.senat.fr/cra/s20261128/s20261128_mono.html",
+              "type": "Source primaire — débats et votes sur l’article 42"
+            },
+            {
+              "name": "Budget 2027 : le Sénat adopte le volet recettes et allège l’effort demandé aux départements",
+              "publisher": "Départements de France",
+              "date": "4 décembre 2026",
+              "url": "https://departements.fr/budget-2027-le-senat-adopte-le-volet-recettes-et-allege-leffort-demande-aux-departements/",
+              "type": "Source institutionnelle — vote de la première partie, calendrier"
+            }
+          ]
+        },
+        {
+          "id": "jacadi-conte-ia-50-ans",
+          "axis": "horschamp",
+          "actor": "Jacadi · Tigrz",
+          "caseStudy": false,
+          "label": "Comparer",
+          "priority": "À surveiller",
+          "roadmap": "Considération",
+          "status": "Campagne de fin d’année lancée",
+          "timing": "week",
+          "publicationDate": "2026-12-03",
+          "dateLabel": "Affichage : depuis le 2 décembre 2026 · article : 3 décembre 2026",
+          "title": "Pour ses 50 ans, Jacadi raconte Noël en conte interactif réalisé avec l’IA, et le dit",
+          "fact": "Le 3 décembre, CB News présente « Il était une fois… Jacadi », le film de fin d’année de la marque de vêtements pour enfants, qui fêtera ses 50 ans. Signé Tigrz, il devient un conte interactif, accessible par un jeu en ligne : une petite fille et l’ours de la marque traversent Paris, du pont Alexandre III aux toits de Montmartre. La page précise que le conte a été réalisé à l’aide de l’IA. Diffusion sur les réseaux sociaux, 230 faces dans le métro parisien depuis le 2 décembre.",
+          "verdict": "Un an après les débats sur les Noëls en IA, une marque patrimoniale assume l’outil, le dit, et le met au service de son personnage et de son anniversaire.",
+          "implication": "Pour un anniversaire ou un temps fort de marque de TBS Education produit avec l’IA : décider en amont si l’usage est mentionné et où, et réserver l’IA aux décors et à l’univers plutôt qu’aux personnes, en cohérence avec la règle d’usage du pôle.",
+          "limits": "Source unique de presse professionnelle, d’après l’annonceur. Part exacte de l’IA dans la production non précisée. Budget, réception et effet non publiés.",
+          "sources": [
+            {
+              "name": "Il était une fois… Jacadi",
+              "publisher": "CB News",
+              "date": "3 décembre 2026",
+              "url": "https://www.cbnews.fr/marques/il-etait-fois-jacadi",
+              "type": "Presse professionnelle"
+            }
+          ]
+        }
+      ],
+      "perspectives": [
+        {
+          "id": "panorama",
+          "name": "Le panorama",
+          "question": "Que retenir de la semaine ?",
+          "text": "",
+          "signals": [
+            "instagram-ia-non-etiquetee-recommandations",
+            "ai-act-marquage-2-decembre",
+            "wrapped-recapitulatifs-fin-annee",
+            "canva-etude-marques-trop-ia",
+            "ebiquity-system1-creation-efficacite",
+            "tufts-giving-tuesday-paliers",
+            "article-42-senat-fonds-libres",
+            "jacadi-conte-ia-50-ans"
+          ]
+        },
+        {
+          "id": "fil-rouge",
+          "name": "Le fil rouge",
+          "question": "Qu’est-ce qui relie les sujets ?",
+          "text": "Dire ce qui a été fait avec l’IA devient une condition de diffusion. L’AI Act impose depuis le 2 décembre le marquage technique aux éditeurs et le signalement des hypertrucages à ceux qui publient ; Instagram en fait une condition de recommandation ; Jacadi l’écrit dans la présentation de son conte de Noël. En face, Canva montre que la relecture de marque ne suit pas les volumes, et Ebiquity rappelle que l’émotion et la reconnaissance immédiate de la marque expliquent l’essentiel de l’efficacité.",
+          "signals": [
+            "ai-act-marquage-2-decembre",
+            "instagram-ia-non-etiquetee-recommandations",
+            "jacadi-conte-ia-50-ans",
+            "canva-etude-marques-trop-ia",
+            "ebiquity-system1-creation-efficacite"
+          ]
+        },
+        {
+          "id": "tensions",
+          "name": "Les tensions",
+          "question": "Quelles dynamiques lire ensemble ?",
+          "text": "Volume contre contrôle : l’IA multiplie les déclinaisons, mais chaque contenu réaliste doit désormais être déclaré, sous peine de perdre de la portée. Personnalisation contre données : le récapitulatif de fin d’année séduit parce qu’il parle de chacun, mais suppose des données individuelles et leur cadre. Collectif contre montant : Tufts mesure sa réussite au nombre de donateurs, quand la taxe d’apprentissage ne comptera plus que les montants explicitement attribués par les entreprises.",
+          "signals": [
+            "instagram-ia-non-etiquetee-recommandations",
+            "canva-etude-marques-trop-ia",
+            "wrapped-recapitulatifs-fin-annee",
+            "tufts-giving-tuesday-paliers",
+            "article-42-senat-fonds-libres"
+          ]
+        },
+        {
+          "id": "concurrence",
+          "name": "La lecture concurrentielle",
+          "question": "Où se jouera la différenciation ?",
+          "text": "Si le Sénat est suivi, les fonds de taxe d’apprentissage non affectés ne seront plus répartis : chaque école dépendra de sa capacité à être désignée nommément par les entreprises, ce qui fait de la notoriété auprès des entreprises un enjeu direct de ressources. Le classement Financial Times des business schools européennes, publié le 7 décembre, relève de la Veille Concurrents & ESR. Cette lecture ne mesure pas la position des écoles concurrentes.",
+          "signals": [
+            "article-42-senat-fonds-libres",
+            "tufts-giving-tuesday-paliers"
+          ]
+        }
+      ],
+      "agenda": [
+        {
+          "date": "2026-12-08",
+          "dateLabel": "8 – 9 décembre",
+          "title": "Assemblée nationale : examen en commission du projet de loi de régulation du supérieur privé",
+          "why": "Après l’audition du ministre le 7 décembre, la commission des affaires culturelles et de l’éducation examine le texte (239 amendements déposés) : repérer les changements sur la présentation synthétique des formations, qui devrait figurer sur tous les supports de communication.",
+          "axis": "programmes",
+          "status": "Confirmé",
+          "source": {
+            "publisher": "Thotis",
+            "url": "https://thotismedia.com/regulation-enseignement-superieur-prive-le-pjl-examine-assemblee-15-decembre-2026"
+          }
+        },
+        {
+          "date": "2026-12-09",
+          "dateLabel": "9 décembre",
+          "title": "Sénat : vote sur l’ensemble du projet de loi de finances 2027",
+          "why": "Vote sur l’ensemble du texte qui maintient la suppression des fonds libres de la taxe d’apprentissage ; la commission mixte paritaire suivra.",
+          "axis": "programmes",
+          "status": "Confirmé",
+          "source": {
+            "publisher": "NosParlementaires",
+            "url": "https://nosparlementaires.fr/actualites/budget-2027-calendrier-assemblee-cinq-semaines"
+          }
+        },
+        {
+          "date": "2026-12-11",
+          "dateLabel": "11 décembre",
+          "title": "SOLTéA : date limite des candidatures à l’habilitation pour le solde 2027 de la taxe d’apprentissage",
+          "why": "Préalable à toute campagne entreprises, deux jours après le vote du Sénat : vérifier avec les équipes concernées que l’habilitation est engagée.",
+          "axis": "programmes",
+          "status": "Confirmé",
+          "source": {
+            "publisher": "Via Compétences",
+            "url": "https://www.via-competences.fr/actualites/solde-de-la-taxe-dapprentissage-campagne-2027"
+          }
+        },
+        {
+          "date": "2026-12-12",
+          "dateLabel": "12 décembre",
+          "title": "Salon de l’Étudiant Grandes écoles, Toulouse",
+          "why": "Temps fort de visibilité face aux écoles concurrentes, quelques jours avant la mise en ligne de l’offre Parcoursup.",
+          "axis": "evenements",
+          "status": "Confirmé",
+          "source": {
+            "publisher": "L’Etudiant",
+            "url": "https://www.letudiant.fr/etudes/salons/ville-toulouse.html"
+          }
+        },
+        {
+          "date": "2026-12-15",
+          "dateLabel": "15 décembre",
+          "title": "Assemblée nationale : séance publique sur le projet de loi de régulation de l’enseignement supérieur privé",
+          "why": "Mentions obligatoires sur les supports de présentation des formations et agréments : suivre les modifications des députés.",
+          "axis": "programmes",
+          "status": "Confirmé",
+          "source": {
+            "publisher": "Assemblée nationale",
+            "url": "https://www.assemblee-nationale.fr/dyn/17/dossiers/regulation_enseignement_superieur_prive_2026"
+          }
+        },
+        {
+          "date": "2026-12-17",
+          "dateLabel": "17 décembre",
+          "title": "Budget 2027 : fin du délai constitutionnel de 70 jours",
+          "why": "Au-delà, le gouvernement peut recourir aux ordonnances : date limite raisonnable pour arrêter le scénario de la campagne taxe d’apprentissage.",
+          "axis": "programmes",
+          "status": "Confirmé",
+          "source": {
+            "publisher": "LCP",
+            "url": "https://lcp.fr/actualites/budget-2027-rejete-quelles-sont-les-prochaines-etapes-au-parlement-444753"
+          }
+        },
+        {
+          "date": "2026-12-17",
+          "dateLabel": "17 décembre",
+          "title": "Parcoursup 2027 : mise en ligne de la carte des formations",
+          "why": "Début de la recherche active des lycéens : messages de marque et supports Bachelor à jour.",
+          "axis": "programmes",
+          "status": "Confirmé",
+          "source": {
+            "publisher": "L’Etudiant",
+            "url": "https://www.letudiant.fr/etudes/parcoursup/on-connait-le-calendrier-de-parcoursup-2027.html"
+          }
+        },
+        {
+          "date": "2027-01-01",
+          "dateLabel": "1er janvier",
+          "title": "Réseaux sociaux : interdiction aux moins de 15 ans étendue aux comptes existants",
+          "why": "Vérification d’âge annoncée pour tous les utilisateurs. Les lycéens ciblés ne sont pas concernés par l’interdiction, mais les parcours d’inscription des plateformes peuvent évoluer.",
+          "axis": "influence",
+          "status": "Confirmé",
+          "source": {
+            "publisher": "CIDJ",
+            "url": "https://www.cidj.com/bien-vivre/sa-vie-numerique/les-reseaux-sociaux-interdits-aux-jeunes-de-moins-de-15-ans-des-la-rentree"
+          }
+        },
+        {
+          "date": "2027-01-07",
+          "dateLabel": "7 – 9 janvier",
+          "title": "Salon Infosup, Toulouse (MEETT)",
+          "why": "Grand rendez-vous régional de l’orientation : distinguer les messages et supports des journées scolaires (7 et 8 janvier) de ceux de la journée grand public (9 janvier).",
+          "axis": "evenements",
+          "status": "Confirmé",
+          "note": "Dates et répartition confirmées par la page de l’organisateur, lue le 30 novembre (contribution ChatGPT).",
+          "source": {
+            "publisher": "Infosup",
+            "url": "https://www.salon-infosup.fr/"
+          }
+        },
+        {
+          "date": "2027-01-15",
+          "dateLabel": "15 janvier",
+          "title": "CASE : clôture de l’enquête internationale sur l’engagement des alumni (exercice 2026)",
+          "why": "Mesure l’engagement selon quatre modes (don, bénévolat, expérience, communication) : référence possible pour définir l’engagement des alumni de TBS Education.",
+          "axis": "communautes",
+          "status": "Confirmé",
+          "source": {
+            "publisher": "CASE",
+            "url": "https://www.case.org/case-global-alumni-engagement-metrics-survey"
+          }
+        },
+        {
+          "date": "2027-01-18",
+          "dateLabel": "18 janvier",
+          "title": "Parcoursup 2027 : ouverture des inscriptions et des vœux",
+          "why": "Pic d’attention des lycéens et des parents : temps forts de marque et contenus à caler en amont.",
+          "axis": "programmes",
+          "status": "Confirmé",
+          "source": {
+            "publisher": "L’Etudiant",
+            "url": "https://www.letudiant.fr/etudes/parcoursup/on-connait-le-calendrier-de-parcoursup-2027.html"
+          }
+        },
+        {
+          "date": "2027-01-30",
+          "dateLabel": "30 janvier",
+          "title": "Salon de l’Étudiant formations et recrutement en alternance, Toulouse",
+          "why": "Public différent des salons post-bac : messages alternance et preuves entreprises à mobiliser.",
+          "axis": "evenements",
+          "status": "Confirmé",
+          "source": {
+            "publisher": "L’Etudiant",
+            "url": "https://www.letudiant.fr/etudes/salons/ville-toulouse.html"
+          }
+        },
+        {
+          "date": "2027-02-02",
+          "dateLabel": "2 février 2027",
+          "title": "AI Act : interopérabilité des outils de détection des contenus générés",
+          "why": "Étape suivante du marquage : les outils de détection devront pouvoir lire les marquages des différents éditeurs. Repère pour revoir la règle d’étiquetage du pôle.",
+          "axis": "pilotage",
+          "status": "Indicatif",
+          "note": "Date donnée par le Blog du Modérateur, non vérifiée sur un texte officiel.",
+          "source": {
+            "publisher": "Blog du Modérateur",
+            "url": "https://www.blogdumoderateur.com/ai-act-change-2-decembre-2026-marquage-contenus-generes-ia/"
+          }
+        }
+      ],
+      "actions": [
+        {
+          "title": "Ajouter l’étiquette IA au circuit de validation des publications sociales",
+          "owner": "Influence, RP et social media, avec la production de contenus — proposé",
+          "horizon": "Décembre 2026",
+          "result": "Une case obligatoire « contenu généré ou modifié par IA » dans la validation, la liste des cas exemptés (illustration, animation, retouche mineure), la mention retenue par plateforme et un test d’export des métadonnées pour chaque outil utilisé.",
+          "signal": "instagram-ia-non-etiquetee-recommandations"
+        },
+        {
+          "title": "Préparer la campagne taxe d’apprentissage dans le scénario sans fonds libres",
+          "owner": "Programmes et business communication, avec les équipes entreprises — proposé",
+          "horizon": "Avant la clôture de la campagne SOLTéA (février 2027)",
+          "result": "Des messages et un mode d’emploi qui invitent chaque entreprise à désigner nommément TBS Education sur SOLTéA, à ajuster au texte issu de la commission mixte paritaire et validés avec les équipes concernées.",
+          "signal": "article-42-senat-fonds-libres"
+        },
+        {
+          "title": "Tester un récapitulatif de l’année partageable",
+          "owner": "Éditorial et contenus — proposé",
+          "horizon": "Décembre 2026 – janvier 2027",
+          "result": "Une maquette de quelques cartes verticales pour un public (une promotion, un campus ou une association), fondée sur des faits publics, avec la date de publication envisagée et l’avis du juridique si des données individuelles sont utilisées.",
+          "signal": "wrapped-recapitulatifs-fin-annee"
+        }
+      ],
+      "coverage": {
+        "marque": "Aucun signal. Le film de marque de l’University of Regina, produit en interne avec près de 50 membres du campus, a été publié le 26 novembre et repris le 1er décembre : hors fenêtre, score 6, écarté. Le palmarès du Grand Prix Cap’Com (2 décembre) n’a pas pu être lu. Le classement Financial Times des business schools européennes, publié le 7 décembre, relève de la Veille Concurrents & ESR.",
+        "contenus": "Un signal : le cas d’école des récapitulatifs de fin d’année (Spotify Wrapped, YouTube Recap et leurs reprises par les marques).",
+        "influence": "Un signal : la règle d’Instagram et de Facebook sur les contenus réalistes générés par IA non étiquetés. Aucun fait réglementaire nouveau de l’ARPP, de la DGCCRF ou de l’Arcom dans la fenêtre.",
+        "programmes": "Un signal en contexte : l’adoption par le Sénat, le 28 novembre, de l’article 42 sans rétablissement des fonds libres. L’examen du projet de loi sur le supérieur privé reste à l’agenda (8 et 15 décembre).",
+        "evenements": "Aucun signal. La boutique éphémère des 80 ans d’EDF (3 au 6 décembre) et les collaborations de marques de la Miami Art Week sont écartées (scores 5 et 4). Salon de l’Étudiant et Infosup à l’agenda.",
+        "communautes": "Un signal : le Giving Tuesday de Tufts University. La sixième participation de la Fondation de l’Université d’Angers à Giving Tuesday (1er décembre) n’a pas publié de bilan ; le bilan mondial de GivingTuesday ne donne pas de données propres à l’enseignement.",
+        "pilotage": "Trois signaux : l’entrée en application du marquage de l’AI Act, l’étude de Canva sur la gouvernance de marque et l’étude Ebiquity et System1 sur l’efficacité créative. L’étude Onclusive sur la présence des marques dans les réponses des assistants IA est écartée : sujet proche du référencement, rapport non lu.",
+        "horschamp": "Un signal : le conte de Noël de Jacadi réalisé avec l’IA. Paysan Breton (ancrage régional, score 5), Crédit Agricole Aquitaine (prévention des fraudes, score 4) et la couleur de l’année Pantone (score 5) sont écartés. Instagram, Spotify, Canva et Ebiquity sont aussi des regards hors enseignement supérieur."
+      },
+      "notice": "Édition de 8 signaux, dont 1 contexte antérieur (Sénat, 28 novembre). Elle repose sur la seule collecte de Claude, avec une contre-vérification de chaque source ; des contributions d’autres IA (ChatGPT, Gemini) pourront être consolidées ensuite. Les sources primaires de Meta et le texte adopté de l’article 42 n’ont pas pu être lus. Les sujets d’offre, d’admission et d’acquisition relèvent d’autres pôles ou de la Veille Concurrents & ESR."
     }
   ]
 }
