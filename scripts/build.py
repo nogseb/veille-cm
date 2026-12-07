@@ -6,6 +6,7 @@ Usage :
   python3 scripts/build.py --preview FILE  # aperçu en page unique (vues par ancre)
 """
 import argparse
+import base64
 import csv
 import hashlib
 import html
@@ -563,13 +564,122 @@ def footer_html(ctx):
     return f'''<footer class="foot"><div class="wrap"><div class="foot-in"><div class="foot-brand">{mark_svg()}<div><b>Veille Marque &amp; Communication</b><p>{t(SITE["baseline"])}</p></div></div><div class="foot-links"><a href="{ctx.href("methode/")}">Méthode et limites</a><a href="{ctx.href("sources/")}">Sources</a>{ext("https://nogues.app/veille-esr/", "Veille Concurrents & ESR")}{ext("https://veilleiaweb.digital/", "Veille IA & Web")}{ext("https://nogues.app/", "nogues.app")}</div></div><div class="foot-legal"><span>TBS Education · {t(SITE["team"])} · Prototype éditorial sourcé</span><span>Sans cookies de suivi · Sans mesure d’audience · {t(fonts)}</span></div></div></footer>'''
 
 
-def shell(route, title, description, body, active, depth, absolute=False):
+# ---------------------------------------------------------------- partage (Open Graph)
+SHARE_NAME = "Veille Communication & Marque"
+SOCIAL_DIR = ASSETS / "social"
+CARD_W, CARD_H = 1200, 630
+SOCIAL = {}
+
+
+def week_label(ed):
+    return ed["id"].rsplit("-", 1)[-1].upper()
+
+
+def share_description(ed):
+    """Description de partage : le signal à retenir, puis ce que contient l’édition."""
+    lead = " ".join(ed["featuredTitle"].split())
+    return f"{lead} Édition {week_label(ed)} du {ed['dateLabel']} : {len(ed['signals'])} signaux sourcés pour le pôle Communication & Marque de TBS Education."
+
+
+def share_for(ed):
+    name = SOCIAL.get(ed["id"])
+    return {
+        "og_title": f"{week_label(ed)} · {ed['title']} — {SHARE_NAME}",
+        "image": f"assets/social/{name}" if name else None,
+        "image_alt": f"{SHARE_NAME}, édition {week_label(ed)} du {ed['dateLabel']} : {ed['title']}",
+        "type": "article",
+        "published": f"{ed['date']}T07:00:00+01:00",
+    }
+
+
+def card_html(ed):
+    """Vignette 1200 × 630 d’une édition, dans la grammaire de la vignette générique du site."""
+    fonts = ""
+    for fam, file, weight, style in (("Manrope", "manrope.woff2", "200 800", "normal"),
+                                     ("Oswald", "oswald-bold.woff2", "700", "normal"),
+                                     ("Playfair Display", "playfair-display-extrabold-italic.woff2", "800", "italic")):
+        data = base64.b64encode((ASSETS / "fonts" / file).read_bytes()).decode()
+        fonts += f"@font-face{{font-family:'{fam}';src:url(data:font/woff2;base64,{data}) format('woff2');font-weight:{weight};font-style:{style}}}"
+    n = len(ed["signals"])
+    count = f"{WORDS.get(n, str(n))} signaux, un cas d’école."
+    arcs = "".join(f'<path d="{arc_path(90, 300, r, -55, 55)}"/>' for r in (55, 95, 140, 190))
+    dots = "".join(f'<circle cx="{90 + r * math.cos(math.radians(d)):.1f}" cy="{300 + r * math.sin(math.radians(d)):.1f}" r="{s}" fill="{c}"/>'
+                   for r, d, s, c in ((55, 38, 6, "#ff3e52"), (95, -34, 6, "#a78bff"), (140, 30, 7, "#ff3e52"), (190, -24, 6, "#a78bff")))
+    mark = "".join(f'<path d="{arc_path(12, 20, r, -55, 55)}" stroke="{c}"/>' for r, c in ((10, "#a78bff"), (15.5, "#7d62e0"), (21, "#4b3f86")))
+    return f'''<!doctype html><html lang="fr"><head><meta charset="utf-8"><style>{fonts}
+*{{box-sizing:border-box;margin:0}}html,body{{width:{CARD_W}px;height:{CARD_H}px;background:#f1f0f5;overflow:hidden}}
+.card{{position:absolute;inset:34px;border-radius:40px;overflow:hidden;background:#17161d;color:#f5f4f8;font-family:Manrope,sans-serif;padding:56px 64px 52px;display:flex;flex-direction:column}}
+.top{{display:flex;justify-content:space-between;align-items:center}}
+.brand{{display:flex;align-items:center;gap:14px}}.brand b{{display:block;font-size:24px;font-weight:700;line-height:1.1}}.brand small{{display:block;font-size:13px;font-weight:700;letter-spacing:.14em;color:#b9b6c6;margin-top:6px}}
+.chip{{display:flex;align-items:center;gap:10px;border:1.5px solid rgba(255,255,255,.2);border-radius:999px;padding:10px 20px;font-size:16px;font-weight:700;letter-spacing:.06em}}.chip i{{width:10px;height:10px;border-radius:50%;background:#ff3e52}}
+.mid{{flex:1;display:flex;flex-direction:column;justify-content:center;max-width:790px;position:relative}}
+h1{{font-family:Oswald,sans-serif;font-weight:700;text-transform:uppercase;line-height:1.2;letter-spacing:-.005em;font-size:104px}}
+.count{{font-family:'Playfair Display',serif;font-style:italic;font-weight:800;color:#ff3e52;font-size:54px;line-height:1.15;margin-top:10px;letter-spacing:-.02em;white-space:nowrap}}
+.foot{{display:flex;justify-content:space-between;font-size:19px;font-weight:600;color:#c9c6d6;position:relative}}
+.radar{{position:absolute;right:0;top:0;width:300px;height:100%}}.radar svg{{width:300px;height:100%}}.radar path{{fill:none;stroke:#4b3f86;stroke-width:2}}
+</style></head><body><div class="card">
+<div class="radar"><svg viewBox="0 0 300 562"><circle cx="90" cy="300" r="20" fill="#ff3e52"/>{arcs}{dots}</svg></div>
+<div class="top"><div class="brand"><svg width="44" height="44" viewBox="0 0 40 40" fill="none" stroke-width="2.6" stroke-linecap="round"><circle cx="12" cy="20" r="6" fill="#ff3e52" stroke="none"/>{mark}</svg><div><b>Veille</b><small>COMMUNICATION &amp; MARQUE</small></div></div>
+<div class="chip"><i></i>{t(week_label(ed))} · {t(ed["dateLabel"].upper())}</div></div>
+<div class="mid"><h1>{t(ed["title"])}</h1><p class="count">{t(count)}</p></div>
+<div class="foot"><span>TBS Education · fenêtre du {t(ed["period"])}</span><span>nogues.app/veille-cm</span></div>
+</div><script>
+document.fonts.ready.then(()=>{{const h=document.querySelector('h1'),c=document.querySelector('.count'),m=document.querySelector('.mid');let s=104,k=54;
+const lines=()=>Math.round(h.offsetHeight/(s*1.2)),fits=()=>lines()<=3&&h.offsetHeight+c.offsetHeight+10<=m.clientHeight;
+while(!fits()&&s>44){{s-=4;h.style.fontSize=s+'px'}}while(c.scrollWidth>m.clientWidth&&k>36){{k-=2;c.style.fontSize=k+'px'}}document.body.dataset.ready='1'}});
+</script></body></html>'''
+
+
+def social_cards():
+    """Vignettes par édition, nommées d’après leur contenu : régénérées seulement si l’édition change.
+    Sans navigateur disponible, la vignette précédente ou la vignette générique est conservée."""
+    SOCIAL_DIR.mkdir(exist_ok=True)
+    found, jobs = {}, []
+    for ed in EDITIONS:
+        doc = card_html(ed)
+        name = f"{ed['id']}-{hashlib.sha256(doc.encode()).hexdigest()[:8]}.png"
+        if (SOCIAL_DIR / name).exists():
+            found[ed["id"]] = name
+        else:
+            jobs.append((ed, name, doc))
+    if jobs:
+        try:
+            from playwright.sync_api import sync_playwright
+            with sync_playwright() as pw:
+                browser = pw.chromium.launch()
+                page = browser.new_page(viewport={"width": CARD_W, "height": CARD_H})
+                for ed, name, doc in jobs:
+                    page.set_content(doc)
+                    page.wait_for_selector("body[data-ready]", state="attached", timeout=20000)
+                    page.screenshot(path=str(SOCIAL_DIR / name))
+                    for old in SOCIAL_DIR.glob(f"{ed['id']}-*.png"):
+                        if old.name != name:
+                            old.unlink()
+                    found[ed["id"]] = name
+                browser.close()
+        except Exception as exc:  # navigateur absent : on garde l’existant
+            print(f"Vignettes non régénérées ({exc.__class__.__name__}) : vignette précédente ou générique conservée.")
+    for ed in EDITIONS:
+        if ed["id"] not in found:
+            olds = sorted(SOCIAL_DIR.glob(f"{ed['id']}-*.png"))
+            if olds:
+                found[ed["id"]] = olds[-1].name
+    return found
+
+
+def shell(route, title, description, body, active, depth, absolute=False, share=None):
     ctx = Ctx("site", depth, absolute)
     p = ctx.prefix
+    share = share or {}
     canonical = BASE_URL + route
     robots = '<meta name="robots" content="noindex">' if route.startswith("404") else ""
-    social = BASE_URL + "assets/social.png"
-    full_title = f"{title} — Veille Marque & Communication · TBS Education" if title else "Veille Marque & Communication · TBS Education"
+    image = BASE_URL + share["image"] if share.get("image") else BASE_URL + f"assets/social.png?v={asset_version('social.png')}"
+    image_alt = share.get("image_alt", f"{SHARE_NAME} : écouter largement, retenir peu, anticiper plutôt que subir")
+    full_title = f"{title} — {SHARE_NAME} · TBS Education" if title else f"{SHARE_NAME} · TBS Education"
+    og_title = share.get("og_title", full_title)
+    og_type = share.get("type", "website")
+    article = (f'\n<meta property="article:published_time" content="{a(share["published"])}"><meta property="article:section" content="Veille hebdomadaire">'
+               if og_type == "article" and share.get("published") else "")
     return f'''<!doctype html>
 <html lang="fr">
 <head>
@@ -578,10 +688,12 @@ def shell(route, title, description, body, active, depth, absolute=False):
 <title>{t(full_title)}</title>
 <meta name="description" content="{a(description)}">
 <link rel="canonical" href="{a(canonical)}">{robots}
+<meta name="author" content="TBS Education · pôle Communication &amp; Marque">
 <meta name="theme-color" content="#f3f2f7" media="(prefers-color-scheme: light)"><meta name="theme-color" content="#09080c" media="(prefers-color-scheme: dark)">
-<meta property="og:type" content="website"><meta property="og:site_name" content="Veille Marque &amp; Communication"><meta property="og:locale" content="fr_FR">
-<meta property="og:title" content="{a(full_title)}"><meta property="og:description" content="{a(description)}"><meta property="og:url" content="{a(canonical)}"><meta property="og:image" content="{a(social)}">
-<meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="{a(social)}">
+<meta property="og:type" content="{a(og_type)}"><meta property="og:site_name" content="{a(SHARE_NAME)} · TBS Education"><meta property="og:locale" content="fr_FR">
+<meta property="og:title" content="{a(og_title)}"><meta property="og:description" content="{a(description)}"><meta property="og:url" content="{a(canonical)}">
+<meta property="og:image" content="{a(image)}"><meta property="og:image:secure_url" content="{a(image)}"><meta property="og:image:type" content="image/png"><meta property="og:image:width" content="{CARD_W}"><meta property="og:image:height" content="{CARD_H}"><meta property="og:image:alt" content="{a(image_alt)}">{article}
+<meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="{a(og_title)}"><meta name="twitter:description" content="{a(description)}"><meta name="twitter:image" content="{a(image)}"><meta name="twitter:image:alt" content="{a(image_alt)}">
 <link rel="icon" type="image/svg+xml" href="{p}assets/favicon.svg?v={asset_version("favicon.svg")}">
 <script>{THEME_INIT}</script>
 <link rel="preload" href="{p}assets/fonts/manrope.woff2" as="font" type="font/woff2" crossorigin>
@@ -609,24 +721,26 @@ def write(route, content):
 def build_site():
     validate()
     (ASSETS / "favicon.svg").write_text(favicon_svg(), encoding="utf-8")
+    SOCIAL.update(social_cards())
     if DIST.exists():
         shutil.rmtree(DIST)
     DIST.mkdir()
     shutil.copytree(ASSETS, DIST / "assets")
     desc = SITE["description"]
+    home_share = dict(share_for(LATEST), type="website")
     pages = [
-        ("", "", desc, lambda c: edition_body(LATEST, c), "veille"),
+        ("", f"{week_label(LATEST)} · {LATEST['title']}", share_description(LATEST), lambda c: edition_body(LATEST, c), "veille", home_share),
         ("axes/", "Les axes", "Huit axes calés sur les missions du pôle Communication & Marque de TBS Education, et leurs frontières.", axes_body, "axes"),
         ("methode/", "La méthode", "Collecte, qualification, criticité, agenda à 90 jours et limites de la veille.", method_body, "methode"),
         ("sources/", "Sources", "Références de l’édition courante et corpus de surveillance hebdomadaire.", sources_body, "sources"),
         ("archives/", "Archives", "Les éditions de la veille, avec leurs sources, leurs limites et leurs suites.", archives_body, "archives"),
     ]
-    for route, title, d, body, active in pages:
+    for route, title, d, body, active, *share in pages:
         depth = len([x for x in route.split("/") if x])
-        write(route, shell(route, title, d, body, active, depth))
+        write(route, shell(route, title, d, body, active, depth, share=share[0] if share else None))
     for ed in EDITIONS:
         route = f'editions/{ed["id"]}/'
-        write(route, shell(route, f'Édition du {ed["dateLabel"]}', ed["title"], lambda c, e=ed: edition_body(e, c), "veille", 2))
+        write(route, shell(route, f'{week_label(ed)} · {ed["title"]}', share_description(ed), lambda c, e=ed: edition_body(e, c), "veille", 2, share=share_for(ed)))
     write("404/", shell("404/", "Page introuvable", "Cette page n’existe pas.", notfound_body, "", 1))
     (DIST / "404.html").write_text(shell("404/", "Page introuvable", "Cette page n’existe pas.", notfound_body, "", 0, absolute=True), encoding="utf-8")
     routes = [r for r, *_ in pages] + [f'editions/{e["id"]}/' for e in EDITIONS]
@@ -647,8 +761,9 @@ def build_preview(path):
     views = [("veille", lambda c: edition_body(LATEST, c)), ("axes", axes_body), ("methode", method_body), ("sources", sources_body), ("archives", archives_body)]
     body = "".join(f'<div data-view id="{v}"{" hidden" if i else ""}>{fn(ctx)}</div>' for i, (v, fn) in enumerate(views))
     out = (
-        "<title>Veille Marque & Communication</title>\n"
-        f'<meta name="description" content="{a(SITE["description"])}">\n'
+        f"<title>{t(SHARE_NAME)}</title>\n"
+        '<link rel="artifact-thumbnail" href="thumb.png">\n'
+        f'<meta name="description" content="{a(share_description(LATEST))}">\n'
         '<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>\n'
         '<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Oswald:wght@700&family=Playfair+Display:ital,wght@1,800&display=swap">\n'
         f"<style>{css}</style>\n<script>{THEME_INIT}</script>\n"
