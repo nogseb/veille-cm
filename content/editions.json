@@ -4000,6 +4000,602 @@
         "horschamp": "Deux signaux : le conte de Noël de Jacadi réalisé avec l’IA et la sitcom sociale d’EE (proposée par ChatGPT). Paysan Breton (score 5), Crédit Agricole Aquitaine (score 4) et la couleur de l’année Pantone (score 5) restent écartés. Instagram, Spotify, Canva et Ebiquity sont aussi des regards hors enseignement supérieur."
       },
       "notice": "Édition de 12 signaux, dont 1 contexte antérieur (Sénat, 28 novembre). Publiée le 7 décembre au matin avec les 8 signaux de la collecte de Claude, elle a été consolidée le même jour avec la contribution S50 de ChatGPT (module A, campagnes et cas d’école) : Trinity College Dublin, l’Université Sainte-Anne et EE sont ajoutés, Stanford est écarté ; Claude ajoute Huddersfield et Queen’s pour l’axe marque et recoupe la règle d’Instagram avec TechCrunch. Toutes les sources citées ont été rouvertes ; la page de Meta et le texte adopté de l’article 42 n’ont pas pu être lus. Les sujets d’offre, d’admission et d’acquisition relèvent d’autres pôles ou de la Veille Concurrents & ESR."
+    },
+    {
+      "id": "2026-12-14-s51",
+      "title": "Les mots qui engagent",
+      "date": "2026-12-14",
+      "dateLabel": "14 décembre 2026",
+      "period": "7 – 13 décembre 2026",
+      "periodStart": "2026-12-07",
+      "periodEnd": "2026-12-13",
+      "status": "S51",
+      "intro": "Les 8 et 9 décembre, la commission de l’Assemblée a durci le projet de loi sur le supérieur privé : « bachelor » et « mastère » ne pourraient plus désigner un titre non reconnu par l’État. Le budget 2027 repart à l’Assemblée après l’échec de la commission mixte paritaire. Les Effie priment Intermarché pour une campagne aux résultats chiffrés, Canal+ change de signature, System1 classe en tête une publicité de Noël générée par IA. Threads et LinkedIn précisent leurs règles de diffusion, YouTube teste des réactions en direct ouvertes par défaut.",
+      "stake": "Trois lectures pour le pôle : relire dès maintenant le vocabulaire des supports (« bachelor », « mastère », intitulés RNCP) au regard du texte de la commission, avec le juridique, sans attendre la séance du 12 janvier ; garder le scénario sans fonds libres pour la campagne taxe d’apprentissage jusqu’à l’adoption définitive du budget ; fixer avant le lancement de la campagne de marque la mesure de considération qui permettra d’en rendre compte. Les règles de diffusion des plateformes appellent des réglages, pas une refonte.",
+      "featuredSignal": "pjl-prive-intitules-commission",
+      "featuredFact": "Bachelor, un mot encadré",
+      "featuredTitle": "La commission de l’Assemblée interdit « bachelor » et « mastère » pour les titres non reconnus par l’État.",
+      "featuredNote": "Texte adopté en commission le 9 décembre, séance publique le 12 janvier 2027 : l’intitulé exact des titres RNCP devrait aussi figurer sur tous les supports. À valider avec le juridique.",
+      "featuredLabel": "Programmes & business communication · commission des 8 et 9 décembre 2026",
+      "word": {
+        "term": "Titre RNCP",
+        "definition": "Certification professionnelle enregistrée au Répertoire national des certifications professionnelles, qui atteste des compétences nécessaires à un métier. Elle se distingue d’un diplôme national (licence, master) et d’un grade universitaire.",
+        "context": "Le texte adopté en commission le 9 décembre prévoit que l’intitulé exact des titres RNCP figure sur tous les supports et encadre les mots « bachelor » et « mastère ».",
+        "caution": "Les distinctions entre titre, diplôme visé, grade et diplôme national sont juridiques : formulations à valider avec le juridique et le pôle Marketing de l’offre.",
+        "signal": "pjl-prive-intitules-commission"
+      },
+      "kpiLinks": {
+        "consideration": [
+          "effie-france-intermarche-consideration",
+          "canal-plus-signature-agregateur",
+          "system1-noel-ia-indifference",
+          "sherbrooke-don-diplome-centre"
+        ],
+        "sov": [
+          "threads-linkedin-regles-diffusion",
+          "youtube-reactions-direct-defaut"
+        ],
+        "anticipation": [
+          "pjl-prive-intitules-commission",
+          "budget-2027-cmp-nouvelle-lecture",
+          "youtube-reactions-direct-defaut",
+          "youtube-musique-ia-etiquette"
+        ]
+      },
+      "signals": [
+        {
+          "id": "pjl-prive-intitules-commission",
+          "axis": "programmes",
+          "actor": "Assemblée nationale · commission des affaires culturelles et de l’éducation",
+          "caseStudy": true,
+          "label": "Vérifier",
+          "priority": "Critique",
+          "roadmap": "Anticipation · Enjeu · Structurer",
+          "status": "Texte adopté en commission, séance publique le 12 janvier 2027",
+          "timing": "week",
+          "publicationDate": "2026-12-09",
+          "dateLabel": "Examen en commission : 8 et 9 décembre 2026 · texte de la commission : 9 décembre 2026 · article : 11 décembre 2026",
+          "title": "Supérieur privé : la commission de l’Assemblée encadre les mots « bachelor » et « mastère »",
+          "fact": "Les 8 et 9 décembre, la commission des affaires culturelles et de l’éducation de l’Assemblée adopte 87 amendements sur 282 au projet de loi de régulation du supérieur privé. L’un interdit d’employer « licence », « master », « bachelor » ou « mastère » pour un titre non reconnu par l’État, là où le Sénat visait les seules présentations prêtant à confusion. L’intitulé exact des titres RNCP figurerait sur tous les supports, et les informations clés d’une formation seraient consultables sans formulaire. Séance publique : 12 janvier 2027.",
+          "verdict": "Le texte ne régule plus seulement les établissements, il régule le vocabulaire de leurs supports : le mot employé sur une brochure devient une question de conformité.",
+          "implication": "Pour les supports de TBS Education (brochures, kits salons, pages et publications de programmes) : recenser les emplois de « bachelor », de « mastère » et des intitulés RNCP, vérifier avec le juridique leur conformité au texte de la commission, et préparer des formulations de remplacement prêtes à l’emploi si la séance du 12 janvier confirme ces dispositions.",
+          "limits": "Amendements rapportés par Thotis d’après News Tank ; texte de la commission non lu en entier. Champ exact de l’interdiction (diplômes visés, titres RNCP, diplômes étrangers exclus selon Thotis) à confirmer sur le texte. Dispositions susceptibles d’évoluer en séance puis en commission mixte paritaire. Résumé pour la communication, à valider avec le juridique. Le positionnement des programmes relève du pôle Marketing de l’offre.",
+          "sources": [
+            {
+              "name": "Le PJL du supérieur privé se durcit en commission : agrément obligatoire et intitulés de diplômes plus encadrés",
+              "publisher": "Thotis",
+              "date": "11 décembre 2026",
+              "url": "https://thotismedia.com/pjl-superieur-prive-durcit-commission/",
+              "type": "Presse spécialisée — amendements adoptés en commission"
+            },
+            {
+              "name": "Projet de loi relatif à la régulation de l’enseignement supérieur privé",
+              "publisher": "Assemblée nationale",
+              "date": "texte de la commission du 9 décembre 2026",
+              "url": "https://www.assemblee-nationale.fr/dyn/17/dossiers/regulation_enseignement_superieur_prive_2026",
+              "type": "Source primaire — dossier législatif, date de la séance publique"
+            }
+          ],
+          "analysis": [
+            {
+              "title": "Ce qui est annoncé",
+              "text": "Un texte de commission, pas une loi : interdiction des mots « licence », « master », « bachelor » ou « mastère » pour un titre non reconnu par l’État, intitulé exact des titres RNCP sur tous les supports, informations clés consultables sans formulaire, agrément rendu obligatoire pour les nouveaux établissements privés. Séance publique fixée au 12 janvier 2027."
+            },
+            {
+              "title": "Ce qui est transposable",
+              "text": "Traiter le vocabulaire des diplômes comme un élément de conformité de la charte éditoriale : une liste des intitulés autorisés par programme, validée par le juridique, que chaque support reprend tel quel, des brochures aux publications sociales et aux kits salons."
+            },
+            {
+              "title": "Ce qui reste à prouver",
+              "text": "Le champ exact de l’interdiction une fois le texte voté, son articulation avec les grades et les visas, le délai laissé pour mettre les supports en conformité et les sanctions prévues pour un support non conforme."
+            },
+            {
+              "title": "La question pour TBS Education",
+              "text": "Combien de supports de TBS Education emploient aujourd’hui « bachelor », « mastère » ou un intitulé RNCP abrégé, et qui serait chargé de les mettre à jour en même temps si le texte est adopté ?"
+            }
+          ]
+        },
+        {
+          "id": "budget-2027-cmp-nouvelle-lecture",
+          "axis": "programmes",
+          "actor": "Sénat · Assemblée nationale · Gouvernement",
+          "caseStudy": false,
+          "label": "Préparer",
+          "priority": "Important",
+          "roadmap": "Anticipation · Enjeu · Structurer",
+          "status": "Commission mixte paritaire sans accord, nouvelle lecture à l’Assemblée",
+          "timing": "week",
+          "publicationDate": "2026-12-09",
+          "dateLabel": "Vote du Sénat et commission mixte paritaire : 9 décembre 2026 · nouvelle lecture : 11 décembre 2026",
+          "title": "Budget 2027 : après l’échec de la commission mixte paritaire, le texte repart à l’Assemblée",
+          "fact": "Le 9 décembre, le Sénat adopte le projet de loi de finances 2027 en première lecture, par 188 voix contre 123. Le soir même, la commission mixte paritaire se sépare sans accord après environ une heure. Le texte revient en nouvelle lecture à l’Assemblée le 11 décembre, où le Premier ministre devait engager sa responsabilité sur la partie recettes, qui comprend l’article 42 sur les taxes affectées, dont la taxe d’apprentissage. Motions de censure attendues le 14 décembre ; l’exécutif vise une adoption définitive les 18 ou 19 décembre.",
+          "verdict": "Le sort des fonds non affectés de la taxe d’apprentissage dépend désormais de la version retenue par le Gouvernement en nouvelle lecture ; aucune étape connue ne les rétablit.",
+          "implication": "Pour la campagne taxe d’apprentissage : conserver le scénario sans fonds libres, caler le lancement des messages aux entreprises sur l’adoption définitive attendue avant la fin décembre, et vérifier avec les équipes concernées la rédaction de l’article 42 dans le texte publié.",
+          "limits": "Presse parlementaire et fiscale. Le recours à l’article 49.3 le 11 décembre est annoncé par les sources lues, pas constaté. Aucune des sources lues ne mentionne la taxe d’apprentissage : le rattachement de l’article 42 à la partie recettes repose sur l’édition S50. Calendrier dépendant des motions de censure. Suite du signal de la S50.",
+          "sources": [
+            {
+              "name": "Budget 2027 : le Sénat adopte le projet de loi de finances, après une série de modifications",
+              "publisher": "Public Sénat",
+              "date": "9 décembre 2026",
+              "url": "https://www.publicsenat.fr/actualites/politique/budget-2027-le-senat-adopte-le-projet-de-loi-de-finances-apres-une-serie-de-modifications",
+              "type": "Presse parlementaire — vote sur l’ensemble"
+            },
+            {
+              "name": "Budget 2027 : pas d’accord entre députés et sénateurs, un nouveau 49.3 se profile à l’Assemblée",
+              "publisher": "Public Sénat",
+              "date": "9 décembre 2026",
+              "url": "https://www.publicsenat.fr/actualites/politique/budget-2027-pas-daccord-entre-deputes-et-senateurs-un-nouveau-49-3-se-profile-a-lassemblee",
+              "type": "Presse parlementaire — commission mixte paritaire, nouvelle lecture"
+            },
+            {
+              "name": "PLF 2027 : après l’échec de la CMP, le budget repart à l’Assemblée avec un probable 49.3",
+              "publisher": "LégiFiscal",
+              "date": "10 décembre 2026",
+              "url": "https://www.legifiscal.fr/actualites-fiscales/4775-plf-2027-echec-cmp-budget-repart-assemblee-probable-493.html",
+              "type": "Presse fiscale — calendrier jusqu’à l’adoption définitive"
+            }
+          ]
+        },
+        {
+          "id": "effie-france-intermarche-consideration",
+          "axis": "marque",
+          "actor": "Effie France (AACC · Union des marques) · Intermarché",
+          "caseStudy": false,
+          "label": "Comparer",
+          "priority": "Important",
+          "roadmap": "Considération · Enjeu · Industrialiser & mesurer",
+          "status": "Palmarès publié",
+          "timing": "week",
+          "publicationDate": "2026-12-07",
+          "dateLabel": "Cérémonie et palmarès : 7 décembre 2026 · résultats détaillés : 9 décembre 2026",
+          "title": "Effie France 2026 : Intermarché primé pour une campagne dont l’effet sur la considération est chiffré",
+          "fact": "Le 7 décembre, l’AACC et l’Union des marques remettent les 33es Effie France, qui distinguent des campagnes aux résultats mesurés : 20 prix d’or, 13 d’argent, 10 de bronze. Le Grand Prix va à Intermarché pour « Le mal-aimé », conte animé de Noël 2025 signé Romance : selon les résultats relayés le 9 décembre, la considération gagne 7 points deux mois après le lancement (YouGov) et la pénétration 1,1 point pendant les fêtes (Kantar). Apprentis d’Auteuil et Gustave Roussy figurent parmi les prix d’or.",
+          "verdict": "Un prix d’efficacité oblige à documenter l’effet avant de le revendiquer ; c’est cette discipline de mesure, plus que le film, qui se transpose.",
+          "implication": "Pour la campagne de marque 360 de TBS Education : fixer avant le lancement l’indicateur de considération suivi, sa source, son point de départ et ses dates de mesure, sur le modèle d’un dossier Effie, pour pouvoir rendre compte de l’objectif de +5 points.",
+          "limits": "Résultats déclarés par l’annonceur et son agence dans leur dossier, relayés par la presse professionnelle (article marqué communiqué). Palmarès complet publié en images, repris de Jai un pote dans la com. Aucun lauréat de l’enseignement supérieur. Campagne grand public à fort budget, non transposable telle quelle.",
+          "sources": [
+            {
+              "name": "Intermarché, Romance et Zenith remportent le Grand Prix Effie France 2026",
+              "publisher": "CB News",
+              "date": "7 décembre 2026",
+              "url": "https://www.cbnews.fr/node/104960",
+              "type": "Presse professionnelle — palmarès, jury"
+            },
+            {
+              "name": "Intermarché remporte pour la deuxième fois le Grand Prix Effie France",
+              "publisher": "Jai un pote dans la com",
+              "date": "9 décembre 2026",
+              "url": "https://jai-un-pote-dans-la.com/intermarche-remporte-deuxieme-fois-le-grand-prix-effie-france/",
+              "type": "Presse professionnelle d’après communiqué — résultats, palmarès complet"
+            }
+          ]
+        },
+        {
+          "id": "canal-plus-signature-agregateur",
+          "axis": "horschamp",
+          "actor": "Canal+ · BETC",
+          "caseStudy": false,
+          "label": "S’inspirer",
+          "priority": "À surveiller",
+          "roadmap": "Considération",
+          "status": "Nouvelle signature et campagne internationale",
+          "timing": "week",
+          "publicationDate": "2026-12-11",
+          "dateLabel": "Dévoilement : 11 décembre 2026",
+          "title": "Canal+ change de signature pour corriger ce que le public ignore de son offre",
+          "fact": "Le 11 décembre, Canal+ dévoile sa nouvelle signature, « Tout ce qui mérite d’être vu est avec CANAL+ » (« Everything worth watching » à l’international), avec un film de BETC où des zombies incarnent la peur de rater la série du moment. Point de départ cité par la directrice de la marque et de la communication : un Français sur deux ne sait pas que Canal+ réunit les grandes plateformes. Télévision et numérique jusqu’au 31 décembre, cinéma jusqu’au 19 janvier, autres pays en 2027.",
+          "verdict": "La signature part d’un déficit de connaissance identifié et y répond par un énoncé vérifiable, pas par une promesse d’intention.",
+          "implication": "Pour la plateforme de marque de TBS Education : partir de ce que les publics ignorent de l’École, établi par une étude plutôt que par intuition, et tester si la signature y répond avant de travailler le ton créatif.",
+          "limits": "Article de presse professionnelle d’après l’annonceur ; communiqué (Option Finance) non lu. Chiffre de méconnaissance sans source d’étude précisée. Effet de la campagne non connu.",
+          "sources": [
+            {
+              "name": "CANAL+ change de signature et lâche une horde de zombies dans sa nouvelle campagne",
+              "publisher": "Jai un pote dans la com",
+              "date": "11 décembre 2026",
+              "url": "https://jai-un-pote-dans-la.com/canal-plus-nouvelle-signature-campagne-zombies-betc/",
+              "type": "Presse professionnelle — signature, dispositif, citation de l’annonceur"
+            }
+          ]
+        },
+        {
+          "id": "system1-noel-ia-indifference",
+          "axis": "contenus",
+          "actor": "System1 · Coca-Cola · marques britanniques",
+          "caseStudy": false,
+          "label": "Comparer",
+          "priority": "À surveiller",
+          "roadmap": "Considération · Enjeu · Industrialiser & mesurer",
+          "status": "Classement publié",
+          "timing": "week",
+          "publicationDate": "2026-12-09",
+          "dateLabel": "Classement final : 9 décembre 2026",
+          "title": "Noël 2026 : une publicité générée par IA en tête du classement System1, un tiers des spectateurs indifférents",
+          "fact": "Le 9 décembre, System1 publie son classement final des publicités de Noël britanniques, fondé sur les réactions émotionnelles de panels. « Holidays Are Coming » de Coca-Cola, générée par IA, arrive en tête à 5,9 étoiles, départagée de Morrisons et de Sainsbury’s par le score de ventes à court terme ; c’est la seule du top 10 réalisée avec l’IA générative. Neuf publicités atteignent le maximum, mais la moyenne recule à 4,3 étoiles contre 4,6 en 2025, et environ un tiers des spectateurs ne ressentent rien.",
+          "verdict": "Le classement ne départage pas l’IA et l’humain : il sanctionne l’indifférence, quel que soit l’outil de production.",
+          "implication": "Pour les films et vidéos de la Content Factory : prétester les montages sur la réaction émotionnelle et la reconnaissance de TBS Education, et traiter l’indifférence comme le premier risque à écarter, avant la question de l’outil utilisé.",
+          "limits": "Classement établi par l’éditeur de la méthode ; nombre de publicités testées et taille des panels non publiés. Marché britannique, grandes marques grand public. Score prédictif, pas une efficacité constatée. Prolonge le signal Ebiquity et System1 de la S50 avec un fait nouveau.",
+          "sources": [
+            {
+              "name": "Analysis: AI takes Christmas ad crown but human creativity dominates",
+              "publisher": "Advanced Television",
+              "date": "9 décembre 2026",
+              "url": "https://www.advanced-television.com/2026/12/09/analysis-ai-takes-christmas-ad-crown-but-human-creativity-dominates/",
+              "type": "Presse professionnelle d’après communiqué System1 — classement, moyennes"
+            },
+            {
+              "name": "Coca-Cola’s AI-made ad wins System1’s Christmas ranking on a tiebreak",
+              "publisher": "PPC Land",
+              "date": "9 décembre 2026",
+              "url": "https://ppc.land/coca-colas-ai-made-ad-wins-system1s-christmas-ranking-on-a-tiebreak/",
+              "type": "Presse spécialisée — départage, méthode"
+            }
+          ]
+        },
+        {
+          "id": "threads-linkedin-regles-diffusion",
+          "axis": "influence",
+          "actor": "Threads (Meta) · LinkedIn",
+          "caseStudy": false,
+          "label": "Vérifier",
+          "priority": "Important",
+          "roadmap": "Share of voice",
+          "status": "Guide de classement publié, fonctions de publication annoncées",
+          "timing": "week",
+          "publicationDate": "2026-12-07",
+          "dateLabel": "LinkedIn : annonce rapportée le 6 décembre 2026 · Threads : guide du 7 décembre 2026",
+          "title": "Threads explique son classement, LinkedIn annonce la mise en forme et l’aperçu avant publication",
+          "fact": "Le 7 décembre, Meta publie un guide du classement de Threads : chaque fil est personnel, quelques dizaines de publications sont vues sur des milliers possibles, les réponses peuvent être recommandées à des non-abonnés, et les premières réactions (mentions j’aime, partages, réponses, enregistrements) pèsent sur la diffusion. La veille, Social Media Today rapporte que LinkedIn déploiera dans les prochaines semaines la mise en gras dans les publications, un aperçu dans le fil avant publication et des statistiques élargies sur les contenus longs.",
+          "verdict": "Les plateformes déplacent l’attention vers la conversation et la présentation de la publication, deux leviers qui relèvent du travail éditorial plutôt que de l’achat média.",
+          "implication": "Pour les comptes LinkedIn et Threads de TBS Education : traiter les réponses aux commentaires comme des publications à part entière dans le planning d’animation, et vérifier, à leur arrivée, que l’outil de publication utilisé prend en charge les nouvelles options de mise en forme de LinkedIn.",
+          "limits": "Guide de Meta sans chiffre de diffusion garanti. Annonce de LinkedIn rapportée par Social Media Today d’après un message de son directeur produit, sans date de déploiement en France. Présence de TBS Education sur Threads non examinée.",
+          "sources": [
+            {
+              "name": "Learn How to Make Your Posts Go Further on Threads",
+              "publisher": "Meta",
+              "date": "7 décembre 2026",
+              "url": "https://about.fb.com/news/2026/12/how-to-make-your-posts-go-further-on-threads/",
+              "type": "Source primaire — signaux de classement"
+            },
+            {
+              "name": "LinkedIn teases new posting features",
+              "publisher": "Social Media Today",
+              "date": "6 décembre 2026",
+              "url": "https://www.socialmediatoday.com/news/linkedin-teases-new-posting-features/876516/",
+              "type": "Presse spécialisée — fonctions annoncées"
+            },
+            {
+              "name": "Meta Finally Explains How Threads Decides Who Sees Your Posts",
+              "publisher": "iPhone in Canada",
+              "date": "7 décembre 2026",
+              "url": "https://www.iphoneincanada.ca/2026/12/07/meta-finally-explains-how-threads-decides-who-sees-your-posts/",
+              "type": "Presse — recoupement"
+            }
+          ]
+        },
+        {
+          "id": "youtube-reactions-direct-defaut",
+          "axis": "influence",
+          "actor": "YouTube",
+          "caseStudy": false,
+          "label": "Vérifier",
+          "priority": "Important",
+          "roadmap": "Share of voice · Anticipation",
+          "status": "Test en cours",
+          "timing": "context",
+          "publicationDate": "2026-12-06",
+          "dateLabel": "Annonce du test : 3 décembre 2026 · articles : 6 et 8 décembre 2026",
+          "title": "YouTube teste les réactions en direct sur les vidéos, ouvertes par défaut",
+          "fact": "YouTube étend son test « Watch With » aux vidéos longues : dans l’application mobile, un bouton de réaction permet à un créateur de diffuser en direct sa réaction, caméra obligatoire, avec la vidéo d’origine affichée en dessous. Les vidéos éligibles sont inscrites par défaut ; leur propriétaire peut refuser dans YouTube Studio. Le créateur qui réagit garde ses revenus, la vidéo d’origine récupère les vues et le temps de visionnage. Test auprès d’un groupe restreint, sans date de déploiement général.",
+          "verdict": "Une vidéo de marque peut devenir le support d’un direct qu’elle ne contrôle pas, sauf décision contraire de son propriétaire.",
+          "implication": "Pour la chaîne YouTube de TBS Education : décider, avant l’extension du test, si les vidéos sont ouvertes aux réactions en direct (visibilité) ou fermées (maîtrise du contexte), par type de vidéo, et vérifier le réglage par défaut dans YouTube Studio.",
+          "limits": "Test rapporté par Social Media Today (6 décembre) et un guide spécialisé (8 décembre) ; publication de TeamYouTube non lue. Chemin du réglage de refus décrit par le guide tiers. Critères d’éligibilité non précisés. Contexte antérieur de quelques jours, retenu parce qu’il appelle un choix de paramétrage.",
+          "sources": [
+            {
+              "name": "YouTube tests Watch With expansion",
+              "publisher": "Social Media Today",
+              "date": "6 décembre 2026",
+              "url": "https://www.socialmediatoday.com/news/youtube-tests-watch-with-expansion/876517/",
+              "type": "Presse spécialisée — fonctionnement, inscription par défaut"
+            },
+            {
+              "name": "YouTube Tests React Live: Creators Can Stream Reactions on Top of Your Videos",
+              "publisher": "Streamer Guide",
+              "date": "8 décembre 2026",
+              "url": "https://streamer.guide/blog/youtube-react-live-watch-with-videos-test",
+              "type": "Guide spécialisé — réglages de refus"
+            }
+          ]
+        },
+        {
+          "id": "youtube-musique-ia-etiquette",
+          "axis": "pilotage",
+          "actor": "YouTube",
+          "caseStudy": false,
+          "label": "Surveiller",
+          "priority": "À surveiller",
+          "roadmap": "Enjeu · Structurer",
+          "status": "Mesures annoncées, déploiement en cours",
+          "timing": "context",
+          "publicationDate": "2026-12-04",
+          "dateLabel": "Annonce : 4 décembre 2026 · analyse : 7 décembre 2026",
+          "title": "YouTube exclut des revenus d’abonnement les morceaux entièrement générés par IA et les étiquette",
+          "fact": "Le 4 décembre, YouTube annonce trois mesures : un outil de détection des voix chantées imitées par IA, qui permet aux artistes de demander un retrait ; l’exclusion des morceaux entièrement générés par IA des versements liés aux abonnements ; des recommandations qui privilégient la musique créée par des humains, avec une étiquette sur les chansons où l’IA joue un rôle important. Selon Tubefilter (7 décembre), les morceaux partiellement générés restent éligibles et YouTube n’interdit pas la musique générée.",
+          "verdict": "Après les images réalistes, la musique : les plateformes étiquettent et rétrogradent ce qui est entièrement généré, sans l’interdire.",
+          "implication": "Pour la règle d’usage de l’IA du pôle : ajouter les musiques des vidéos à la liste des éléments dont l’origine est documentée, et privilégier pour les vidéos de marque des bandes-son sous licence identifiée.",
+          "limits": "Annonce centrée sur les morceaux musicaux : l’effet sur une vidéo qui utilise une musique générée en fond n’est pas précisé. Pays et calendrier de déploiement non indiqués. Contexte antérieur à la fenêtre, retenu pour sa convergence avec la règle d’Instagram sur les contenus IA (S50).",
+          "sources": [
+            {
+              "name": "How we’re protecting and rewarding artists as AI changes music",
+              "publisher": "YouTube",
+              "date": "4 décembre 2026",
+              "url": "https://blog.youtube/news-and-events/youtube-ai-music-artist-protections/",
+              "type": "Source primaire — trois mesures"
+            },
+            {
+              "name": "YouTube wants people to stop uploading AI music slop—but it won’t ban generated tracks",
+              "publisher": "Tubefilter",
+              "date": "7 décembre 2026",
+              "url": "https://www.tubefilter.com/2026/12/07/youtube-demonetizing-ai-music/",
+              "type": "Presse spécialisée — portée des mesures"
+            }
+          ]
+        },
+        {
+          "id": "sherbrooke-don-diplome-centre",
+          "axis": "communautes",
+          "actor": "Université de Sherbrooke · École de gestion",
+          "caseStudy": false,
+          "label": "Comparer",
+          "priority": "À surveiller",
+          "roadmap": "Considération",
+          "status": "Don annoncé",
+          "timing": "week",
+          "publicationDate": "2026-12-10",
+          "dateLabel": "Communiqué : 10 décembre 2026",
+          "title": "Un diplômé de l’Université de Sherbrooke donne 5 millions de dollars pour créer un centre à son nom",
+          "fact": "Le 10 décembre, l’Université de Sherbrooke annonce un don de 5 millions de dollars canadiens de Pascal Tremblay, diplômé de son École de gestion et dirigeant de la société d’investissement Novacap, la plus importante contribution philanthropique de l’histoire de l’École. Il finance le Centre Pascal Tremblay pour l’innovation en investissement alternatif durable, lancé en 2027, avec trois missions : former, faire progresser la recherche, développer des approches alliant rendement financier et impact social. Le donateur avait contribué en 2021 à créer des bourses pour les femmes en finance.",
+          "verdict": "Le don est présenté par son projet et par le parcours du diplômé : l’annonce raconte un engagement autant qu’un montant.",
+          "implication": "Pour la fondation et les relations alumni de TBS Education : préparer pour chaque grand don un récit qui relie le parcours du diplômé, le projet financé et son bénéfice pour les étudiants, avec une date de lancement concrète, plutôt qu’une annonce centrée sur le montant.",
+          "limits": "Communiqué de l’université. Modalités de versement non précisées. Contexte philanthropique canadien ; reprise par la presse non relevée.",
+          "sources": [
+            {
+              "name": "Historic $5-million donation to boost sustainable investment at the Université de Sherbrooke",
+              "publisher": "Université de Sherbrooke",
+              "date": "10 décembre 2026",
+              "url": "https://www.usherbrooke.ca/actualites/relations-medias/communiques/2026/decembre/communiques-detail/60036",
+              "type": "Source primaire — communiqué"
+            }
+          ]
+        }
+      ],
+      "perspectives": [
+        {
+          "id": "panorama",
+          "name": "Le panorama",
+          "question": "Que retenir de la semaine ?",
+          "text": "",
+          "signals": [
+            "pjl-prive-intitules-commission",
+            "budget-2027-cmp-nouvelle-lecture",
+            "effie-france-intermarche-consideration",
+            "canal-plus-signature-agregateur",
+            "system1-noel-ia-indifference",
+            "threads-linkedin-regles-diffusion",
+            "youtube-reactions-direct-defaut",
+            "youtube-musique-ia-etiquette",
+            "sherbrooke-don-diplome-centre"
+          ]
+        },
+        {
+          "id": "fil-rouge",
+          "name": "Le fil rouge",
+          "question": "Qu’est-ce qui relie les sujets ?",
+          "text": "Ce qui est dit doit pouvoir être justifié ou déclaré. Le texte de la commission sur le supérieur privé encadre les mots qui désignent un diplôme ; les Effie priment une campagne dont l’effet est chiffré ; Canal+ fonde sa signature sur une méconnaissance identifiée ; YouTube étiquette la musique générée par IA comme Instagram les images la semaine précédente. Les plateformes précisent en parallèle ce qui fait circuler un contenu : la conversation sur Threads, la présentation sur LinkedIn, la réaction d’autres créateurs sur YouTube.",
+          "signals": [
+            "pjl-prive-intitules-commission",
+            "effie-france-intermarche-consideration",
+            "canal-plus-signature-agregateur",
+            "youtube-musique-ia-etiquette",
+            "threads-linkedin-regles-diffusion",
+            "youtube-reactions-direct-defaut"
+          ]
+        },
+        {
+          "id": "tensions",
+          "name": "Les tensions",
+          "question": "Quelles dynamiques lire ensemble ?",
+          "text": "Visibilité contre maîtrise : ouvrir ses vidéos aux réactions en direct apporte des vues mais confie le contexte à d’autres. Outil contre effet : la publicité de Noël la mieux classée est générée par IA, mais le classement sanctionne d’abord l’indifférence. Calendrier contre certitude : la campagne taxe d’apprentissage se prépare avant le texte définitif du budget, et les supports de programmes avant la séance du 12 janvier. Montant contre récit : Sherbrooke annonce un don par son projet et son donateur.",
+          "signals": [
+            "youtube-reactions-direct-defaut",
+            "system1-noel-ia-indifference",
+            "budget-2027-cmp-nouvelle-lecture",
+            "pjl-prive-intitules-commission",
+            "sherbrooke-don-diplome-centre"
+          ]
+        },
+        {
+          "id": "concurrence",
+          "name": "La lecture concurrentielle",
+          "question": "Où se jouera la différenciation ?",
+          "text": "Si l’encadrement des intitulés est confirmé, toutes les écoles qui emploient « bachelor » ou « mastère » devront revoir leurs supports en même temps : l’avantage ira à celles qui auront anticipé et sauront expliquer simplement la nature de leurs diplômes. Le positionnement des programmes relève du pôle Marketing de l’offre, la lecture de marché de la Veille Concurrents & ESR. Cette lecture ne mesure pas la position des écoles concurrentes.",
+          "signals": [
+            "pjl-prive-intitules-commission",
+            "budget-2027-cmp-nouvelle-lecture"
+          ]
+        }
+      ],
+      "agenda": [
+        {
+          "date": "2026-12-14",
+          "dateLabel": "14 décembre",
+          "title": "Assemblée nationale : motions de censure sur le budget 2027",
+          "why": "Si le Gouvernement n’est pas renversé, le texte poursuit vers une lecture définitive : étape à suivre pour la campagne taxe d’apprentissage.",
+          "axis": "programmes",
+          "status": "Indicatif",
+          "note": "Date donnée par LégiFiscal ; LCP évoque aussi un examen le 11 décembre.",
+          "source": {
+            "publisher": "LégiFiscal",
+            "url": "https://www.legifiscal.fr/actualites-fiscales/4775-plf-2027-echec-cmp-budget-repart-assemblee-probable-493.html"
+          }
+        },
+        {
+          "date": "2026-12-17",
+          "dateLabel": "17 décembre",
+          "title": "Budget 2027 : fin du délai constitutionnel de 70 jours",
+          "why": "Au-delà, le gouvernement peut recourir aux ordonnances : date limite raisonnable pour arrêter le scénario de la campagne taxe d’apprentissage.",
+          "axis": "programmes",
+          "status": "Confirmé",
+          "source": {
+            "publisher": "LCP",
+            "url": "https://lcp.fr/actualites/budget-2027-rejete-quelles-sont-les-prochaines-etapes-au-parlement-444753"
+          }
+        },
+        {
+          "date": "2026-12-17",
+          "dateLabel": "17 décembre",
+          "title": "Parcoursup 2027 : mise en ligne de la carte des formations",
+          "why": "Début de la recherche active des lycéens : messages de marque et supports Bachelor à jour.",
+          "axis": "programmes",
+          "status": "Confirmé",
+          "source": {
+            "publisher": "L’Etudiant",
+            "url": "https://www.letudiant.fr/etudes/parcoursup/on-connait-le-calendrier-de-parcoursup-2027.html"
+          }
+        },
+        {
+          "date": "2026-12-18",
+          "dateLabel": "18 – 19 décembre",
+          "title": "Budget 2027 : adoption définitive visée par l’exécutif",
+          "why": "Texte définitif de l’article 42 sur la taxe d’apprentissage, à vérifier avant de lancer les messages aux entreprises.",
+          "axis": "programmes",
+          "status": "Indicatif",
+          "source": {
+            "publisher": "LégiFiscal",
+            "url": "https://www.legifiscal.fr/actualites-fiscales/4775-plf-2027-echec-cmp-budget-repart-assemblee-probable-493.html"
+          }
+        },
+        {
+          "date": "2027-01-01",
+          "dateLabel": "1er janvier",
+          "title": "Réseaux sociaux : interdiction aux moins de 15 ans étendue aux comptes existants",
+          "why": "Vérification d’âge annoncée pour tous les utilisateurs. Les lycéens ciblés ne sont pas concernés par l’interdiction, mais les parcours d’inscription des plateformes peuvent évoluer.",
+          "axis": "influence",
+          "status": "Confirmé",
+          "source": {
+            "publisher": "CIDJ",
+            "url": "https://www.cidj.com/bien-vivre/sa-vie-numerique/les-reseaux-sociaux-interdits-aux-jeunes-de-moins-de-15-ans-des-la-rentree"
+          }
+        },
+        {
+          "date": "2027-01-07",
+          "dateLabel": "7 – 9 janvier",
+          "title": "Salon Infosup, Toulouse (MEETT)",
+          "why": "Grand rendez-vous régional de l’orientation : distinguer les messages et supports des journées scolaires (7 et 8 janvier) de ceux de la journée grand public (9 janvier).",
+          "axis": "evenements",
+          "status": "Confirmé",
+          "note": "Dates et répartition confirmées par la page de l’organisateur, lue le 30 novembre (contribution ChatGPT).",
+          "source": {
+            "publisher": "Infosup",
+            "url": "https://www.salon-infosup.fr/"
+          }
+        },
+        {
+          "date": "2027-01-12",
+          "dateLabel": "12 janvier 2027",
+          "title": "Assemblée nationale : séance publique sur le projet de loi de régulation de l’enseignement supérieur privé",
+          "why": "Confirmation ou modification de l’encadrement des intitulés (« bachelor », « mastère ») et de l’affichage des titres RNCP sur tous les supports.",
+          "axis": "programmes",
+          "status": "Confirmé",
+          "note": "Date inscrite au dossier législatif ; la séance annoncée pour le 15 décembre n’y figure plus.",
+          "source": {
+            "publisher": "Assemblée nationale",
+            "url": "https://www.assemblee-nationale.fr/dyn/17/dossiers/regulation_enseignement_superieur_prive_2026"
+          }
+        },
+        {
+          "date": "2027-01-15",
+          "dateLabel": "15 janvier",
+          "title": "CASE : clôture de l’enquête internationale sur l’engagement des alumni (exercice 2026)",
+          "why": "Mesure l’engagement selon quatre modes (don, bénévolat, expérience, communication) : référence possible pour définir l’engagement des alumni de TBS Education.",
+          "axis": "communautes",
+          "status": "Confirmé",
+          "source": {
+            "publisher": "CASE",
+            "url": "https://www.case.org/case-global-alumni-engagement-metrics-survey"
+          }
+        },
+        {
+          "date": "2027-01-18",
+          "dateLabel": "18 janvier",
+          "title": "Parcoursup 2027 : ouverture des inscriptions et des vœux",
+          "why": "Pic d’attention des lycéens et des parents : temps forts de marque et contenus à caler en amont.",
+          "axis": "programmes",
+          "status": "Confirmé",
+          "source": {
+            "publisher": "L’Etudiant",
+            "url": "https://www.letudiant.fr/etudes/parcoursup/on-connait-le-calendrier-de-parcoursup-2027.html"
+          }
+        },
+        {
+          "date": "2027-01-30",
+          "dateLabel": "30 janvier",
+          "title": "Salon de l’Étudiant formations et recrutement en alternance, Toulouse",
+          "why": "Public différent des salons post-bac : messages alternance et preuves entreprises à mobiliser.",
+          "axis": "evenements",
+          "status": "Confirmé",
+          "source": {
+            "publisher": "L’Etudiant",
+            "url": "https://www.letudiant.fr/etudes/salons/ville-toulouse.html"
+          }
+        },
+        {
+          "date": "2027-02-02",
+          "dateLabel": "2 février 2027",
+          "title": "AI Act : interopérabilité des outils de détection des contenus générés",
+          "why": "Étape suivante du marquage : les outils de détection devront pouvoir lire les marquages des différents éditeurs. Repère pour revoir la règle d’étiquetage du pôle.",
+          "axis": "pilotage",
+          "status": "Indicatif",
+          "note": "Date donnée par le Blog du Modérateur, non vérifiée sur un texte officiel.",
+          "source": {
+            "publisher": "Blog du Modérateur",
+            "url": "https://www.blogdumoderateur.com/ai-act-change-2-decembre-2026-marquage-contenus-generes-ia/"
+          }
+        }
+      ],
+      "actions": [
+        {
+          "title": "Recenser les emplois de « bachelor », « mastère » et des intitulés RNCP dans les supports",
+          "owner": "Programmes et business communication, avec le juridique et le pôle Marketing de l’offre — proposé",
+          "horizon": "Avant la séance publique du 12 janvier 2027",
+          "result": "Un relevé des supports concernés (brochures, kits salons, pages, publications sociales), les formulations à risque au regard du texte de la commission et des variantes prêtes à l’emploi, à ajuster au texte adopté.",
+          "signal": "pjl-prive-intitules-commission"
+        },
+        {
+          "title": "Définir la mesure de considération de la campagne de marque",
+          "owner": "Marque et corporate — proposé",
+          "horizon": "Avant le lancement de la campagne de marque 360",
+          "result": "L’indicateur suivi, sa source, son point de départ et ses dates de mesure, sur le modèle d’un dossier Effie.",
+          "signal": "effie-france-intermarche-consideration"
+        },
+        {
+          "title": "Choisir le réglage des réactions en direct sur la chaîne YouTube",
+          "owner": "Influence, RP et social media — proposé",
+          "horizon": "Janvier 2027",
+          "result": "Une décision documentée (ouvert ou fermé, par type de vidéo) et le réglage vérifié dans YouTube Studio.",
+          "signal": "youtube-reactions-direct-defaut"
+        }
+      ],
+      "coverage": {
+        "marque": "Un signal : le Grand Prix Effie France d’Intermarché et le palmarès 2026. La nouvelle signature de Canal+ est classée en hors champ. Aucune refonte d’identité d’établissement publiée dans la fenêtre n’a été retrouvée ; le palmarès complet du Grand Prix Cap’Com reste non lu.",
+        "contenus": "Un signal : le classement System1 des publicités de Noël. « The Year on TikTok » (8 décembre) n’est pas repris : format de récapitulatif traité en S50, données sans déclinaison française.",
+        "influence": "Deux signaux : les règles de diffusion de Threads et LinkedIn, et le test des réactions en direct sur YouTube (contexte). Les tests de recherche dans les commentaires de TikTok, l’extension internationale de l’application Instagram pour téléviseurs et les restrictions de Reddit pour les adolescents sont écartés. Aucun fait nouveau de l’ARPP, de la DGCCRF ou de l’Arcom retrouvé dans la fenêtre.",
+        "programmes": "Deux signaux : le projet de loi sur le supérieur privé en commission (signal à retenir et cas d’école) et l’échec de la commission mixte paritaire sur le budget 2027. La taxe de 3 % sur les recettes publicitaires des plateformes votée par le Sénat (CB News, 10 décembre) n’est pas reprise : son sort dépend du texte retenu en nouvelle lecture.",
+        "evenements": "Aucun signal : aucun dispositif événementiel daté de la fenêtre n’a atteint le seuil, et le Salon de l’Étudiant du 12 décembre à Toulouse n’a pas donné lieu à un compte rendu publié. Infosup et le salon de l’alternance restent à l’agenda.",
+        "communautes": "Un signal : le don d’un diplômé à l’Université de Sherbrooke. Le bilan de la campagne de l’Université de Montréal (plus d’un milliard de dollars) est écarté : article du 23 novembre, contexte sous le seuil.",
+        "pilotage": "Un signal en contexte : les mesures de YouTube sur la musique générée par IA. Les études retrouvées sur l’IA dans les équipes de communication (Ragan, PRovoke Media) sont antérieures à la fenêtre de plusieurs semaines.",
+        "horschamp": "Un signal : la nouvelle signature de Canal+. Intermarché, System1, Threads, LinkedIn et YouTube sont aussi des regards hors enseignement supérieur."
+      },
+      "notice": "Édition de 9 signaux, dont 2 contextes antérieurs (YouTube, 4 et 6 décembre). Elle repose sur la seule collecte de Claude du 14 décembre ; des contributions d’autres IA pourront être consolidées ensuite. Toutes les sources citées ont été ouvertes ; le communiqué de Canal+, la publication de TeamYouTube et le texte intégral de la commission n’ont pas pu être lus. L’axe événements reste vide. Les sujets d’offre, d’admission et d’acquisition relèvent d’autres pôles ou de la Veille Concurrents & ESR."
     }
   ]
 }
