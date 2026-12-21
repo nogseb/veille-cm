@@ -4606,8 +4606,8 @@
       "periodStart": "2026-12-14",
       "periodEnd": "2026-12-20",
       "status": "S52",
-      "intro": "Parcoursup 2027 ouvre le 17 décembre avec un cadre de présentation unique : statut, label, intitulé et frais de chaque formation s’affichent selon le même gabarit. Le budget 2027 est adopté définitivement le 18 décembre, sans que le sort du solde de la taxe d’apprentissage soit connu. Deux études placent les assistants IA et l’usurpation dans le risque de réputation. Côté marques, le Crédit Mutuel revoit son identité pour le numérique, la Macif et Oui Care donnent la parole à des personnes réelles, et le nouveau logo d’Oreo se découvre par une fuite.",
-      "stake": "Trois lectures pour le pôle : aligner avant le 18 janvier les fiches Parcoursup des formations de TBS Education sur les supports de marque et les kits salons ; lire l’article 42 dans la loi publiée avant de lancer les messages de la campagne taxe d’apprentissage ; préparer une procédure de réponse à une usurpation par IA. Les signaux de marque rappellent qu’une identité se joue aussi dans les petits formats et dans la maîtrise de son dévoilement.",
+      "intro": "Parcoursup 2027 ouvre le 17 décembre avec un cadre de présentation unique : statut, label, intitulé et frais de chaque formation s’affichent selon le même gabarit. Le budget 2027 est adopté définitivement le 18 décembre, sans que le sort du solde de la taxe d’apprentissage soit connu. LinkedIn crée une rubrique des dirigeants sur les pages entreprise et en mesure la portée. En fin d’année, Harvard et UCLA republient leur année par leurs contenus et leurs personnes, et HEC Montréal fait doubler les dons par un diplômé. Côté marques, Crédit Mutuel, Macif, Oreo et Lexus montrent ce qui s’affiche, et comment.",
+      "stake": "Trois lectures pour le pôle : aligner avant le 18 janvier les fiches Parcoursup des formations de TBS Education sur les supports de marque et les kits salons ; lire l’article 42 dans la loi publiée avant de lancer les messages de la campagne taxe d’apprentissage ; préparer une procédure de réponse à une usurpation par IA. Sur LinkedIn, décider qui porte la parole de l’École avant d’acheter de la visibilité. Les signaux de marque rappellent qu’une identité se joue aussi dans les petits formats et dans la maîtrise de son dévoilement.",
       "featuredSignal": "parcoursup-2027-cadre-unique",
       "featuredFact": "Un gabarit pour toutes",
       "featuredTitle": "Parcoursup 2027 présente les 25 000 formations dans un même cadre : statut, label, intitulé et frais côte à côte.",
@@ -4625,11 +4625,16 @@
           "credit-mutuel-identite-usages-numeriques",
           "macif-tf1-temoins-reels",
           "oreo-logo-fuite",
-          "parcoursup-2027-cadre-unique"
+          "parcoursup-2027-cadre-unique",
+          "ucla-retrospective-portraits",
+          "hec-montreal-fin-annee-don-jumele",
+          "lexus-akqa-space-to-see"
         ],
         "sov": [
           "communication-ia-reputation-usurpation",
-          "macif-tf1-temoins-reels"
+          "macif-tf1-temoins-reels",
+          "linkedin-pages-dirigeants-plus-pro",
+          "harvard-gse-bilan-editorial"
         ],
         "anticipation": [
           "parcoursup-2027-cadre-unique",
@@ -4725,6 +4730,46 @@
           ]
         },
         {
+          "id": "linkedin-pages-dirigeants-plus-pro",
+          "axis": "influence",
+          "actor": "LinkedIn",
+          "label": "Préparer",
+          "priority": "Important",
+          "roadmap": "Considération · Enjeu · Structurer",
+          "status": "Nouvelles formules payantes des pages entreprise",
+          "timing": "week",
+          "publicationDate": "2026-12-15",
+          "dateLabel": "Annonce : 15 décembre 2026 · déploiement mondial progressif, prix non publiés",
+          "title": "LinkedIn fait des dirigeants une rubrique des pages entreprise et mesure la portée de leurs publications",
+          "fact": "Le 15 décembre, LinkedIn ajoute deux formules payantes, Plus et Pro, à l’abonnement Premium des pages entreprise. Elles ouvrent une rubrique « Meet the Leaders » qui présente les dirigeants sur la page de l’organisation, mesurent quelles publications de dirigeants portent le plus (trois dirigeants suivis en Plus, dix en Pro) et proposent de les amplifier en publicité. S’y ajoutent des données sur les visiteurs, une comparaison avec les concurrents et des invitations automatiques. LinkedIn annonce un déploiement mondial progressif, sans prix publié pour ces deux formules.",
+          "verdict": "La plateforme traite la parole des dirigeants comme une composante de la marque de l’organisation, qu’elle rend mesurable et achetable.",
+          "implication": "Pour la présence de TBS Education sur LinkedIn : décider quels dirigeants et enseignants-chercheurs l’École veut mettre en avant, à quel rythme et sur quels sujets, avant d’évaluer une formule payante ; vérifier ensuite l’éligibilité de la page, le prix et ce que la mesure apporterait aux indicateurs déjà suivis.",
+          "limits": "Annonce de la plateforme, lue dans sa reprise par WebWire, et presse spécialisée ; disponibilité en France non précisée. Statistiques d’engagement des dirigeants fournies par LinkedIn. Publicités facturées à part.",
+          "sources": [
+            {
+              "name": "Your Leaders Are Part of Your Brand. Now You Can Measure Their Impact with the Expansion of Premium Company Page",
+              "publisher": "LinkedIn (reprise WebWire)",
+              "date": "17 décembre 2026",
+              "url": "https://www.webwire.com/ViewPressRel.asp?aId=365635",
+              "type": "Communiqué de la plateforme, repéré par Claude"
+            },
+            {
+              "name": "LinkedIn’s paid page tiers rank executives’ posts, then sell ads on them",
+              "publisher": "PPC Land",
+              "date": "17 décembre 2026",
+              "url": "https://ppc.land/linkedins-paid-page-tiers-rank-executives-posts-then-sell-ads-on-them/",
+              "type": "Presse spécialisée — limites de dirigeants suivis, prix, disponibilité"
+            },
+            {
+              "name": "LinkedIn lance deux nouveaux abonnements premium pour renforcer la visibilité des entreprises et de leurs dirigeants",
+              "publisher": "Siècle Digital",
+              "date": "17 décembre 2026",
+              "url": "https://siecledigital.fr/2026/12/17/linkedin-lance-deux-nouveaux-abonnements-premium-pour-renforcer-la-visibilite-des-entreprises-et-de-leurs-dirigeants/",
+              "type": "Presse spécialisée française"
+            }
+          ]
+        },
+        {
           "id": "communication-ia-reputation-usurpation",
           "axis": "pilotage",
           "actor": "Onclusive · The Communications Board",
@@ -4766,6 +4811,58 @@
           ]
         },
         {
+          "id": "harvard-gse-bilan-editorial",
+          "axis": "contenus",
+          "actor": "Harvard Graduate School of Education",
+          "label": "Tester",
+          "priority": "Important",
+          "roadmap": "Considération · Enjeu · Monter en puissance",
+          "status": "Bilan annuel des contenus, publié par la rédaction",
+          "timing": "week",
+          "publicationDate": "2026-12-17",
+          "dateLabel": "Publication : 17 décembre 2026",
+          "title": "La Harvard Graduate School of Education publie le bilan commenté de ses contenus de l’année",
+          "fact": "Le 17 décembre, la rédaction de la Harvard Graduate School of Education publie « 2026: What a Year », un bilan de ses contenus en douze rubriques commentées : articles les plus lus (un seul nouveau sujet sur l’IA dans le top 10, contre une domination l’an passé), épisodes de podcast (six des dix contenus les plus vus ou écoutés), série vidéo, galerie photo, récit dessiné sur une recherche, publications Instagram les plus enregistrées. Elle distingue ses meilleurs titres et envisage pour 2027 une suite à un article de son magazine sur des étudiants passés par un community college. Chaque entrée renvoie au contenu d’origine.",
+          "verdict": "Le bilan remet les contenus en circulation et rend visibles les critères de la rédaction : ce qui est lu, écouté, enregistré, et ce qu’elle veut prolonger.",
+          "implication": "Pour le dispositif de production de contenus de TBS Education : publier un bilan annuel qui donne accès aux meilleurs contenus et dit pourquoi ils ont été retenus ; choisir un indicateur par canal (lecture, écoute, enregistrement) et annoncer les contenus qui auront une suite en 2027.",
+          "limits": "Chiffres cités pour quelques contenus seulement ; méthode de classement non détaillée. Format pratiqué chaque année par l’école.",
+          "sources": [
+            {
+              "name": "2026: What a Year",
+              "publisher": "Harvard Graduate School of Education",
+              "date": "17 décembre 2026",
+              "url": "https://www.gse.harvard.edu/ideas/news/26/12/2026-what-year",
+              "type": "Source primaire, proposée par ChatGPT"
+            }
+          ]
+        },
+        {
+          "id": "ucla-retrospective-portraits",
+          "axis": "marque",
+          "actor": "UCLA",
+          "label": "S’inspirer",
+          "priority": "À surveiller",
+          "roadmap": "Considération",
+          "status": "Rétrospective institutionnelle par les personnes",
+          "timing": "week",
+          "publicationDate": "2026-12-17",
+          "dateLabel": "Publication : 17 décembre 2026",
+          "title": "UCLA raconte son année par les personnes de son campus, des agents aux enseignants",
+          "fact": "Le 17 décembre, UCLA Newsroom publie « The Bruins who made our year in 2026 » : trente personnes nommées, dont dix-sept dans des portraits développés, d’un agent d’entretien qui raconte à TEDxUCLA quinze ans de travail sur le campus à un professeur d’art lauréat de la bourse MacArthur, en passant par l’équipe d’une distribution de colis de Thanksgiving à plus de 1 200 personnes. Le texte relie ces récits à la vision « One UCLA » ; la plupart des portraits renvoient à un article publié plus tôt dans l’année et trois vidéos sont intégrées.",
+          "verdict": "Les valeurs de l’institution sont incarnées par des personnes de tous les métiers du campus, pas seulement par des chercheurs ou des diplômés connus.",
+          "implication": "Pour un récit d’année de TBS Education : réunir des portraits de toutes les fonctions (personnels, étudiants, enseignants, partenaires), reliés à la plateforme de marque, chacun renvoyant à un contenu déjà publié.",
+          "limits": "Choix éditorial de l’université ; audience non publiée. Format de fin d’année parmi d’autres : la page renvoie à quatre autres rétrospectives (année générale, science, disparitions, sport).",
+          "sources": [
+            {
+              "name": "The Bruins who made our year in 2026",
+              "publisher": "UCLA Newsroom",
+              "date": "17 décembre 2026",
+              "url": "https://newsroom.ucla.edu/stories/2026-bruins-who-made-our-year",
+              "type": "Source primaire, proposée par ChatGPT"
+            }
+          ]
+        },
+        {
           "id": "credit-mutuel-identite-usages-numeriques",
           "axis": "marque",
           "actor": "Crédit Mutuel · W Conran Design · Havas Paris · Sixième Son",
@@ -4780,7 +4877,7 @@
           "title": "Crédit Mutuel : une identité revue pour les usages numériques, complétée d’une identité sonore",
           "fact": "Le 17 décembre, CB News publie un entretien avec la directrice marque et communication du Crédit Mutuel sur l’identité dévoilée le 4 décembre, après quinze mois de travail avec W Conran Design, Havas Paris et Sixième Son : triangle supprimé, « devenu illisible dans certains usages digitaux », typographie plus accessible, couleurs historiques éclaircies, identité sonore. Priorité 2027 : déployer l’identité sur tous les canaux. Elle juge « encore trop tôt pour évaluer les résultats ».",
           "verdict": "La refonte part des usages numériques, où le logo devait rester lisible en petit format, et traite le son comme un élément d’identité à part entière.",
-          "implication": "Pour le Brand center de TBS Education : vérifier la lisibilité du logo et des signes de marque dans les petits formats numériques (avatars, icônes, vignettes vidéo) et examiner si une signature sonore commune servirait les vidéos, podcasts et événements de l’École.",
+          "implication": "Pour les ressources de marque de TBS Education : vérifier la lisibilité du logo et des signes de marque dans les petits formats numériques (avatars, icônes, vignettes vidéo) et examiner si une signature sonore commune servirait les vidéos, podcasts et événements de l’École.",
           "limits": "Entretien déclaratif dans la presse professionnelle ; identité dévoilée le 4 décembre, avant la fenêtre. Usages de l’identité sonore peu détaillés. Aucun résultat mesuré.",
           "sources": [
             {
@@ -4807,7 +4904,7 @@
           "title": "Macif et Oui Care confient leur message à des personnes réelles sur un sujet de société",
           "fact": "Le 17 décembre, la Macif lance avec l’agence Espérance – The Good Company une campagne sur les solitudes qui met en scène 50 sociétaires réels : un film de 45 secondes, trois films thématiques (harcèlement scolaire, mobilité des seniors, accidents de la vie), affichage, réseaux sociaux et presse. Le 18 décembre, TF1 et Oui Care annoncent « Cœurs d’aidants », neuf épisodes d’environ une minute sur les aidants, diffusés le dimanche vers 19 h 50 du 3 janvier au 28 février 2027.",
           "verdict": "Deux annonceurs font parler des personnes réelles sur un enjeu de société plutôt que de parler d’eux-mêmes ; la marque se place en appui du récit.",
-          "implication": "Pour les mini-séries sociales de la Content Factory : construire des formats courts autour de témoins réels (étudiants, diplômés, entreprises partenaires) sur un enjeu identifié, avec un cadre éditorial et un recueil des consentements définis dès le tournage.",
+          "implication": "Pour les mini-séries sociales du dispositif de production de contenus : construire des formats courts autour de témoins réels (étudiants, diplômés, entreprises partenaires) sur un enjeu identifié, avec un cadre éditorial et un recueil des consentements définis dès le tournage.",
           "limits": "Deux annonces relayées par la presse professionnelle, étiquetées communiqués. Chiffre « une personne sur quatre » seule (Macif) sans étude précisée. Aucun résultat connu.",
           "sources": [
             {
@@ -4827,6 +4924,58 @@
           ]
         },
         {
+          "id": "hec-montreal-fin-annee-don-jumele",
+          "axis": "communautes",
+          "actor": "HEC Montréal · Fondation",
+          "label": "Comparer",
+          "priority": "À surveiller",
+          "roadmap": "Considération",
+          "status": "Campagne de dons de fin d’année auprès des diplômés",
+          "timing": "week",
+          "publicationDate": "2026-12-16",
+          "dateLabel": "Lancement : 16 décembre 2026 · jusqu’au 31 décembre",
+          "title": "La Fondation HEC Montréal fait doubler les dons de fin d’année par un diplômé",
+          "fact": "Le 16 décembre, la Fondation HEC Montréal lance sa campagne de fin d’année, « Pour un avenir rempli de possibilités », auprès de sa communauté diplômée, avec un objectif de 30 000 dollars canadiens d’ici au 31 décembre. Un diplômé de la promotion 2004 s’engage à jumeler les dons admissibles jusqu’à 15 000 dollars. Le donateur choisit l’un de cinq fonds : aide à la communauté étudiante, fonds au féminin, entrepreneuriat, initiatives de développement durable, fonds des bâtisseurs. La page rappelle le reçu fiscal dès 25 dollars.",
+          "verdict": "Un objectif modeste, un diplômé qui double la mise et un choix de causes : la campagne s’adresse au petit donateur et lui donne une raison d’agir avant la fin de l’année.",
+          "implication": "Pour une campagne de fin d’année de la fondation et des alumni de TBS Education : chercher un diplômé prêt à jumeler les dons, fixer un objectif atteignable, proposer quelques causes concrètes et rappeler l’avantage fiscal applicable en France avant le 31 décembre.",
+          "limits": "Page de la fondation, sans vidéo ni témoignage ; montant collecté et nombre de donateurs non publiés. Fiscalité canadienne différente de la fiscalité française.",
+          "sources": [
+            {
+              "name": "Campagne de fin d’année : pour un avenir rempli de possibilités",
+              "publisher": "HEC Montréal, Fondation et communauté diplômée",
+              "date": "16 décembre 2026",
+              "url": "https://www.hec.ca/diplomes-fondation/nouvelles/2026/campagne-fin-2026.html",
+              "type": "Source primaire, repérée par Claude"
+            }
+          ]
+        },
+        {
+          "id": "lexus-akqa-space-to-see",
+          "axis": "horschamp",
+          "actor": "Lexus · AKQA",
+          "label": "Comparer",
+          "priority": "À surveiller",
+          "roadmap": "Anticipation · Enjeu · Structurer",
+          "status": "Film de marque produit en IA générative, diffusé à la télévision",
+          "timing": "week",
+          "publicationDate": "2026-12-15",
+          "dateLabel": "Déploiement européen en décembre 2026 · date exacte du communiqué de l’agence non vérifiée",
+          "title": "Lexus passe de l’IA générative en ligne à la télévision avec un film produit sans tournage",
+          "fact": "En décembre, Lexus et l’agence AKQA lancent « Space to See », présenté comme le premier film de la marque produit entièrement en 4K avec des modèles d’IA générative guidés par la modélisation 3D du véhicule, sans tournage réel. Une famille traverse un paysage d’hiver et voit sa future maison prendre forme à partir de ce qu’elle aperçoit en route. Le film inaugure le nouveau positionnement européen de la marque et doit passer à la télévision, sur le numérique et sur les écrans des concessions. Les trois films produits ainsi depuis décembre 2025 visaient les canaux numériques.",
+          "verdict": "L’IA quitte les formats d’essai en ligne pour la diffusion télévisée ; la fidélité du produit devient la condition posée à la production.",
+          "implication": "Pour un essai d’images générées par TBS Education : définir les éléments qui doivent rester exacts (bâtiments, logos, personnes réelles), qui les contrôle et sur quels formats, avant d’envisager une diffusion hors des réseaux sociaux.",
+          "limits": "Description de l’agence reprise par une plateforme spécialisée ; date exacte, budget et méthode de contrôle non publiés. Réception du public non mesurée.",
+          "sources": [
+            {
+              "name": "Lexus: Space to See",
+              "publisher": "Ads of the World",
+              "date": "décembre 2026",
+              "url": "https://www.adsoftheworld.com/campaigns/space-to-see",
+              "type": "Fiche de campagne ; signal proposé par ChatGPT"
+            }
+          ]
+        },
+        {
           "id": "oreo-logo-fuite",
           "axis": "horschamp",
           "actor": "Oreo · Mondelēz",
@@ -4841,7 +4990,7 @@
           "title": "Le nouveau logo d’Oreo découvert par une fuite, avant toute annonce de la marque",
           "fact": "Le 16 décembre, un nouveau logo d’Oreo est divulgué sur Instagram par un créateur spécialisé, puis repéré sur une fiche produit en ligne. Le logo en relief et incliné utilisé depuis 2001 céderait la place à un logotype plat et droit, bordure bleue conservée. Mondelēz n’a confirmé ni le logo, ni un calendrier en janvier 2027, ni l’agence. Les réactions relayées par la presse sont majoritairement négatives ; Creative Bloq, à l’inverse, défend la refonte.",
           "verdict": "Découverte par fuite, une refonte est jugée sur un logo isolé, sans le récit qui devait l’accompagner.",
-          "implication": "Pour la campagne de marque 360 et toute évolution d’identité de TBS Education : limiter et dater la circulation des fichiers confiés aux prestataires et plateformes avant le dévoilement, et préparer un argumentaire prêt à publier en cas de divulgation anticipée.",
+          "implication": "Pour toute campagne de marque ou évolution d’identité de TBS Education : limiter et dater la circulation des fichiers confiés aux prestataires et plateformes avant le dévoilement, et préparer un argumentaire prêt à publier en cas de divulgation anticipée.",
           "limits": "Aucune confirmation de Mondelēz ; presse en ligne et article d’opinion. Réactions observées sur les réseaux, sans mesure. Marque grand public américaine.",
           "sources": [
             {
@@ -4877,9 +5026,14 @@
           "signals": [
             "parcoursup-2027-cadre-unique",
             "budget-2027-adoption-definitive",
+            "linkedin-pages-dirigeants-plus-pro",
             "communication-ia-reputation-usurpation",
+            "harvard-gse-bilan-editorial",
+            "ucla-retrospective-portraits",
             "credit-mutuel-identite-usages-numeriques",
             "macif-tf1-temoins-reels",
+            "hec-montreal-fin-annee-don-jumele",
+            "lexus-akqa-space-to-see",
             "oreo-logo-fuite"
           ]
         },
@@ -4887,26 +5041,30 @@
           "id": "fil-rouge",
           "name": "Le fil rouge",
           "question": "Qu’est-ce qui relie les sujets ?",
-          "text": "Ce que le public voit d’une marque se joue de plus en plus hors de ses propres supports. Les fiches Parcoursup affichent statut, label et intitulé dans un gabarit imposé ; les assistants IA et les contenus usurpés forment une part de la réputation que la communication ne publie pas ; le logo d’Oreo est jugé avant d’être présenté. Le Crédit Mutuel répond par une identité pensée pour les petits formats numériques, la Macif et Oui Care par la parole de personnes réelles.",
+          "text": "Ce que le public voit d’une marque se joue de plus en plus hors de ses propres supports. Les fiches Parcoursup affichent statut, label et intitulé dans un gabarit imposé ; les assistants IA et les contenus usurpés forment une part de la réputation que la communication ne publie pas ; le logo d’Oreo est jugé avant d’être présenté. Le Crédit Mutuel répond par une identité pensée pour les petits formats numériques, la Macif et Oui Care par la parole de personnes réelles. LinkedIn met les dirigeants en vitrine des pages entreprise ; Harvard et UCLA choisissent ce qu’elles remontrent de leur année.",
           "signals": [
             "parcoursup-2027-cadre-unique",
             "communication-ia-reputation-usurpation",
             "oreo-logo-fuite",
             "credit-mutuel-identite-usages-numeriques",
-            "macif-tf1-temoins-reels"
+            "macif-tf1-temoins-reels",
+            "linkedin-pages-dirigeants-plus-pro",
+            "harvard-gse-bilan-editorial",
+            "ucla-retrospective-portraits"
           ]
         },
         {
           "id": "tensions",
           "name": "Les tensions",
           "question": "Quelles dynamiques lire ensemble ?",
-          "text": "Gabarit contre singularité : le cadre unique de Parcoursup compare toutes les formations sur les mêmes rubriques, la différence ne tient plus qu’aux preuves et à la vidéo. Calendrier contre contenu : le budget est adopté, l’article 42 reste à lire. Maîtrise contre circulation : une identité confiée à de nombreux intervenants peut se découvrir par fuite, et une voix de dirigeant peut être imitée. Montrer contre faire parler : la Macif et Oui Care s’effacent derrière leurs témoins.",
+          "text": "Gabarit contre singularité : le cadre unique de Parcoursup compare toutes les formations sur les mêmes rubriques, la différence ne tient plus qu’aux preuves et à la vidéo. Calendrier contre contenu : le budget est adopté, l’article 42 reste à lire. Maîtrise contre circulation : une identité confiée à de nombreux intervenants peut se découvrir par fuite, et une voix de dirigeant peut être imitée. Montrer contre faire parler : la Macif et Oui Care s’effacent derrière leurs témoins. Parole propre contre parole achetée : LinkedIn mesure la portée des dirigeants et propose aussitôt de la payer.",
           "signals": [
             "parcoursup-2027-cadre-unique",
             "budget-2027-adoption-definitive",
             "oreo-logo-fuite",
             "communication-ia-reputation-usurpation",
-            "macif-tf1-temoins-reels"
+            "macif-tf1-temoins-reels",
+            "linkedin-pages-dirigeants-plus-pro"
           ]
         },
         {
@@ -5070,16 +5228,16 @@
         }
       ],
       "coverage": {
-        "marque": "Un signal : l’identité du Crédit Mutuel revue pour les usages numériques (entretien du 17 décembre, dévoilement le 4). La fuite du logo d’Oreo est classée en hors champ. Aucune refonte d’identité d’établissement d’enseignement supérieur publiée dans la fenêtre n’a été retrouvée.",
-        "contenus": "Un signal : la campagne de la Macif avec 50 sociétaires et le programme court « Cœurs d’aidants » de TF1 et Oui Care. La sélection des campagnes de Noël de Jai un pote dans la com (18 décembre) n’apporte pas de fait nouveau.",
-        "influence": "Aucun signal. Le classement « High Growth 30 » de TikTok (16 décembre, chiffres non vérifiés) et les nouvelles protections de Meta pour les adolescents, limitées aux États-Unis (16 décembre), sont écartés. Les annonces de LinkedIn sur la mise en forme des publications restent sans date de déploiement en France. Aucun fait nouveau de l’ARPP, de la DGCCRF ou de l’Arcom retrouvé dans la fenêtre.",
+        "marque": "Deux signaux : l’identité du Crédit Mutuel revue pour les usages numériques et la rétrospective d’UCLA par les personnes du campus (proposée par ChatGPT). La fuite du logo d’Oreo est classée en hors champ. Aucune refonte d’identité d’établissement d’enseignement supérieur publiée dans la fenêtre n’a été retrouvée.",
+        "contenus": "Deux signaux : la campagne de la Macif et le programme « Cœurs d’aidants » de TF1 et Oui Care, et le bilan éditorial de la Harvard Graduate School of Education (proposé par ChatGPT). La sélection des récits les plus appréciés de Bentley University, proche du bilan de Harvard, n’est pas reprise.",
+        "influence": "Un signal : les formules Plus et Pro des pages entreprise de LinkedIn (complément de Claude lors de la consolidation). Le classement « High Growth 30 » de TikTok (16 décembre, chiffres non vérifiés) et les nouvelles protections de Meta pour les adolescents, limitées aux États-Unis (16 décembre), restent écartés. Aucun fait nouveau de l’ARPP, de la DGCCRF ou de l’Arcom retrouvé dans la fenêtre.",
         "programmes": "Deux signaux : le cadre de présentation unique de Parcoursup 2027 (signal à retenir et cas d’école) et l’adoption définitive du budget 2027. Aucun fait nouveau sur le projet de loi du supérieur privé dans la fenêtre : séance publique toujours fixée au 12 janvier.",
         "evenements": "Aucun signal : le partenariat de Salomon avec les Jeux d’hiver Alpes 2030 (19 décembre) est écarté, sans lien direct avec les dispositifs du pôle. Infosup et le salon de l’alternance restent à l’agenda.",
-        "communautes": "Aucun signal : les dons de décembre relevés aux États-Unis (Cincinnati, Wyoming) concernent surtout le sport universitaire ou des donateurs non diplômés, sans enseignement transposable nouveau après le signal Sherbrooke de la S51.",
-        "pilotage": "Un signal : le rapport de tendances d’Onclusive et la prévision du Communications Board sur l’IA et la réputation. Le trend book « Relations 27 » de Hopscotch, présenté le 30 novembre, est antérieur à la fenêtre et sous le seuil.",
-        "horschamp": "Un signal : la fuite du nouveau logo d’Oreo. Crédit Mutuel, Macif, Oui Care, Onclusive et le Communications Board sont aussi des regards hors enseignement supérieur."
+        "communautes": "Un signal : la campagne de fin d’année de la Fondation HEC Montréal, avec don jumelé par un diplômé (complément de Claude). Les dons de décembre relevés aux États-Unis (Cincinnati, Wyoming) restent écartés.",
+        "pilotage": "Un signal : le rapport de tendances d’Onclusive et la prévision du Communications Board sur l’IA et la réputation. La nomination d’un vice-président marketing et communication à Loyola University Chicago (17 décembre), proposée par ChatGPT, est écartée : nomination sans priorités annoncées. Le trend book « Relations 27 » de Hopscotch reste sous le seuil.",
+        "horschamp": "Deux signaux : la fuite du nouveau logo d’Oreo et le film de Lexus produit en IA générative pour la télévision (proposé par ChatGPT). Crédit Mutuel, Macif, Oui Care, LinkedIn, Onclusive et le Communications Board sont aussi des regards hors enseignement supérieur."
       },
-      "notice": "Édition courte de 6 signaux, sans contexte antérieur : la semaine précédant les fêtes a produit peu de faits datés au-dessus des seuils, et aucun signal n’a été ajouté pour remplir. Elle repose sur la seule collecte de Claude du 21 décembre ; des contributions d’autres IA pourront être consolidées ensuite. Toutes les sources citées ont été ouvertes ; le texte final de l’article 42 de la loi de finances n’a pas pu être lu. Les axes influence, événements et communautés restent vides. Les sujets d’offre, d’admission et d’acquisition relèvent d’autres pôles ou de la Veille Concurrents & ESR."
+      "notice": "Édition de 11 signaux, sans contexte antérieur. Publiée le 21 décembre au matin avec les 6 signaux de la collecte de Claude, elle a été consolidée le même jour avec la contribution S52 de ChatGPT (module A, campagnes et cas d’école) : Harvard Graduate School of Education, UCLA et Lexus sont ajoutés, la nomination à Loyola University Chicago est écartée ; Claude ajoute LinkedIn et la Fondation HEC Montréal. Toutes les sources citées ont été ouvertes ; le communiqué de l’agence AKQA n’a pas pu l’être, le signal Lexus s’appuie sur une fiche de campagne ; le texte final de l’article 42 de la loi de finances n’a pas pu être lu. L’axe événements reste vide. Les sujets d’offre, d’admission et d’acquisition relèvent d’autres pôles ou de la Veille Concurrents & ESR."
     }
   ]
 }
