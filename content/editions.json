@@ -4596,6 +4596,490 @@
         "horschamp": "Un signal : la nouvelle signature de Canal+. Intermarché, System1, Threads, LinkedIn et YouTube sont aussi des regards hors enseignement supérieur."
       },
       "notice": "Édition de 9 signaux, dont 2 contextes antérieurs (YouTube, 4 et 6 décembre). Elle repose sur la seule collecte de Claude du 14 décembre ; des contributions d’autres IA pourront être consolidées ensuite. Toutes les sources citées ont été ouvertes ; le communiqué de Canal+, la publication de TeamYouTube et le texte intégral de la commission n’ont pas pu être lus. L’axe événements reste vide. Les sujets d’offre, d’admission et d’acquisition relèvent d’autres pôles ou de la Veille Concurrents & ESR."
+    },
+    {
+      "id": "2026-12-21-s52",
+      "title": "Ce qui s’affiche",
+      "date": "2026-12-21",
+      "dateLabel": "21 décembre 2026",
+      "period": "14 – 20 décembre 2026",
+      "periodStart": "2026-12-14",
+      "periodEnd": "2026-12-20",
+      "status": "S52",
+      "intro": "Parcoursup 2027 ouvre le 17 décembre avec un cadre de présentation unique : statut, label, intitulé et frais de chaque formation s’affichent selon le même gabarit. Le budget 2027 est adopté définitivement le 18 décembre, sans que le sort du solde de la taxe d’apprentissage soit connu. Deux études placent les assistants IA et l’usurpation dans le risque de réputation. Côté marques, le Crédit Mutuel revoit son identité pour le numérique, la Macif et Oui Care donnent la parole à des personnes réelles, et le nouveau logo d’Oreo se découvre par une fuite.",
+      "stake": "Trois lectures pour le pôle : aligner avant le 18 janvier les fiches Parcoursup des formations de TBS Education sur les supports de marque et les kits salons ; lire l’article 42 dans la loi publiée avant de lancer les messages de la campagne taxe d’apprentissage ; préparer une procédure de réponse à une usurpation par IA. Les signaux de marque rappellent qu’une identité se joue aussi dans les petits formats et dans la maîtrise de son dévoilement.",
+      "featuredSignal": "parcoursup-2027-cadre-unique",
+      "featuredFact": "Un gabarit pour toutes",
+      "featuredTitle": "Parcoursup 2027 présente les 25 000 formations dans un même cadre : statut, label, intitulé et frais côte à côte.",
+      "featuredNote": "Phase d’information ouverte le 17 décembre, débouchés et salaires ajoutés le 18 janvier : la fiche devient un support comparé, à aligner sur les brochures et les kits salons.",
+      "featuredLabel": "Programmes & business communication · ouverture du 17 décembre 2026",
+      "word": {
+        "term": "Cadre de présentation unique",
+        "definition": "Gabarit commun à toutes les fiches de formation de Parcoursup 2027 : statut de l’établissement, nom du diplôme, label du ministère, frais de scolarité, profil des admis et vidéo de présentation, affichés au même endroit pour chaque formation.",
+        "context": "Annoncé par le ministère le 16 décembre pour la phase d’information ouverte le 17 décembre ; les débouchés, l’insertion et les salaires s’y ajoutent le 18 janvier 2027.",
+        "caution": "Les mentions de statut, de label et de diplôme ont une portée juridique : leur formulation se valide avec le juridique et le pôle Marketing de l’offre, en cohérence avec le projet de loi sur le supérieur privé.",
+        "signal": "parcoursup-2027-cadre-unique"
+      },
+      "kpiLinks": {
+        "consideration": [
+          "credit-mutuel-identite-usages-numeriques",
+          "macif-tf1-temoins-reels",
+          "oreo-logo-fuite",
+          "parcoursup-2027-cadre-unique"
+        ],
+        "sov": [
+          "communication-ia-reputation-usurpation",
+          "macif-tf1-temoins-reels"
+        ],
+        "anticipation": [
+          "parcoursup-2027-cadre-unique",
+          "budget-2027-adoption-definitive",
+          "communication-ia-reputation-usurpation"
+        ]
+      },
+      "signals": [
+        {
+          "id": "parcoursup-2027-cadre-unique",
+          "axis": "programmes",
+          "actor": "Ministère de l’Enseignement supérieur, de la Recherche et de l’Espace · Parcoursup",
+          "caseStudy": true,
+          "label": "Vérifier",
+          "priority": "Critique",
+          "roadmap": "Anticipation · Enjeu · Structurer",
+          "status": "Phase d’information ouverte, inscriptions et vœux à partir du 18 janvier 2027",
+          "timing": "week",
+          "publicationDate": "2026-12-16",
+          "dateLabel": "Communiqué : 16 décembre 2026 · ouverture de la plateforme : 17 décembre 2026",
+          "title": "Parcoursup 2027 : toutes les formations présentées dans un même cadre, statut, label et frais compris",
+          "fact": "Le 16 décembre, le ministère de l’Enseignement supérieur annonce l’ouverture, le 17, de la phase d’information de Parcoursup 2027, soit environ 25 000 formations. Toutes sont présentées dans un « cadre de présentation unique » : statut de l’établissement, nom du diplôme, label du ministère, frais de scolarité, profil des admis 2026, avec des vidéos de présentation. Les 10 000 rapports d’examen des vœux, avec le poids de chaque critère, figurent sur les fiches ; débouchés, insertion et salaires s’y ajouteront le 18 janvier.",
+          "verdict": "La fiche Parcoursup devient un support lu en comparaison directe : statut, label et intitulé y sont affichés selon le même gabarit pour toutes les formations, publiques comme privées.",
+          "implication": "Pour les formations de TBS Education présentes sur Parcoursup : relire les fiches dans le nouveau cadre, vérifier que l’intitulé, le label et les frais affichés concordent avec les brochures, les kits salons et les pages de programmes, et préparer avant le 18 janvier une vidéo de présentation conforme à la charte de marque.",
+          "limits": "Communiqué du ministère, recoupé par L’Etudiant. Format, durée et validation des vidéos non précisés. Les critères d’examen et les admissions relèvent d’autres pôles : seul l’usage de la fiche comme support de communication est traité ici. Les 30 000 places supplémentaires annoncées dépendent du budget 2027 ; un projet de loi doit remplacer Parcoursup pour 2028.",
+          "sources": [
+            {
+              "name": "Parcoursup 2027 : une session plus transparente et plus lisible s’ouvre le 17 décembre",
+              "publisher": "Ministère de l’Enseignement supérieur, de la Recherche et de l’Espace",
+              "date": "16 décembre 2026",
+              "url": "https://www.enseignementsup-recherche.gouv.fr/fr/parcoursup-2027-une-session-plus-transparente-et-plus-lisible-s-ouvre-le-17-decembre-104856",
+              "type": "Source primaire — communiqué, cadre de présentation, calendrier"
+            },
+            {
+              "name": "En pleine mobilisation lycéenne, Parcoursup 2027 ouvre ce jeudi avec son lot de promesses",
+              "publisher": "L’Etudiant",
+              "date": "17 décembre 2026",
+              "url": "https://www.letudiant.fr/etudes/parcoursup/en-pleine-mobilisation-lyceenne-parcoursup-2027-ouvre-ce-jeudi-avec-son-lot-de-promesses.html",
+              "type": "Presse spécialisée — contenu des fiches, recoupement"
+            }
+          ],
+          "analysis": [
+            {
+              "title": "Ce qui est annoncé",
+              "text": "Un gabarit commun pour les quelque 25 000 fiches : statut de l’établissement, nom du diplôme, label du ministère, frais, profil des admis, vidéos de présentation, rapports d’examen des vœux avec le poids des critères. Débouchés, taux d’insertion et salaires ajoutés le 18 janvier 2027."
+            },
+            {
+              "title": "Ce qui est transposable",
+              "text": "Traiter la fiche Parcoursup comme un support de marque à part entière : même intitulé, mêmes preuves et même ton que les brochures et les kits salons, avec une vidéo pensée pour être vue à côté de celles d’autres formations."
+            },
+            {
+              "title": "Ce qui reste à prouver",
+              "text": "Les règles applicables aux vidéos, la place laissée au texte libre dans le cadre unique, et la manière dont les lycéens et les familles liront ces fiches comparées : aucune donnée d’usage n’est encore publiée."
+            },
+            {
+              "title": "La question pour TBS Education",
+              "text": "Les fiches Parcoursup des formations de TBS Education disent-elles la même chose, avec les mêmes mots et les mêmes preuves, que les supports distribués aux salons de janvier ?"
+            }
+          ]
+        },
+        {
+          "id": "budget-2027-adoption-definitive",
+          "axis": "programmes",
+          "actor": "Parlement · Gouvernement",
+          "caseStudy": false,
+          "label": "Vérifier",
+          "priority": "Important",
+          "roadmap": "Anticipation · Enjeu · Structurer",
+          "status": "Adopté définitivement, promulgation attendue avant le 31 décembre",
+          "timing": "week",
+          "publicationDate": "2026-12-18",
+          "dateLabel": "Nouvelle lecture : 16 décembre 2026 · adoption définitive : 18 décembre 2026",
+          "title": "Budget 2027 adopté définitivement : le sort du solde de la taxe d’apprentissage reste à lire dans le texte publié",
+          "fact": "Le 18 décembre au soir, le Parlement adopte définitivement les budgets de l’État et de la Sécurité sociale pour 2027, après le rejet des dernières motions de censure : aucune ne dépasse 150 voix, contre 288 requises. Les textes avaient été adoptés en nouvelle lecture le 16 décembre, puis le Sénat avait rejeté la lecture définitive par une question préalable. Le Premier ministre annonce saisir le Conseil constitutionnel ; la promulgation est attendue avant le 31 décembre, pour une entrée en vigueur au 1er janvier 2027.",
+          "verdict": "Le calendrier est désormais fixé, pas le contenu utile au pôle : aucune source lue ne dit ce que devient l’article 42 sur le solde de la taxe d’apprentissage.",
+          "implication": "Pour la campagne taxe d’apprentissage de TBS Education : lire l’article 42 dans la loi publiée au Journal officiel avant de finaliser les messages aux entreprises, et garder d’ici là le scénario sans fonds libres retenu depuis la S50.",
+          "limits": "Presse parlementaire et fiscale. Sort de l’article 42 non établi : la dernière source lue qui en traite (Thotis, 14 octobre, mise à jour le 7 décembre) précède le texte final. Saisine du Conseil constitutionnel annoncée sur d’autres dispositions. Suite des signaux des S50 et S51, avec un fait nouveau.",
+          "sources": [
+            {
+              "name": "Budgets de l’État et de la Sécu : les deux textes définitivement adoptés après le rejet d’ultimes motions de censure à l’Assemblée",
+              "publisher": "LCP",
+              "date": "18 décembre 2026",
+              "url": "https://lcp.fr/actualites/budgets-de-l-etat-et-de-la-secu-les-deux-textes-definitivement-adoptes-apres-le-rejet-d",
+              "type": "Presse parlementaire — adoption définitive, votes"
+            },
+            {
+              "name": "Budget 2027 définitivement adopté : les dernières motions rejetées, le calendrier complet du PLF",
+              "publisher": "LégiFiscal",
+              "date": "18 décembre 2026",
+              "url": "https://www.legifiscal.fr/actualites-fiscales/4798-budget-2027-definitivement-adopte-dernieres-motions-rejetees-calendrier-complet-plf.html",
+              "type": "Presse fiscale — calendrier, promulgation"
+            }
+          ]
+        },
+        {
+          "id": "communication-ia-reputation-usurpation",
+          "axis": "pilotage",
+          "actor": "Onclusive · The Communications Board",
+          "caseStudy": false,
+          "label": "Préparer",
+          "priority": "Important",
+          "roadmap": "Anticipation · Enjeu · Structurer",
+          "status": "Rapport de tendances et prévision d’experts publiés",
+          "timing": "week",
+          "publicationDate": "2026-12-15",
+          "dateLabel": "Onclusive : 15 décembre 2026 · Communications Board : 17 décembre 2026",
+          "title": "Communication 2027 : les assistants IA et l’usurpation entrent dans le risque de réputation",
+          "fact": "Le 15 décembre, Onclusive détaille son rapport de tendances 2027, fondé sur une enquête menée du 29 septembre au 20 octobre auprès de 255 professionnels des RP, de la communication et du marketing dans 13 marchés, dont la France : 60 % des professionnels des RP placent les assistants IA parmi leurs trois premières sources d’influence sur la réputation, et 52 % peinent à relier les RP au chiffre d’affaires. Le 17 décembre, le Communications Board publie une prévision de 37 experts : 95 % anticipent davantage d’usurpations par IA.",
+          "verdict": "Les deux travaux situent le risque de réputation dans des espaces que la communication ne publie pas elle-même : les réponses des assistants IA et les contenus qui imitent la marque ou ses dirigeants.",
+          "implication": "Pour le pôle Communication & Marque : préparer une procédure de réponse à une vidéo, une voix ou un message usurpant la direction de TBS Education (qui alerte, qui valide, quels canaux), et clarifier avec le pôle Growth, Digital & Data le partage des rôles sur la présence de l’École dans les réponses des assistants IA.",
+          "limits": "Enquête d’un éditeur de logiciels de veille, échantillon restreint, répartition par pays non publiée. Prévision du Communications Board fondée sur un panel d’experts, non représentatif, diffusée par communiqué et lue sur un site de reprise. Chiffres déclaratifs. La visibilité dans les assistants IA relève du pôle Growth, Digital & Data.",
+          "sources": [
+            {
+              "name": "PR and comms trends 2027: reputation, earned media and proving value",
+              "publisher": "Onclusive",
+              "date": "15 décembre 2026",
+              "url": "https://onclusive.com/resources/blog/pr-and-comms-trends-2027/",
+              "type": "Source primaire — rapport de l’éditeur, méthode d’enquête"
+            },
+            {
+              "name": "PR should lead AI visibility, Onclusive study finds",
+              "publisher": "IT Brief UK",
+              "date": "1er décembre 2026",
+              "url": "https://itbrief.co.uk/story/pr-should-lead-ai-visibility-onclusive-study-finds",
+              "type": "Presse spécialisée — échantillon et marchés"
+            },
+            {
+              "name": "Senior Communications Leaders Forecast Rising AI Threats and Declining Employee Trust in Leadership in 2027",
+              "publisher": "The Communications Board (communiqué PR Newswire, reprise Middletown Life)",
+              "date": "17 décembre 2026",
+              "url": "https://lifestyle.middletownlifemagazine.com/story/902091/senior-communications-leaders-forecast-rising-ai-threats-and-declining-employee-trust-in-leadership-in-2027/",
+              "type": "Communiqué — panel d’experts, dates de terrain"
+            }
+          ]
+        },
+        {
+          "id": "credit-mutuel-identite-usages-numeriques",
+          "axis": "marque",
+          "actor": "Crédit Mutuel · W Conran Design · Havas Paris · Sixième Son",
+          "caseStudy": false,
+          "label": "Comparer",
+          "priority": "À surveiller",
+          "roadmap": "Considération · Enjeu · Structurer",
+          "status": "Identité dévoilée, déploiement prévu en 2027",
+          "timing": "week",
+          "publicationDate": "2026-12-17",
+          "dateLabel": "Dévoilement : 4 décembre 2026 · entretien : 17 décembre 2026",
+          "title": "Crédit Mutuel : une identité revue pour les usages numériques, complétée d’une identité sonore",
+          "fact": "Le 17 décembre, CB News publie un entretien avec la directrice marque et communication du Crédit Mutuel sur l’identité dévoilée le 4 décembre, après quinze mois de travail avec W Conran Design, Havas Paris et Sixième Son : triangle supprimé, « devenu illisible dans certains usages digitaux », typographie plus accessible, couleurs historiques éclaircies, identité sonore. Priorité 2027 : déployer l’identité sur tous les canaux. Elle juge « encore trop tôt pour évaluer les résultats ».",
+          "verdict": "La refonte part des usages numériques, où le logo devait rester lisible en petit format, et traite le son comme un élément d’identité à part entière.",
+          "implication": "Pour le Brand center de TBS Education : vérifier la lisibilité du logo et des signes de marque dans les petits formats numériques (avatars, icônes, vignettes vidéo) et examiner si une signature sonore commune servirait les vidéos, podcasts et événements de l’École.",
+          "limits": "Entretien déclaratif dans la presse professionnelle ; identité dévoilée le 4 décembre, avant la fenêtre. Usages de l’identité sonore peu détaillés. Aucun résultat mesuré.",
+          "sources": [
+            {
+              "name": "Florence Genon-Catalot (Crédit Mutuel) : « Toutes nos actions sont orientées vers le collectif »",
+              "publisher": "CB News",
+              "date": "17 décembre 2026",
+              "url": "https://www.cbnews.fr/marques/florence-genon-catalot-credit-mutuel-toutes-nos-actions-sont-orientees-collectif",
+              "type": "Presse professionnelle — entretien"
+            }
+          ]
+        },
+        {
+          "id": "macif-tf1-temoins-reels",
+          "axis": "contenus",
+          "actor": "Macif · Espérance – The Good Company · TF1 · Oui Care",
+          "caseStudy": false,
+          "label": "S’inspirer",
+          "priority": "À surveiller",
+          "roadmap": "Considération · Enjeu · Monter en puissance",
+          "status": "Campagne lancée, programme court annoncé",
+          "timing": "week",
+          "publicationDate": "2026-12-17",
+          "dateLabel": "Macif : 17 décembre 2026 · TF1 et Oui Care : 18 décembre 2026",
+          "title": "Macif et Oui Care confient leur message à des personnes réelles sur un sujet de société",
+          "fact": "Le 17 décembre, la Macif lance avec l’agence Espérance – The Good Company une campagne sur les solitudes qui met en scène 50 sociétaires réels : un film de 45 secondes, trois films thématiques (harcèlement scolaire, mobilité des seniors, accidents de la vie), affichage, réseaux sociaux et presse. Le 18 décembre, TF1 et Oui Care annoncent « Cœurs d’aidants », neuf épisodes d’environ une minute sur les aidants, diffusés le dimanche vers 19 h 50 du 3 janvier au 28 février 2027.",
+          "verdict": "Deux annonceurs font parler des personnes réelles sur un enjeu de société plutôt que de parler d’eux-mêmes ; la marque se place en appui du récit.",
+          "implication": "Pour les mini-séries sociales de la Content Factory : construire des formats courts autour de témoins réels (étudiants, diplômés, entreprises partenaires) sur un enjeu identifié, avec un cadre éditorial et un recueil des consentements définis dès le tournage.",
+          "limits": "Deux annonces relayées par la presse professionnelle, étiquetées communiqués. Chiffre « une personne sur quatre » seule (Macif) sans étude précisée. Aucun résultat connu.",
+          "sources": [
+            {
+              "name": "La Macif s’attaque aux solitudes avec Espérance – The Good Company",
+              "publisher": "Jai un pote dans la com",
+              "date": "17 décembre 2026",
+              "url": "https://jai-un-pote-dans-la.com/macif-sattaque-solitudes-esperance-good-company/",
+              "type": "Presse professionnelle d’après communiqué — dispositif"
+            },
+            {
+              "name": "TF1, Oui Care, O2 et APEF mettent en lumière les accompagnateurs de l’ombre",
+              "publisher": "Jai un pote dans la com",
+              "date": "18 décembre 2026",
+              "url": "https://jai-un-pote-dans-la.com/tf1-ouicare-o2-apef-mettent-lumiere-accompagnateurs-ombre/",
+              "type": "Presse professionnelle d’après communiqué — programme court"
+            }
+          ]
+        },
+        {
+          "id": "oreo-logo-fuite",
+          "axis": "horschamp",
+          "actor": "Oreo · Mondelēz",
+          "caseStudy": false,
+          "label": "S’inspirer",
+          "priority": "À surveiller",
+          "roadmap": "Considération",
+          "status": "Logo divulgué, non confirmé par la marque",
+          "timing": "week",
+          "publicationDate": "2026-12-17",
+          "dateLabel": "Fuite : 16 décembre 2026 · articles : 17 et 18 décembre 2026",
+          "title": "Le nouveau logo d’Oreo découvert par une fuite, avant toute annonce de la marque",
+          "fact": "Le 16 décembre, un nouveau logo d’Oreo est divulgué sur Instagram par un créateur spécialisé, puis repéré sur une fiche produit en ligne. Le logo en relief et incliné utilisé depuis 2001 céderait la place à un logotype plat et droit, bordure bleue conservée. Mondelēz n’a confirmé ni le logo, ni un calendrier en janvier 2027, ni l’agence. Les réactions relayées par la presse sont majoritairement négatives ; Creative Bloq, à l’inverse, défend la refonte.",
+          "verdict": "Découverte par fuite, une refonte est jugée sur un logo isolé, sans le récit qui devait l’accompagner.",
+          "implication": "Pour la campagne de marque 360 et toute évolution d’identité de TBS Education : limiter et dater la circulation des fichiers confiés aux prestataires et plateformes avant le dévoilement, et préparer un argumentaire prêt à publier en cas de divulgation anticipée.",
+          "limits": "Aucune confirmation de Mondelēz ; presse en ligne et article d’opinion. Réactions observées sur les réseaux, sans mesure. Marque grand public américaine.",
+          "sources": [
+            {
+              "name": "Oreo Preps New Logo for 2027 Relaunch After Hiring 72andSunny",
+              "publisher": "DesignRush",
+              "date": "18 décembre 2026",
+              "url": "https://news.designrush.com/oreo-new-logo-2027-relaunch-72andsunny-mondelez-leak",
+              "type": "Presse spécialisée — origine de la fuite, absence de confirmation"
+            },
+            {
+              "name": "Everyone’s hating on the new OREO logo – but I kind of love it",
+              "publisher": "Creative Bloq",
+              "date": "17 décembre 2026",
+              "url": "https://www.creativebloq.com/news/everyones-hating-on-the-new-oreo-logo-but-i-kind-of-love-it",
+              "type": "Presse design — analyse et opinion"
+            },
+            {
+              "name": "Oreo shares fresh new look for 2027 - but fans are less than impressed",
+              "publisher": "FOODBIBLE",
+              "date": "18 décembre 2026",
+              "url": "https://www.foodbible.com/news/us-food/oreo-logo-update-2027-fan-reaction-117109-20261218",
+              "type": "Presse en ligne — réactions"
+            }
+          ]
+        }
+      ],
+      "perspectives": [
+        {
+          "id": "panorama",
+          "name": "Le panorama",
+          "question": "Que retenir de la semaine ?",
+          "text": "",
+          "signals": [
+            "parcoursup-2027-cadre-unique",
+            "budget-2027-adoption-definitive",
+            "communication-ia-reputation-usurpation",
+            "credit-mutuel-identite-usages-numeriques",
+            "macif-tf1-temoins-reels",
+            "oreo-logo-fuite"
+          ]
+        },
+        {
+          "id": "fil-rouge",
+          "name": "Le fil rouge",
+          "question": "Qu’est-ce qui relie les sujets ?",
+          "text": "Ce que le public voit d’une marque se joue de plus en plus hors de ses propres supports. Les fiches Parcoursup affichent statut, label et intitulé dans un gabarit imposé ; les assistants IA et les contenus usurpés forment une part de la réputation que la communication ne publie pas ; le logo d’Oreo est jugé avant d’être présenté. Le Crédit Mutuel répond par une identité pensée pour les petits formats numériques, la Macif et Oui Care par la parole de personnes réelles.",
+          "signals": [
+            "parcoursup-2027-cadre-unique",
+            "communication-ia-reputation-usurpation",
+            "oreo-logo-fuite",
+            "credit-mutuel-identite-usages-numeriques",
+            "macif-tf1-temoins-reels"
+          ]
+        },
+        {
+          "id": "tensions",
+          "name": "Les tensions",
+          "question": "Quelles dynamiques lire ensemble ?",
+          "text": "Gabarit contre singularité : le cadre unique de Parcoursup compare toutes les formations sur les mêmes rubriques, la différence ne tient plus qu’aux preuves et à la vidéo. Calendrier contre contenu : le budget est adopté, l’article 42 reste à lire. Maîtrise contre circulation : une identité confiée à de nombreux intervenants peut se découvrir par fuite, et une voix de dirigeant peut être imitée. Montrer contre faire parler : la Macif et Oui Care s’effacent derrière leurs témoins.",
+          "signals": [
+            "parcoursup-2027-cadre-unique",
+            "budget-2027-adoption-definitive",
+            "oreo-logo-fuite",
+            "communication-ia-reputation-usurpation",
+            "macif-tf1-temoins-reels"
+          ]
+        },
+        {
+          "id": "concurrence",
+          "name": "La lecture concurrentielle",
+          "question": "Où se jouera la différenciation ?",
+          "text": "Sur Parcoursup, toutes les écoles présentes partagent désormais le même gabarit : l’avantage ira à celles dont la fiche, la vidéo et les supports de salon racontent la même chose avec les mêmes preuves. Le positionnement des programmes relève du pôle Marketing de l’offre, la lecture de marché de la Veille Concurrents & ESR. Cette lecture ne mesure pas la position des écoles concurrentes.",
+          "signals": [
+            "parcoursup-2027-cadre-unique"
+          ]
+        }
+      ],
+      "agenda": [
+        {
+          "date": "2026-12-31",
+          "dateLabel": "D’ici le 31 décembre",
+          "title": "Budget 2027 : promulgation et publication au Journal officiel",
+          "why": "Texte définitif de l’article 42 sur le solde de la taxe d’apprentissage, à lire avant de finaliser les messages aux entreprises.",
+          "axis": "programmes",
+          "status": "Indicatif",
+          "note": "Échéance annoncée par la presse ; le Conseil constitutionnel doit être saisi.",
+          "source": {
+            "publisher": "LégiFiscal",
+            "url": "https://www.legifiscal.fr/actualites-fiscales/4798-budget-2027-definitivement-adopte-dernieres-motions-rejetees-calendrier-complet-plf.html"
+          }
+        },
+        {
+          "date": "2027-01-01",
+          "dateLabel": "1er janvier",
+          "title": "Réseaux sociaux : interdiction aux moins de 15 ans étendue aux comptes existants",
+          "why": "Vérification d’âge annoncée pour tous les utilisateurs. Les lycéens ciblés ne sont pas concernés par l’interdiction, mais les parcours d’inscription des plateformes peuvent évoluer.",
+          "axis": "influence",
+          "status": "Confirmé",
+          "source": {
+            "publisher": "CIDJ",
+            "url": "https://www.cidj.com/bien-vivre/sa-vie-numerique/les-reseaux-sociaux-interdits-aux-jeunes-de-moins-de-15-ans-des-la-rentree"
+          }
+        },
+        {
+          "date": "2027-01-07",
+          "dateLabel": "7 – 9 janvier",
+          "title": "Salon Infosup, Toulouse (MEETT)",
+          "why": "Grand rendez-vous régional de l’orientation : distinguer les messages et supports des journées scolaires (7 et 8 janvier) de ceux de la journée grand public (9 janvier).",
+          "axis": "evenements",
+          "status": "Confirmé",
+          "note": "Dates et répartition confirmées par la page de l’organisateur, lue le 30 novembre (contribution ChatGPT).",
+          "source": {
+            "publisher": "Infosup",
+            "url": "https://www.salon-infosup.fr/"
+          }
+        },
+        {
+          "date": "2027-01-12",
+          "dateLabel": "12 janvier 2027",
+          "title": "Assemblée nationale : séance publique sur le projet de loi de régulation de l’enseignement supérieur privé",
+          "why": "Confirmation ou modification de l’encadrement des intitulés (« bachelor », « mastère ») et de l’affichage des titres RNCP sur tous les supports.",
+          "axis": "programmes",
+          "status": "Confirmé",
+          "note": "Date inscrite au dossier législatif.",
+          "source": {
+            "publisher": "Assemblée nationale",
+            "url": "https://www.assemblee-nationale.fr/dyn/17/dossiers/regulation_enseignement_superieur_prive_2026"
+          }
+        },
+        {
+          "date": "2027-01-15",
+          "dateLabel": "15 janvier",
+          "title": "CASE : clôture de l’enquête internationale sur l’engagement des alumni (exercice 2026)",
+          "why": "Mesure l’engagement selon quatre modes (don, bénévolat, expérience, communication) : référence possible pour définir l’engagement des alumni de TBS Education.",
+          "axis": "communautes",
+          "status": "Confirmé",
+          "source": {
+            "publisher": "CASE",
+            "url": "https://www.case.org/case-global-alumni-engagement-metrics-survey"
+          }
+        },
+        {
+          "date": "2027-01-18",
+          "dateLabel": "18 janvier",
+          "title": "Parcoursup 2027 : ouverture des inscriptions et des vœux, ajout des débouchés sur les fiches",
+          "why": "Pic d’attention des lycéens et des familles ; les fiches affichent alors débouchés, taux d’insertion et salaires : supports de marque et fiches à aligner avant cette date.",
+          "axis": "programmes",
+          "status": "Confirmé",
+          "source": {
+            "publisher": "Ministère de l’Enseignement supérieur, de la Recherche et de l’Espace",
+            "url": "https://www.enseignementsup-recherche.gouv.fr/fr/parcoursup-2027-une-session-plus-transparente-et-plus-lisible-s-ouvre-le-17-decembre-104856"
+          }
+        },
+        {
+          "date": "2027-01-30",
+          "dateLabel": "30 janvier",
+          "title": "Salon de l’Étudiant formations et recrutement en alternance, Toulouse",
+          "why": "Public différent des salons post-bac : messages alternance et preuves entreprises à mobiliser.",
+          "axis": "evenements",
+          "status": "Confirmé",
+          "source": {
+            "publisher": "L’Etudiant",
+            "url": "https://www.letudiant.fr/etudes/salons/ville-toulouse.html"
+          }
+        },
+        {
+          "date": "2027-01-31",
+          "dateLabel": "Janvier 2027",
+          "title": "Dépôt annoncé d’un projet de loi visant à remplacer Parcoursup pour 2028",
+          "why": "Changement de plateforme à anticiper pour les supports et le calendrier de communication de la session 2028.",
+          "axis": "programmes",
+          "status": "Indicatif",
+          "note": "Mois annoncé par le ministère, sans date précise.",
+          "source": {
+            "publisher": "Ministère de l’Enseignement supérieur, de la Recherche et de l’Espace",
+            "url": "https://www.enseignementsup-recherche.gouv.fr/fr/parcoursup-2027-une-session-plus-transparente-et-plus-lisible-s-ouvre-le-17-decembre-104856"
+          }
+        },
+        {
+          "date": "2027-02-02",
+          "dateLabel": "2 février 2027",
+          "title": "AI Act : interopérabilité des outils de détection des contenus générés",
+          "why": "Étape suivante du marquage : les outils de détection devront pouvoir lire les marquages des différents éditeurs. Repère pour revoir la règle d’étiquetage du pôle.",
+          "axis": "pilotage",
+          "status": "Indicatif",
+          "note": "Date donnée par le Blog du Modérateur, non vérifiée sur un texte officiel.",
+          "source": {
+            "publisher": "Blog du Modérateur",
+            "url": "https://www.blogdumoderateur.com/ai-act-change-2-decembre-2026-marquage-contenus-generes-ia/"
+          }
+        },
+        {
+          "date": "2027-03-11",
+          "dateLabel": "11 mars",
+          "title": "Parcoursup 2027 : date limite de formulation des vœux",
+          "why": "Fin de la période où les fiches et les contenus de marque pèsent le plus sur le choix des lycéens.",
+          "axis": "programmes",
+          "status": "Confirmé",
+          "source": {
+            "publisher": "Ministère de l’Enseignement supérieur, de la Recherche et de l’Espace",
+            "url": "https://www.enseignementsup-recherche.gouv.fr/fr/parcoursup-2027-une-session-plus-transparente-et-plus-lisible-s-ouvre-le-17-decembre-104856"
+          }
+        }
+      ],
+      "actions": [
+        {
+          "title": "Aligner les fiches Parcoursup sur les supports de marque",
+          "owner": "Programmes et business communication, avec le pôle Marketing de l’offre et le juridique — proposé",
+          "horizon": "Avant le 18 janvier 2027",
+          "result": "Un relevé des écarts entre les fiches des formations de TBS Education (intitulé, label, frais, preuves) et les brochures, kits salons et pages de programmes, et un brief de vidéo de présentation conforme à la charte.",
+          "signal": "parcoursup-2027-cadre-unique"
+        },
+        {
+          "title": "Lire l’article 42 dans la loi de finances publiée",
+          "owner": "Programmes et business communication — proposé",
+          "horizon": "Dès la publication au Journal officiel",
+          "result": "Une note d’une page sur le sort du solde de la taxe d’apprentissage et le scénario de campagne retenu pour les messages aux entreprises.",
+          "signal": "budget-2027-adoption-definitive"
+        },
+        {
+          "title": "Préparer une procédure de réponse à une usurpation par IA",
+          "owner": "Influence, RP et social media, avec la direction — proposé",
+          "horizon": "Premier trimestre 2027",
+          "result": "Une procédure courte : circuit d’alerte, validation, message type et canaux de démenti en cas de vidéo, de voix ou de message imitant la direction de TBS Education.",
+          "signal": "communication-ia-reputation-usurpation"
+        }
+      ],
+      "coverage": {
+        "marque": "Un signal : l’identité du Crédit Mutuel revue pour les usages numériques (entretien du 17 décembre, dévoilement le 4). La fuite du logo d’Oreo est classée en hors champ. Aucune refonte d’identité d’établissement d’enseignement supérieur publiée dans la fenêtre n’a été retrouvée.",
+        "contenus": "Un signal : la campagne de la Macif avec 50 sociétaires et le programme court « Cœurs d’aidants » de TF1 et Oui Care. La sélection des campagnes de Noël de Jai un pote dans la com (18 décembre) n’apporte pas de fait nouveau.",
+        "influence": "Aucun signal. Le classement « High Growth 30 » de TikTok (16 décembre, chiffres non vérifiés) et les nouvelles protections de Meta pour les adolescents, limitées aux États-Unis (16 décembre), sont écartés. Les annonces de LinkedIn sur la mise en forme des publications restent sans date de déploiement en France. Aucun fait nouveau de l’ARPP, de la DGCCRF ou de l’Arcom retrouvé dans la fenêtre.",
+        "programmes": "Deux signaux : le cadre de présentation unique de Parcoursup 2027 (signal à retenir et cas d’école) et l’adoption définitive du budget 2027. Aucun fait nouveau sur le projet de loi du supérieur privé dans la fenêtre : séance publique toujours fixée au 12 janvier.",
+        "evenements": "Aucun signal : le partenariat de Salomon avec les Jeux d’hiver Alpes 2030 (19 décembre) est écarté, sans lien direct avec les dispositifs du pôle. Infosup et le salon de l’alternance restent à l’agenda.",
+        "communautes": "Aucun signal : les dons de décembre relevés aux États-Unis (Cincinnati, Wyoming) concernent surtout le sport universitaire ou des donateurs non diplômés, sans enseignement transposable nouveau après le signal Sherbrooke de la S51.",
+        "pilotage": "Un signal : le rapport de tendances d’Onclusive et la prévision du Communications Board sur l’IA et la réputation. Le trend book « Relations 27 » de Hopscotch, présenté le 30 novembre, est antérieur à la fenêtre et sous le seuil.",
+        "horschamp": "Un signal : la fuite du nouveau logo d’Oreo. Crédit Mutuel, Macif, Oui Care, Onclusive et le Communications Board sont aussi des regards hors enseignement supérieur."
+      },
+      "notice": "Édition courte de 6 signaux, sans contexte antérieur : la semaine précédant les fêtes a produit peu de faits datés au-dessus des seuils, et aucun signal n’a été ajouté pour remplir. Elle repose sur la seule collecte de Claude du 21 décembre ; des contributions d’autres IA pourront être consolidées ensuite. Toutes les sources citées ont été ouvertes ; le texte final de l’article 42 de la loi de finances n’a pas pu être lu. Les axes influence, événements et communautés restent vides. Les sujets d’offre, d’admission et d’acquisition relèvent d’autres pôles ou de la Veille Concurrents & ESR."
     }
   ]
 }
