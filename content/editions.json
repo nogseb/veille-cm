@@ -4010,8 +4010,8 @@
       "periodStart": "2026-12-07",
       "periodEnd": "2026-12-13",
       "status": "S51",
-      "intro": "Les 8 et 9 décembre, la commission de l’Assemblée a durci le projet de loi sur le supérieur privé : « bachelor » et « mastère » ne pourraient plus désigner un titre non reconnu par l’État. Le budget 2027 repart à l’Assemblée après l’échec de la commission mixte paritaire. Les Effie priment Intermarché pour une campagne aux résultats chiffrés, Canal+ change de signature, System1 classe en tête une publicité de Noël générée par IA. Threads et LinkedIn précisent leurs règles de diffusion, YouTube teste des réactions en direct ouvertes par défaut.",
-      "stake": "Trois lectures pour le pôle : relire dès maintenant le vocabulaire des supports (« bachelor », « mastère », intitulés RNCP) au regard du texte de la commission, avec le juridique, sans attendre la séance du 12 janvier ; garder le scénario sans fonds libres pour la campagne taxe d’apprentissage jusqu’à l’adoption définitive du budget ; fixer avant le lancement de la campagne de marque la mesure de considération qui permettra d’en rendre compte. Les règles de diffusion des plateformes appellent des réglages, pas une refonte.",
+      "intro": "Les 8 et 9 décembre, la commission de l’Assemblée a durci le projet de loi sur le supérieur privé : « bachelor » et « mastère » ne pourraient plus désigner un titre non reconnu par l’État. Le budget 2027 repart à l’Assemblée après l’échec de la commission mixte paritaire. George Mason University présente des mesures de préférence en forte hausse et annonce une phase de marque fondée sur les preuves ; les Effie priment Intermarché pour une campagne aux résultats chiffrés, Canal+ change de signature, System1 classe en tête une publicité de Noël générée par IA. Threads et LinkedIn précisent leurs règles de diffusion, YouTube teste des réactions en direct ouvertes par défaut.",
+      "stake": "Trois lectures pour le pôle : relire dès maintenant le vocabulaire des supports (« bachelor », « mastère », intitulés RNCP) au regard du texte de la commission, avec le juridique, sans attendre la séance du 12 janvier ; garder le scénario sans fonds libres pour la campagne taxe d’apprentissage jusqu’à l’adoption définitive du budget ; fixer, avant toute campagne de marque, la mesure de considération qui permettra d’en rendre compte, comme George Mason qui suit sa préférence depuis 2018. Les règles de diffusion des plateformes appellent des réglages, pas une refonte.",
       "featuredSignal": "pjl-prive-intitules-commission",
       "featuredFact": "Bachelor, un mot encadré",
       "featuredTitle": "La commission de l’Assemblée interdit « bachelor » et « mastère » pour les titres non reconnus par l’État.",
@@ -4029,7 +4029,9 @@
           "effie-france-intermarche-consideration",
           "canal-plus-signature-agregateur",
           "system1-noel-ia-indifference",
-          "sherbrooke-don-diplome-centre"
+          "sherbrooke-don-diplome-centre",
+          "george-mason-marque-preuves",
+          "princeton-annual-giving-portes"
         ],
         "sov": [
           "threads-linkedin-regles-diffusion",
@@ -4137,6 +4139,33 @@
           ]
         },
         {
+          "id": "george-mason-marque-preuves",
+          "axis": "marque",
+          "actor": "George Mason University",
+          "caseStudy": false,
+          "label": "Comparer",
+          "priority": "Important",
+          "roadmap": "Considération · Enjeu · Industrialiser & mesurer",
+          "status": "Bilan de marque présenté au conseil d’administration",
+          "timing": "week",
+          "publicationDate": "2026-12-09",
+          "dateLabel": "Compte rendu : 9 décembre 2026 · présentation au conseil le 3 décembre · calendrier de la phase suivante non publié",
+          "title": "George Mason University mesure les effets de sa marque depuis 2018 et annonce une phase centrée sur les preuves",
+          "fact": "Le 9 décembre, George Mason University rend compte de la présentation faite le 3 décembre à son conseil d’administration par son directeur de la marque. Selon une étude de Hanover Research, la part des futurs étudiants qui la placent en premier choix a été multipliée par quatre depuis 2018 au niveau national et par sept en Virginie du Nord ; parmi les universités de Virginie, elle arrive première en notoriété, en rapport qualité-coût perçu et en préférence auprès des répondants de Virginie du Nord. La phase suivante de sa plateforme « All Together Different » n’est « pas un changement de marque » : elle doit démontrer des résultats (accès, coût, excellence académique, flexibilité, débouchés) et renforcer l’ancrage régional par les campus, la recherche et les partenariats.",
+          "verdict": "La marque est pilotée comme un actif mesuré sur la durée : la preuve de progression précède la phase suivante, qui ajoute des résultats démontrés plutôt qu’une nouvelle identité.",
+          "implication": "Pour la marque de TBS Education : suivre dans le temps, auprès des futurs étudiants, quelques indicateurs simples (notoriété, préférence, rapport qualité-coût perçu) avec le même institut et la même question ; faire porter les messages suivants sur des preuves de résultats (insertion, accompagnement, ancrage dans chaque campus) plutôt que sur un changement d’identité.",
+          "limits": "Étude commandée par l’université, méthode et échantillon non publiés dans le compte rendu. Les classements cités viennent d’autres sources. Calendrier, supports et budget de la phase suivante non publiés.",
+          "sources": [
+            {
+              "name": "BOV wrapup: George Mason’s brand evolution, teacher preparedness, translational research, capital projects, and campaign updates",
+              "publisher": "George Mason University",
+              "date": "9 décembre 2026",
+              "url": "https://www.gmu.edu/news/2026-12/bov-wrapup-george-masons-brand-evolution-teacher-preparedness-translational-research",
+              "type": "Source primaire, proposée par ChatGPT"
+            }
+          ]
+        },
+        {
           "id": "effie-france-intermarche-consideration",
           "axis": "marque",
           "actor": "Effie France (AACC · Union des marques) · Intermarché",
@@ -4151,7 +4180,7 @@
           "title": "Effie France 2026 : Intermarché primé pour une campagne dont l’effet sur la considération est chiffré",
           "fact": "Le 7 décembre, l’AACC et l’Union des marques remettent les 33es Effie France, qui distinguent des campagnes aux résultats mesurés : 20 prix d’or, 13 d’argent, 10 de bronze. Le Grand Prix va à Intermarché pour « Le mal-aimé », conte animé de Noël 2025 signé Romance : selon les résultats relayés le 9 décembre, la considération gagne 7 points deux mois après le lancement (YouGov) et la pénétration 1,1 point pendant les fêtes (Kantar). Apprentis d’Auteuil et Gustave Roussy figurent parmi les prix d’or.",
           "verdict": "Un prix d’efficacité oblige à documenter l’effet avant de le revendiquer ; c’est cette discipline de mesure, plus que le film, qui se transpose.",
-          "implication": "Pour la campagne de marque 360 de TBS Education : fixer avant le lancement l’indicateur de considération suivi, sa source, son point de départ et ses dates de mesure, sur le modèle d’un dossier Effie, pour pouvoir rendre compte de l’objectif de +5 points.",
+          "implication": "Pour toute campagne de marque de TBS Education : fixer avant le lancement l’indicateur de considération suivi, sa source, son point de départ et ses dates de mesure, sur le modèle d’un dossier Effie, pour pouvoir rendre compte de l’objectif de +5 points.",
           "limits": "Résultats déclarés par l’annonceur et son agence dans leur dossier, relayés par la presse professionnelle (article marqué communiqué). Palmarès complet publié en images, repris de Jai un pote dans la com. Aucun lauréat de l’enseignement supérieur. Campagne grand public à fort budget, non transposable telle quelle.",
           "sources": [
             {
@@ -4212,7 +4241,7 @@
           "title": "Noël 2026 : une publicité générée par IA en tête du classement System1, un tiers des spectateurs indifférents",
           "fact": "Le 9 décembre, System1 publie son classement final des publicités de Noël britanniques, fondé sur les réactions émotionnelles de panels. « Holidays Are Coming » de Coca-Cola, générée par IA, arrive en tête à 5,9 étoiles, départagée de Morrisons et de Sainsbury’s par le score de ventes à court terme ; c’est la seule du top 10 réalisée avec l’IA générative. Neuf publicités atteignent le maximum, mais la moyenne recule à 4,3 étoiles contre 4,6 en 2025, et environ un tiers des spectateurs ne ressentent rien.",
           "verdict": "Le classement ne départage pas l’IA et l’humain : il sanctionne l’indifférence, quel que soit l’outil de production.",
-          "implication": "Pour les films et vidéos de la Content Factory : prétester les montages sur la réaction émotionnelle et la reconnaissance de TBS Education, et traiter l’indifférence comme le premier risque à écarter, avant la question de l’outil utilisé.",
+          "implication": "Pour les films et vidéos du dispositif de production de contenus : prétester les montages sur la réaction émotionnelle et la reconnaissance de TBS Education, et traiter l’indifférence comme le premier risque à écarter, avant la question de l’outil utilisé.",
           "limits": "Classement établi par l’éditeur de la méthode ; nombre de publicités testées et taille des panels non publiés. Marché britannique, grandes marques grand public. Score prédictif, pas une efficacité constatée. Prolonge le signal Ebiquity et System1 de la S50 avec un fait nouveau.",
           "sources": [
             {
@@ -4366,6 +4395,33 @@
               "type": "Source primaire — communiqué"
             }
           ]
+        },
+        {
+          "id": "princeton-annual-giving-portes",
+          "axis": "communautes",
+          "actor": "Princeton University · Annual Giving",
+          "caseStudy": false,
+          "label": "S’inspirer",
+          "priority": "À surveiller",
+          "roadmap": "Considération",
+          "status": "Vidéo de la campagne annuelle de dons",
+          "timing": "week",
+          "publicationDate": "2026-12-09",
+          "dateLabel": "Publication : 9 décembre 2026 · campagne close le 30 juin 2027",
+          "title": "Princeton illustre sa campagne annuelle de dons par les portes de son campus",
+          "fact": "Le 9 décembre, l’équipe Annual Giving de Princeton publie une vidéo consacrée aux portes des salles de cours, des équipements et des résidences du campus, filmées comme des œuvres à part entière, pour rappeler que les dons ouvrent ces portes aux prochaines générations d’étudiants. La page remercie les donateurs de la campagne 2026-2027, rappelle que les dons non affectés soutiennent l’enseignement, la recherche et l’accessibilité financière des études, et renvoie au formulaire de don. La campagne se clôt le 30 juin 2027.",
+          "verdict": "Un motif que tous les diplômés reconnaissent donne une image simple à un don non affecté, dont l’usage est difficile à montrer.",
+          "implication": "Pour la fondation et les relations alumni de TBS Education : choisir un lieu ou un objet que les diplômés de chaque campus reconnaissent, et l’associer, dans un message de fin d’année, à un usage des dons que la fondation peut expliquer.",
+          "limits": "Format saisonnier : l’équipe publie chaque mois de décembre une vidéo sur le campus (2022, 2023, 2024). Audience de la vidéo et dons qui lui sont attribuables non publiés.",
+          "sources": [
+            {
+              "name": "Annual Giving helps open doors in new video",
+              "publisher": "Princeton Alumni",
+              "date": "9 décembre 2026",
+              "url": "https://alumni.princeton.edu/stories/annual-giving-helps-open-doors-new-video",
+              "type": "Source primaire, proposée par ChatGPT"
+            }
+          ]
         }
       ],
       "perspectives": [
@@ -4377,23 +4433,26 @@
           "signals": [
             "pjl-prive-intitules-commission",
             "budget-2027-cmp-nouvelle-lecture",
+            "george-mason-marque-preuves",
             "effie-france-intermarche-consideration",
             "canal-plus-signature-agregateur",
             "system1-noel-ia-indifference",
             "threads-linkedin-regles-diffusion",
             "youtube-reactions-direct-defaut",
             "youtube-musique-ia-etiquette",
-            "sherbrooke-don-diplome-centre"
+            "sherbrooke-don-diplome-centre",
+            "princeton-annual-giving-portes"
           ]
         },
         {
           "id": "fil-rouge",
           "name": "Le fil rouge",
           "question": "Qu’est-ce qui relie les sujets ?",
-          "text": "Ce qui est dit doit pouvoir être justifié ou déclaré. Le texte de la commission sur le supérieur privé encadre les mots qui désignent un diplôme ; les Effie priment une campagne dont l’effet est chiffré ; Canal+ fonde sa signature sur une méconnaissance identifiée ; YouTube étiquette la musique générée par IA comme Instagram les images la semaine précédente. Les plateformes précisent en parallèle ce qui fait circuler un contenu : la conversation sur Threads, la présentation sur LinkedIn, la réaction d’autres créateurs sur YouTube.",
+          "text": "Ce qui est dit doit pouvoir être justifié ou déclaré. Le texte de la commission sur le supérieur privé encadre les mots qui désignent un diplôme ; les Effie priment une campagne dont l’effet est chiffré ; George Mason University justifie l’évolution de sa marque par des mesures suivies depuis 2018 ; Canal+ fonde sa signature sur une méconnaissance identifiée ; YouTube étiquette la musique générée par IA comme Instagram les images la semaine précédente. Les plateformes précisent en parallèle ce qui fait circuler un contenu : la conversation sur Threads, la présentation sur LinkedIn, la réaction d’autres créateurs sur YouTube.",
           "signals": [
             "pjl-prive-intitules-commission",
             "effie-france-intermarche-consideration",
+            "george-mason-marque-preuves",
             "canal-plus-signature-agregateur",
             "youtube-musique-ia-etiquette",
             "threads-linkedin-regles-diffusion",
@@ -4404,13 +4463,14 @@
           "id": "tensions",
           "name": "Les tensions",
           "question": "Quelles dynamiques lire ensemble ?",
-          "text": "Visibilité contre maîtrise : ouvrir ses vidéos aux réactions en direct apporte des vues mais confie le contexte à d’autres. Outil contre effet : la publicité de Noël la mieux classée est générée par IA, mais le classement sanctionne d’abord l’indifférence. Calendrier contre certitude : la campagne taxe d’apprentissage se prépare avant le texte définitif du budget, et les supports de programmes avant la séance du 12 janvier. Montant contre récit : Sherbrooke annonce un don par son projet et son donateur.",
+          "text": "Visibilité contre maîtrise : ouvrir ses vidéos aux réactions en direct apporte des vues mais confie le contexte à d’autres. Outil contre effet : la publicité de Noël la mieux classée est générée par IA, mais le classement sanctionne d’abord l’indifférence. Calendrier contre certitude : la campagne taxe d’apprentissage se prépare avant le texte définitif du budget, et les supports de programmes avant la séance du 12 janvier. Montant contre récit : Sherbrooke annonce un don par son projet et son donateur, Princeton illustre le don non affecté par les portes de son campus.",
           "signals": [
             "youtube-reactions-direct-defaut",
             "system1-noel-ia-indifference",
             "budget-2027-cmp-nouvelle-lecture",
             "pjl-prive-intitules-commission",
-            "sherbrooke-don-diplome-centre"
+            "sherbrooke-don-diplome-centre",
+            "princeton-annual-giving-portes"
           ]
         },
         {
@@ -4573,7 +4633,7 @@
         {
           "title": "Définir la mesure de considération de la campagne de marque",
           "owner": "Marque et corporate — proposé",
-          "horizon": "Avant le lancement de la campagne de marque 360",
+          "horizon": "Avant le lancement d’une prochaine campagne de marque",
           "result": "L’indicateur suivi, sa source, son point de départ et ses dates de mesure, sur le modèle d’un dossier Effie.",
           "signal": "effie-france-intermarche-consideration"
         },
@@ -4586,16 +4646,16 @@
         }
       ],
       "coverage": {
-        "marque": "Un signal : le Grand Prix Effie France d’Intermarché et le palmarès 2026. La nouvelle signature de Canal+ est classée en hors champ. Aucune refonte d’identité d’établissement publiée dans la fenêtre n’a été retrouvée ; le palmarès complet du Grand Prix Cap’Com reste non lu.",
-        "contenus": "Un signal : le classement System1 des publicités de Noël. « The Year on TikTok » (8 décembre) n’est pas repris : format de récapitulatif traité en S50, données sans déclinaison française.",
+        "marque": "Deux signaux : le Grand Prix Effie France d’Intermarché et le palmarès 2026, et le bilan de marque de George Mason University (proposé par ChatGPT). La nouvelle signature de Canal+ est classée en hors champ. Aucune refonte d’identité d’établissement publiée dans la fenêtre n’a été retrouvée ; le palmarès complet du Grand Prix Cap’Com reste non lu.",
+        "contenus": "Un signal : le classement System1 des publicités de Noël. « The Year on TikTok » (8 décembre) n’est pas repris : format de récapitulatif traité en S50, données sans déclinaison française. La troisième saison du podcast de recherche du Perimeter Institute (7 décembre), proposée par ChatGPT, est écartée : format reconduit, annonce primaire non relue.",
         "influence": "Deux signaux : les règles de diffusion de Threads et LinkedIn, et le test des réactions en direct sur YouTube (contexte). Les tests de recherche dans les commentaires de TikTok, l’extension internationale de l’application Instagram pour téléviseurs et les restrictions de Reddit pour les adolescents sont écartés. Aucun fait nouveau de l’ARPP, de la DGCCRF ou de l’Arcom retrouvé dans la fenêtre.",
         "programmes": "Deux signaux : le projet de loi sur le supérieur privé en commission (signal à retenir et cas d’école) et l’échec de la commission mixte paritaire sur le budget 2027. La taxe de 3 % sur les recettes publicitaires des plateformes votée par le Sénat (CB News, 10 décembre) n’est pas reprise : son sort dépend du texte retenu en nouvelle lecture.",
         "evenements": "Aucun signal : aucun dispositif événementiel daté de la fenêtre n’a atteint le seuil, et le Salon de l’Étudiant du 12 décembre à Toulouse n’a pas donné lieu à un compte rendu publié. Infosup et le salon de l’alternance restent à l’agenda.",
-        "communautes": "Un signal : le don d’un diplômé à l’Université de Sherbrooke. Le bilan de la campagne de l’Université de Montréal (plus d’un milliard de dollars) est écarté : article du 23 novembre, contexte sous le seuil.",
+        "communautes": "Deux signaux : le don d’un diplômé à l’Université de Sherbrooke et la vidéo de Princeton pour sa campagne annuelle de dons (proposée par ChatGPT). Le bilan de la campagne de l’Université de Montréal (plus d’un milliard de dollars) est écarté : article du 23 novembre, contexte sous le seuil.",
         "pilotage": "Un signal en contexte : les mesures de YouTube sur la musique générée par IA. Les études retrouvées sur l’IA dans les équipes de communication (Ragan, PRovoke Media) sont antérieures à la fenêtre de plusieurs semaines.",
-        "horschamp": "Un signal : la nouvelle signature de Canal+. Intermarché, System1, Threads, LinkedIn et YouTube sont aussi des regards hors enseignement supérieur."
+        "horschamp": "Un signal : la nouvelle signature de Canal+. La campagne « Take Strides » de l’industriel STL (9 décembre), proposée par ChatGPT, est écartée : déclinaison par public sans fait transposable nouveau. Intermarché, System1, Threads, LinkedIn et YouTube sont aussi des regards hors enseignement supérieur."
       },
-      "notice": "Édition de 9 signaux, dont 2 contextes antérieurs (YouTube, 4 et 6 décembre). Elle repose sur la seule collecte de Claude du 14 décembre ; des contributions d’autres IA pourront être consolidées ensuite. Toutes les sources citées ont été ouvertes ; le communiqué de Canal+, la publication de TeamYouTube et le texte intégral de la commission n’ont pas pu être lus. L’axe événements reste vide. Les sujets d’offre, d’admission et d’acquisition relèvent d’autres pôles ou de la Veille Concurrents & ESR."
+      "notice": "Édition de 11 signaux, dont 2 contextes antérieurs (YouTube, 4 et 6 décembre). Publiée le 14 décembre avec les 9 signaux de la collecte de Claude, elle a été consolidée le 21 décembre avec la contribution S51 de ChatGPT (module A, campagnes et cas d’école) : George Mason University et Princeton sont ajoutés, le podcast du Perimeter Institute et la campagne de STL sont écartés. Toutes les sources citées ont été ouvertes ; le communiqué de Canal+, la publication de TeamYouTube et le texte intégral de la commission n’ont pas pu être lus. L’axe événements reste vide. Les sujets d’offre, d’admission et d’acquisition relèvent d’autres pôles ou de la Veille Concurrents & ESR."
     },
     {
       "id": "2026-12-21-s52",
